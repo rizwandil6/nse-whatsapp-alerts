@@ -8,6 +8,12 @@
  * redeploy is a no-op rather than a re-run.
  *
  * Set RUN_ONCE=1 to run immediately and exit (local testing / manual verify).
+ *
+ * On Railway this runs as a CRON service (schedule `30 13 * * *` UTC =
+ * 19:00 IST, var RUN_ONCE=1) rather than as the 24/7 loop() below -- it only
+ * bills while a run is in progress. Because RUN_ONCE runs runOnce() (and so
+ * db.init()'s schema DDL) every evening, the "schema change waits for the
+ * 19:00 window" caveat is unchanged.
  */
 
 const { runOnce } = require('./trimmed_runner');

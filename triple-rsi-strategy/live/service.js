@@ -14,6 +14,12 @@
  *
  * Set RUN_ONCE=1 to run the daily scan immediately and exit (local testing /
  * manual verify).
+ *
+ * On Railway this runs as a CRON service (schedule `45 9 * * *` UTC =
+ * 15:15 IST, var RUN_ONCE=1) rather than as the 24/7 loop() below -- it only
+ * bills while a run is in progress. Railway may start a cron run a minute or
+ * two late; the old loop() also fired anywhere in 15:15-15:25, so that slack
+ * was already there.
  */
 
 const { runOnce } = require('./runner');

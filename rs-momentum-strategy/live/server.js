@@ -18,6 +18,11 @@
  * on Telegram -> persist state.
  *
  * RUN_ONCE=1 runs immediately and exits, for manual testing.
+ *
+ * On Railway this runs as a CRON service (schedule `30 14 * * *` UTC =
+ * 20:00 IST, vars RUN_ONCE=1 + RUN_ONCE_RETRY=1) rather than as the 24/7
+ * loop() below -- it only bills while a run is in progress. loop() is kept
+ * for running it as an always-on process anywhere else.
  */
 
 const fs = require('fs');
@@ -351,11 +356,39 @@ async function loop() {
   }
 }
 
+// Cron mode (Railway cron service, fired at 20:00 IST): one process per day
+// instead of a 24/7 poller, so the retry-within-window + failure alerts that
+// loop() gives us have to live here too -- otherwise a single transient
+// Screener.in/Upstox blip would silently cost the day (see loop()'s comments).
+// Same cadence as loop(): up to 3 attempts, POLL_MS (10 min) apart, i.e.
+// still inside the 20:00-20:30 IST window.
+const CRON_MAX_ATTEMPTS = 3;
+
+async function runOnceWithRetries() {
+  for (let attempt = 1; attempt <= CRON_MAX_ATTEMPTS; attempt++) {
+    try {
+      await runOnce();
+      return;
+    } catch (e) {
+      console.error(`Daily run attempt ${attempt}/${CRON_MAX_ATTEMPTS} failed:`, e);
+      if (attempt < CRON_MAX_ATTEMPTS) {
+        await sendTelegramAlert(`⚠️ RS momentum strategy: daily run attempt failed, retrying within today's window.\n${e.message}`).catch((err) => console.error('Failure alert itself failed:', err.message));
+        await sleep(POLL_MS);
+      }
+    }
+  }
+  console.error("Today's window closed with no successful run.");
+  await sendTelegramAlert("⚠️ RS momentum strategy: today's window closed — no ranking, no dashboard update.").catch((err) => console.error('Failure alert itself failed:', err.message));
+  throw new Error('All daily run attempts failed');
+}
+
 module.exports = { runOnce };
 
 if (require.main === module) {
   if (process.env.RUN_ONCE === '1') {
-    runOnce()
+    // RUN_ONCE_RETRY=1 is what the Railway cron service sets; plain RUN_ONCE=1
+    // keeps its old single-shot behaviour for manual local runs.
+    (process.env.RUN_ONCE_RETRY === '1' ? runOnceWithRetries() : runOnce())
       .then(() => process.exit(0))
       .catch((e) => {
         console.error(e);
