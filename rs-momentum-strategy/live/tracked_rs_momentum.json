@@ -60,12 +60,6 @@
   "rsRankAtEntry": 82.00589970501476,
   "salesGrowth3Y": 65
  },
- "SIEMENS": {
-  "entryDate": "2026-08-10",
-  "entryPrice": 4011,
-  "rsRankAtEntry": 80.23598820058997,
-  "salesGrowth3Y": 15
- },
  "ZENTEC": {
   "entryDate": "2026-08-10",
   "entryPrice": 1819.8,
@@ -307,6 +301,55 @@
   "entryDate": "2026-11-25",
   "entryPrice": 1832.1,
   "rsRankAtEntry": 82.3076923076923,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "ARVIND": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 515,
+  "rsRankAtEntry": 80.1923076923077,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "AXISCADES": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 1899,
+  "rsRankAtEntry": 82.88461538461539,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "BEML": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 2346.1,
+  "rsRankAtEntry": 88.65384615384615,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "GESHIP": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 1550.6,
+  "rsRankAtEntry": 81.92307692307692,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "JLHL": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 345.3,
+  "rsRankAtEntry": 84.42307692307692,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "KPRMILL": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 1217.3,
+  "rsRankAtEntry": 81.15384615384616,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "MSTCLTD": {
+  "entryDate": "2026-11-26",
+  "entryPrice": 658.25,
+  "rsRankAtEntry": 84.23076923076923,
   "salesGrowth3Y": null,
   "fundamentalsPending": true
  }

@@ -3048,5 +3048,61 @@
   "date": "2026-11-25",
   "price": 1832.1,
   "rsRankAtEntry": 82.3076923076923
+ },
+ {
+  "type": "EXIT",
+  "symbol": "SIEMENS",
+  "date": "2026-11-26",
+  "price": 3595,
+  "pnlPct": -10.371478434305658
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "ARVIND",
+  "date": "2026-11-26",
+  "price": 515,
+  "rsRankAtEntry": 80.1923076923077
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "AXISCADES",
+  "date": "2026-11-26",
+  "price": 1899,
+  "rsRankAtEntry": 82.88461538461539
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "BEML",
+  "date": "2026-11-26",
+  "price": 2346.1,
+  "rsRankAtEntry": 88.65384615384615
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "GESHIP",
+  "date": "2026-11-26",
+  "price": 1550.6,
+  "rsRankAtEntry": 81.92307692307692
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "JLHL",
+  "date": "2026-11-26",
+  "price": 345.3,
+  "rsRankAtEntry": 84.42307692307692
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "KPRMILL",
+  "date": "2026-11-26",
+  "price": 1217.3,
+  "rsRankAtEntry": 81.15384615384616
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "MSTCLTD",
+  "date": "2026-11-26",
+  "price": 658.25,
+  "rsRankAtEntry": 84.23076923076923
  }
 ]
