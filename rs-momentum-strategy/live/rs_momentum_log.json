@@ -3104,5 +3104,85 @@
   "date": "2026-11-26",
   "price": 658.25,
   "rsRankAtEntry": 84.23076923076923
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "COHANCE",
+  "date": "2026-11-30",
+  "price": 502.6,
+  "rsRankAtEntry": 80.38461538461539,
+  "salesGrowth3Y": 19
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "LTTS",
+  "date": "2026-11-30",
+  "price": 4245.2,
+  "rsRankAtEntry": 80.76923076923077
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "MARICO",
+  "date": "2026-11-30",
+  "price": 939.1,
+  "rsRankAtEntry": 80.1923076923077
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "PRESTIGE",
+  "date": "2026-11-30",
+  "price": 1832.1,
+  "rsRankAtEntry": 82.3076923076923,
+  "salesGrowth3Y": 15
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "ARVIND",
+  "date": "2026-11-30",
+  "price": 515,
+  "rsRankAtEntry": 80.1923076923077
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "AXISCADES",
+  "date": "2026-11-30",
+  "price": 1899,
+  "rsRankAtEntry": 82.88461538461539
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "BEML",
+  "date": "2026-11-30",
+  "price": 2346.1,
+  "rsRankAtEntry": 88.65384615384615
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "GESHIP",
+  "date": "2026-11-30",
+  "price": 1550.6,
+  "rsRankAtEntry": 81.92307692307692
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "JLHL",
+  "date": "2026-11-30",
+  "price": 345.3,
+  "rsRankAtEntry": 84.42307692307692,
+  "salesGrowth3Y": 19
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "KPRMILL",
+  "date": "2026-11-30",
+  "price": 1217.3,
+  "rsRankAtEntry": 81.15384615384616
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "MSTCLTD",
+  "date": "2026-11-30",
+  "price": 658.25,
+  "rsRankAtEntry": 84.23076923076923
  }
 ]
