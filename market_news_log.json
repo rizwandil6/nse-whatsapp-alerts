@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-02T10:30:51",
-  "title" : "Reliance shares jump 7% as brokerages maintain bullish view after Q2 results",
-  "impact" : "Reliance's sharp gains provide strong momentum to the Nifty 50, likely pushing the index toward immediate resistance levels. Positive investor sentiment on large-cap earnings should strengthen the rupee against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Nov-2026 10:21 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-02T10:46:14",
   "title" : "Indian equities outperform Asia-Pacific markets in October as investors shift away from AI stocks",
   "impact" : "The shift in investment preference toward value-driven Indian equities strengthens the Nifty 50 upward momentum. Improving corporate earnings and IT service recovery provide a stable outlook for the rupee against foreign outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "India's strategic pivot away from cheap crude dependence raises fiscal deficit concerns and inflation risks. Expect Nifty to consolidate with high volatility, while the rupee faces sustained downward pressure against the dollar.",
   "source" : "Economic Times",
   "publishedAt" : "30-Nov-2026 11:55 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-11-30T13:12:46",
+  "title" : "Trump praises Modi amid fresh tariff tensions",
+  "impact" : "The positive rhetoric offsets tariff fears, likely fueling a Nifty rebound as geopolitical risk discounts narrow. The Rupee is expected to stabilize against the USD as trade negotiation prospects improve.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Nov-2026 06:37 IST",
   "score" : 7
 } ]
