@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-02T07:35:47",
-  "title" : "Nifty likely to open 200 points higher as Reliance results, auto sales lift sentiment",
-  "impact" : "The Nifty is expected to start the session with a strong gap-up supported by positive earnings and momentum. Improving global sentiment and domestic sales data are likely to provide stability and potentially strengthen the rupee.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Nov-2026 07:28 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-02T08:12:51",
   "title" : "India likely to meet FY27 fiscal deficit target of 4.3% despite energy price risks",
   "impact" : "Fiscal consolidation reinforces investor confidence, supporting Nifty at higher levels. Reduced borrowing pressure strengthens the Rupee against the Dollar while cooling long-term bond yields.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising crude oil prices will pressure Indian markets by increasing import costs and inflation concerns. Expect Nifty to face resistance and volatility as the Rupee likely weakens against the USD.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Nov-2026 09:56 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-11-30T10:09:33",
+  "title" : "SBI sees market impact on likely 50 bps RBI rate hike",
+  "impact" : "A 50 bps hike acts as a significant liquidity drag, likely triggering a bearish trend for the Nifty in the short term. The rupee may witness temporary volatility against the dollar as interest rate differentials shift.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Nov-2026 09:40 IST",
   "score" : 7
 } ]
