@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-01T21:47:59",
-  "title" : "Small-cap sell off intensifies as MTF funded positions unwind",
-  "impact" : "Heightened volatility expected in the broader market as leveraged unwinding exerts downward pressure on mid and small-cap indices. Nifty is likely to face consolidation with a bearish bias as risk appetite wanes, while the rupee remains range-bound with potential weakness from FII outflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "01-Nov-2026 21:40 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-02T00:33:55",
   "title" : "Gulf investors eye India’s AI and space tech",
   "impact" : "Increased foreign capital inflows from Gulf sovereign funds will likely boost liquidity and investor sentiment. Nifty is expected to sustain its upward momentum with the rupee strengthening against the dollar on higher FDI expectations.",
@@ -3497,5 +3490,12 @@
   "impact" : "The interest rate decision will drive volatility across Nifty as liquidity expectations shift. A 50 bps cut would be bullish for equity valuations, while a 25 bps hike or pause may weaken the Rupee and trigger profit-booking.",
   "source" : "Economic Times",
   "publishedAt" : "29-Nov-2026 16:39 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2026-11-30T07:07:12",
+  "title" : "50-bps RBI hike on the cards? Inflation and growth fuel debate",
+  "impact" : "The possibility of a hawkish 50-bps hike creates short-term volatility and downward pressure on equity indices like Nifty. The rupee may witness temporary appreciation due to higher yields, but overall risk appetite is expected to dampen.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Nov-2026 05:30 IST",
   "score" : 8
 } ]
