@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-02T12:34:56",
-  "title" : "HDFC Bank slips; another Senior Executive departs",
-  "impact" : "HDFC Bank weakness exerts downward pressure on the Nifty index given its heavy weightage. Continued executive attrition raises governance concerns, likely keeping the index range-bound with a bearish tilt and potentially weakening the rupee due to institutional selling.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Nov-2026 12:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-02T13:05:16",
   "title" : "World's energy supply buffers have been eroded, ADNOC CEO says",
   "impact" : "Rising energy supply risks and low diesel stockpiles will likely trigger inflationary pressure, dampening overall Indian market sentiment. Expect Nifty to face resistance due to high input costs, putting downward pressure on the rupee as energy import bills swell.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong Q2 growth exceeding consensus estimates will boost investor sentiment and drive Nifty towards all-time highs. Anticipate foreign capital inflows and a strengthening Rupee against the dollar due to improved economic outlook.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Nov-2026 16:13 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2026-11-30T16:33:34",
+  "title" : "Sensex soars 1,682 pts, Nifty logs best month in 6 yrs",
+  "impact" : "The record-breaking monthly gains signal strong institutional buying and sustained investor optimism. Nifty is expected to maintain upward momentum towards psychological resistance levels, while a stronger inflow supports rupee stability against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Nov-2026 09:54 IST",
   "score" : 8
 } ]
