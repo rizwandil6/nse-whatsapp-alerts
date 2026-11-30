@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-02T06:35:11",
-  "title" : "November could favour bulls, but macro headwinds cloud outlook",
-  "impact" : "Indian markets are likely to lean bullish in November due to seasonal trends and return of FPI flows. Nifty is expected to sustain upward momentum, though elevated crude oil prices will keep the rupee under pressure and cap significant gains.",
-  "source" : "Economic Times",
-  "publishedAt" : "02-Nov-2026 06:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-02T06:35:14",
   "title" : "FPI buying returns to Dalal Street as global investors rethink AI bets",
   "impact" : "FPI buying provides short-term support to Indian indices, helping decouple from regional sell-offs. Nifty is expected to stabilize near large-cap pivots, while the rupee may find relief as capital flows reverse from the US.",
@@ -3497,5 +3490,12 @@
   "impact" : "Robust GDP growth provides a strong foundation for Indian equities, supporting Nifty at higher levels. Expectations of further rate hikes to curb inflation may increase short-term volatility, while a firmer economy helps stabilize the rupee against global headwinds.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Nov-2026 09:21 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-11-30T09:54:15",
+  "title" : "Sensex, Nifty open higher on global rebound",
+  "impact" : "Indian markets are set for a positive opening following global cues. Nifty is expected to consolidate near resistance levels ahead of GDP data. The rupee may show minor strength against the dollar amid improving risk appetite.",
+  "source" : "BusinessLine",
+  "publishedAt" : "30-Nov-2026 09:32 IST",
   "score" : 7
 } ]
