@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-02T09:43:39",
-  "title" : "Markets open higher as AI selloff boosts anti-tech trade; Reliance, Tata Steel lead gains",
-  "impact" : "The Indian market is showing positive momentum as lower crude oil prices and bond yields improve sentiment. Nifty is expected to sustain its upward trajectory, while the rupee may find support from cooling global energy costs.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Nov-2026 09:37 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-02T09:43:42",
   "title" : "Goldman hikes oil-price forecasts on ‘substantial’ supply risks",
   "impact" : "Rising oil prices act as a significant headwind for the Indian markets by fueling inflationary pressures and widening the current account deficit. Nifty is likely to face selling pressure due to FII outflows, while the Rupee is expected to weaken against the dollar due to higher import bills.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising bond yields are expected to pressure equity valuations, particularly in growth-oriented stocks. Nifty is likely to face headwinds and profit-taking, while the rupee may face depreciation pressure due to narrowing interest rate differentials.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Nov-2026 11:30 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-11-30T11:40:56",
+  "title" : "Tata Sons braces for a boardroom battle",
+  "impact" : "The boardroom dispute at the Tata holding company introduces uncertainty for the group's market valuation and governance standards. Nifty may face consolidation as investors monitor potential leadership instability and regulatory compliance delays.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Nov-2026 06:00 IST",
   "score" : 7
 } ]
