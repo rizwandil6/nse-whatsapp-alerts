@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-04T17:37:31",
-  "title" : "Union Cabinet approves ₹14,500 crore VGF scheme to develop large scale energy storage in India",
-  "impact" : "Positive sentiment for the infrastructure and green energy sectors will likely provide a boost to Nifty. The scheme reduces energy volatility risks and supports long-term industrial stability, which is neutral to slightly positive for the rupee.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "04-Nov-2026 17:24 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-04T17:37:45",
   "title" : "US: What happens next as Dems take over",
   "impact" : "Heightened US political volatility may trigger temporary FII outflows and risk-off sentiment in India. Expect Nifty to face short-term consolidation with potential rupee depreciation against the dollar due to global uncertainty.",
@@ -3497,5 +3490,12 @@
   "impact" : "Renewed FPI interest signals a shift toward mid-to-high single-digit index growth. Nifty is expected to retest previous highs as foreign liquidity support strengthens the Rupee against the dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Dec-2026 20:52 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T22:13:55",
+  "title" : "US job openings hit 2-1/2-year high in Oct",
+  "impact" : "Strong US labor data increases probability of hawkish Fed stance, potentially leading to FII outflows from India. Expect Nifty to face selling pressure due to strengthening USD and higher bond yields impacting the rupee.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Dec-2026 21:27 IST",
   "score" : 7
 } ]
