@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-03T13:50:36",
-  "title" : "Key list as midterms become referendum on Trump",
-  "impact" : "US midterm results tied to Trump create volatility in FII flows and global risk sentiment. Expect Nifty to consolidate with high intraday swings while the rupee may face pressure from a potential strengthening of the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "03-Nov-2026 13:09 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-03T14:54:04",
   "title" : "LTCG faces steep climb to get foreign investors back",
   "impact" : "Expect short-term volatility as foreign institutional investors recalibrate portfolios following LTCG tax adjustments. Nifty may face consolidation pressure near support levels while the rupee remains sensitive to potential FII outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong GST collections bolster investor confidence in domestic consumption and economic resilience. Nifty is expected to sustain a positive momentum while higher import duty revenues support the rupee stability.",
   "source" : "Economic Times",
   "publishedAt" : "01-Dec-2026 10:19 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T11:30:45",
+  "title" : "Gross GST mop-up rises 27% to over ₹2.16 lakh crore in November",
+  "impact" : "Robust GST collections signal strong domestic consumption and economic expansion, likely fueling Nifty momentum. Increased fiscal headroom should support rupee stability and sustain investor confidence in broader industrial growth.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "01-Dec-2026 11:23 IST",
   "score" : 7
 } ]
