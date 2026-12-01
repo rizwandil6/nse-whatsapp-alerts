@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-04T04:15:48",
-  "title" : "When will we know midterm election results?",
-  "impact" : "US election results will drive global risk sentiment, influencing Nifty volatility and FII flows. A strengthening USD against the INR may pressure domestic equity valuations in the short term.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Nov-2026 03:54 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-04T04:45:55",
   "title" : "What time do voting polls close today in US?",
   "impact" : "US election results create significant volatility in Indian markets with a preference for risk-off sentiment. Nifty is expected to see sharp intraday swings amid uncertainty, while the Rupee faces downward pressure due to potential dollar strengthening.",
@@ -3497,5 +3490,12 @@
   "impact" : "The economy shows structural strength led by capex and exports, suggesting a bullish bias for the Nifty as it pivots toward manufacturing. Sustained GDP growth may exert slight pressure on the rupee due to import-linked investment demand but remains fundamentally supported.",
   "source" : "Economic Times",
   "publishedAt" : "01-Dec-2026 17:17 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T20:14:51",
+  "title" : "AI demand fires up factories in Europe, Asia",
+  "impact" : "The surge in AI-driven industrial demand provides a tailwind for capital goods and export-oriented tech, supporting Nifty bullish momentum. The rupee may see mild appreciation pressure due to potential FDI inflows into high-tech manufacturing.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Dec-2026 19:41 IST",
   "score" : 7
 } ]
