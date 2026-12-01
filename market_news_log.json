@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-03T18:19:48",
-  "title" : "India's renewable energy expansion could save another $100 billion by 2030: EU Ambassador",
-  "impact" : "Positive sentiment for domestic manufacturing and energy independence. Nifty likely to see long-term support in green energy indices, with potential for rupee stabilization due to lower energy import dependence.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Nov-2026 17:49 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-03T20:50:53",
   "title" : "NSE's debut report card packs a punch",
   "impact" : "The strong performance of the country's largest exchange signals robust investor participation and market depth. This is expected to sustain positive sentiment for Nifty and reinforce stability in domestic financial markets.",
@@ -3497,5 +3490,12 @@
   "impact" : "Positive sentiment for infrastructure-heavy portfolios, likely to support Nifty in the medium term. Rupee remains stable as increased asset monetization improves long-term capital inflow.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Dec-2026 13:54 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T14:06:34",
+  "title" : "India's nuclear power ambitions for 2047 take a leap",
+  "impact" : "The commitment to large-scale nuclear expansion signals long-term industrial growth and energy security, which is structurally positive for the Nifty. The rupee is expected to remain stable as energy self-sufficiency reduces long-term import dependency.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Dec-2026 09:31 IST",
   "score" : 7
 } ]
