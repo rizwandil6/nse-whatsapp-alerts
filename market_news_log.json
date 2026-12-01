@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-03T07:27:26",
-  "title" : "Indian markets likely to open higher; Gift Nifty signals 150-point gap-up",
-  "impact" : "Indian markets are set for a strong opening with a Nifty gap-up of 150 points. Easing crude prices and geopolitical de-escalation are likely to strengthen the rupee and improve investor risk appetite.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Nov-2026 07:19 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-03T13:50:36",
   "title" : "Key list as midterms become referendum on Trump",
   "impact" : "US midterm results tied to Trump create volatility in FII flows and global risk sentiment. Expect Nifty to consolidate with high intraday swings while the rupee may face pressure from a potential strengthening of the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Robust PMI data signals strong economic momentum, likely boosting investor sentiment and Nifty 50 upward bias. Rupee is expected to stabilize or gain slightly due to increased manufacturing FDI and industrial production outlook.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Dec-2026 10:58 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T11:15:38",
+  "title" : "India's November GST collections jump 27.2%",
+  "impact" : "Strong GST collections bolster investor confidence in domestic consumption and economic resilience. Nifty is expected to sustain a positive momentum while higher import duty revenues support the rupee stability.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Dec-2026 10:19 IST",
   "score" : 7
 } ]
