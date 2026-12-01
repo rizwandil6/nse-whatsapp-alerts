@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-03T02:08:47",
-  "title" : "RIL's rally puts $8.5 billion more in Ambani's kitty",
-  "impact" : "Reliance rally provides a strong floor for the Nifty 50 and signals positive sentiment for large-cap indices. The rupee is expected to remain stable to slightly stronger due to increased foreign investor interest in Indian index heavyweights.",
-  "source" : "Economic Times",
-  "publishedAt" : "02-Nov-2026 17:24 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-03T06:10:35",
   "title" : "Small &amp; midcap funds remain top bets for investors as largecap inflows slump",
   "impact" : "The shift toward mid and small-cap segments indicates high investor risk appetite and liquidity-driven momentum. Nifty may face consolidation due to large-cap outflows while the broader market indices continue to outperform, with minimal impact on the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising crude oil prices will pressure Indian markets due to heightened import bill concerns and fiscal deficit worries. Expect Nifty to face resistance at higher levels with the Rupee likely weakening against the USD.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Dec-2026 09:52 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T10:44:38",
+  "title" : "GST collection jumps 27% to ₹2.16 lakh crore in November on festive demand",
+  "impact" : "Strong tax collections signal robust domestic demand, likely boosting investor sentiment and Nifty 50 upward momentum. The improved fiscal position supports rupee stability against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Dec-2026 10:37 IST",
   "score" : 7
 } ]
