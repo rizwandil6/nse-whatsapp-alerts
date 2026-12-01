@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-04T04:45:55",
-  "title" : "What time do voting polls close today in US?",
-  "impact" : "US election results create significant volatility in Indian markets with a preference for risk-off sentiment. Nifty is expected to see sharp intraday swings amid uncertainty, while the Rupee faces downward pressure due to potential dollar strengthening.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Nov-2026 04:27 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-04T06:31:16",
   "title" : "Trump approval plunges to 38% as polls begin to close",
   "impact" : "Global market uncertainty likely to trigger a bearish opening for Indian indices as investors flee to safe havens. Nifty may face sharp resistance at current levels due to heightened volatility and potential capital outflows. The Rupee is expected to face downward pressure against the Dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "The surge in AI-driven industrial demand provides a tailwind for capital goods and export-oriented tech, supporting Nifty bullish momentum. The rupee may see mild appreciation pressure due to potential FDI inflows into high-tech manufacturing.",
   "source" : "Economic Times",
   "publishedAt" : "01-Dec-2026 19:41 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-01T20:15:01",
+  "title" : "BPCL in talks to sell 20% stake in refinery to Aramco",
+  "impact" : "This strategic partnership signals strong FDI inflow and boosts sentiment for PSU privatization. Nifty may see a minor bullish uptick as investor confidence in state-run assets improves. The rupee could see marginal stabilization due to the anticipated large-scale dollar inflow.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Dec-2026 19:33 IST",
   "score" : 7
 } ]
