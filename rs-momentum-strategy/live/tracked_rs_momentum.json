@@ -293,5 +293,26 @@
   "entryPrice": 345.3,
   "rsRankAtEntry": 84.42307692307692,
   "salesGrowth3Y": 19
+ },
+ "AZAD": {
+  "entryDate": "2026-11-30",
+  "entryPrice": 2562.2,
+  "rsRankAtEntry": 82.34165067178503,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "HAL": {
+  "entryDate": "2026-11-30",
+  "entryPrice": 5410,
+  "rsRankAtEntry": 81.38195777351248,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "TANLA": {
+  "entryDate": "2026-11-30",
+  "entryPrice": 657.8,
+  "rsRankAtEntry": 85.79654510556622,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }

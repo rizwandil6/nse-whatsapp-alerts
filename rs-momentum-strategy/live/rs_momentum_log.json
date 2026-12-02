@@ -3184,5 +3184,26 @@
   "date": "2026-11-30",
   "price": 658.25,
   "rsRankAtEntry": 84.23076923076923
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "AZAD",
+  "date": "2026-11-30",
+  "price": 2562.2,
+  "rsRankAtEntry": 82.34165067178503
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "HAL",
+  "date": "2026-11-30",
+  "price": 5410,
+  "rsRankAtEntry": 81.38195777351248
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "TANLA",
+  "date": "2026-11-30",
+  "price": 657.8,
+  "rsRankAtEntry": 85.79654510556622
  }
 ]
