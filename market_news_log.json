@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-05T14:26:08",
-  "title" : "Nifty crosses 24,500, Sensex gains 2,070 points as crude extends slide; Bajaj finance leads rally",
-  "impact" : "The Indian equity market shows strong bullish momentum as cooling crude prices boost investor sentiment and lower import costs. Nifty is expected to sustain its breakout above 24,500 with potential for further gains. The rupee is likely to stabilize or appreciate against the dollar due to the decline in oil import bills.",
-  "source" : "BusinessLine",
-  "publishedAt" : "05-Nov-2026 14:21 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-05T14:56:20",
   "title" : "Indian equities look more attractive as AI spending concerns ease, says Uday Kotak",
   "impact" : "Stabilization of global FPI flows will improve Indian equity liquidity and strengthen investor sentiment. Nifty is expected to regain momentum toward record highs, while the rupee may find support as extreme dollar demand from AI-tech bets tapers off.",
@@ -3497,5 +3490,12 @@
   "impact" : "The sharp rupee depreciation and rising crude oil prices create a negative sentiment for Indian equities. Expect Nifty to face strong selling pressure near resistance levels as FII outflows likely intensify.",
   "source" : "BusinessLine",
   "publishedAt" : "02-Dec-2026 16:28 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-02T16:32:26",
+  "title" : "Market sell-off continues: Sensex falls 852 points, IT stocks lead losses",
+  "impact" : "The Indian market sentiment remains bearish due to sustained institutional selling and profit booking in heavyweights. Nifty 50 is likely to face near-term pressure testing support at 25,500 while the rupee faces headwinds from consistent FII outflows.",
+  "source" : "BusinessLine",
+  "publishedAt" : "02-Dec-2026 16:25 IST",
   "score" : 7
 } ]
