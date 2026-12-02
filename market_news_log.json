@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-05T16:59:29",
-  "title" : "Diwali Street! Sensex glows with 2,000-pt fireworks",
-  "impact" : "The sharp 2,000-point rally signals a strong bullish sentiment and a festive shift in investor confidence. Nifty is expected to sustain momentum toward record highs with the rupee likely finding support from increased foreign institutional inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "05-Nov-2026 09:32 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-05T17:14:39",
   "title" : "Adani Ports inks €2.56-billion deal to buy Europe’s second-largest liquid storage operator",
   "impact" : "This signals significant global expansion for Indian infrastructure firms, boosting investor sentiment toward cross-border M&A capabilities. Nifty may see a minor lift in the infrastructure space, with minimal impact on the rupee due to the scale of capital outflow.",
@@ -3497,5 +3490,12 @@
   "impact" : "Promoter buying in India's largest market cap stock bolsters sentiment for Nifty 50, potentially triggering a broader index rebound. Currency impact is likely neutral to marginally positive due to increased investor confidence in large-cap domestic value.",
   "source" : "Economic Times",
   "publishedAt" : "02-Dec-2026 15:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-02T19:39:44",
+  "title" : "India's retail and MSME loans may more than double to ₹308 lakh crore by FY30: Nomura",
+  "impact" : "The projected credit growth signals robust domestic consumption and private capex recovery. Nifty is expected to remain bullish as banks benefit from credit expansion, though the rupee may face pressure from higher import-linked credit demand.",
+  "source" : "BusinessLine",
+  "publishedAt" : "02-Dec-2026 19:33 IST",
   "score" : 7
 } ]
