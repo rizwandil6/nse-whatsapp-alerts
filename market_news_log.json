@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-06T04:34:21",
-  "title" : "Worst US stock rout since 2020 leaves virtually nowhere to hide as Nasdaq plunges 6.4%, Dow sheds 1,833 points",
-  "impact" : "Indian markets are expected to witness a sharp gap-down opening tracking the global sell-off. Nifty will likely test lower support levels as FII selling intensifies, while the rupee may face downward pressure due to safe-haven demand for the US dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "06-Nov-2026 04:23 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-06T04:49:24",
   "title" : "Wall Street fear gauge soars as retail traders bolt amid market rout",
   "impact" : "Global volatility and tech-led sell-offs will likely trigger a gap-down opening for the Nifty 50. Expect significant FII outflows and a weakening Rupee as risk-off sentiment dominates local equity indices.",
@@ -3497,5 +3490,12 @@
   "impact" : "Prolonged El Nino poses significant risks to monsoon patterns, potentially spiking food inflation and pressuring the Nifty. Expect volatility in the INR due to potential import-driven inflation and supply-side constraints.",
   "source" : "BusinessLine",
   "publishedAt" : "03-Dec-2026 12:49 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-03T15:32:20",
+  "title" : "Domestic investors pump ₹1.29 lakh crore into AIFs in 2 years: Crisil",
+  "impact" : "Strong institutional inflows provide structural liquidity support to Indian equities, cushioning the Nifty against global volatility. The increased capital availability strengthens the rupee by boosting investor confidence and capital account stability.",
+  "source" : "BusinessLine",
+  "publishedAt" : "03-Dec-2026 15:21 IST",
   "score" : 7
 } ]
