@@ -314,5 +314,26 @@
   "rsRankAtEntry": 85.79654510556622,
   "salesGrowth3Y": null,
   "fundamentalsPending": true
+ },
+ "AXISCADES": {
+  "entryDate": "2026-12-01",
+  "entryPrice": 1893.7,
+  "rsRankAtEntry": 80.42226487523992,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "FINCABLES": {
+  "entryDate": "2026-12-01",
+  "entryPrice": 1222,
+  "rsRankAtEntry": 82.91746641074856,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "FORCEMOT": {
+  "entryDate": "2026-12-01",
+  "entryPrice": 22725,
+  "rsRankAtEntry": 80.80614203454894,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }

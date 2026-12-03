@@ -3205,5 +3205,26 @@
   "date": "2026-11-30",
   "price": 657.8,
   "rsRankAtEntry": 85.79654510556622
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "AXISCADES",
+  "date": "2026-12-01",
+  "price": 1893.7,
+  "rsRankAtEntry": 80.42226487523992
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "FINCABLES",
+  "date": "2026-12-01",
+  "price": 1222,
+  "rsRankAtEntry": 82.91746641074856
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "FORCEMOT",
+  "date": "2026-12-01",
+  "price": 22725,
+  "rsRankAtEntry": 80.80614203454894
  }
 ]
