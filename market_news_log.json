@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-06T06:19:33",
-  "title" : "BSE market cap crosses Rs 500 lakh crore driven by IPOs, steady recovery",
-  "impact" : "The record milestone reinforces structural growth, signaling a strong recovery phase for the Indian equity market. Nifty is expected to maintain upward momentum driven by liquidity, while stable crude oil prices provide a positive tailwind for the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "06-Nov-2026 05:47 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-06T06:19:35",
   "title" : "Demat account additions hit 9-month high in October as IPO boom draws investors",
   "impact" : "The record surge in retail participation via IPOs provides a liquidity cushion for the Nifty, though valuation concerns in broader markets may persist. The Rupee is expected to remain stable as high primary market inflows attract foreign capital interest.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising oil import costs exert inflationary pressure and increase the trade deficit, potentially pressuring the INR. The Nifty may see volatility as higher energy costs squeeze corporate margins, though stable tariff news provides a minor cushion.",
   "source" : "https://www.thehindu.com/business/Economy/?service=rss",
   "publishedAt" : "03-Dec-2026 16:24 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-03T16:42:23",
+  "title" : "India gets a spot in Goldman Sachs' 2027 growth map",
+  "impact" : "Goldman Sachs' positive outlook reinforces India as a preferred long-term destination for global institutional capital. Nifty is expected to sustain upward momentum as FII inflows increase, providing support to the Rupee against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "03-Dec-2026 13:38 IST",
   "score" : 7
 } ]
