@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-07T15:06:48",
-  "title" : "Jefferies warns AI investment cycle may have peaked; raises India allocation to 14%",
-  "impact" : "Increased allocation by a major brokerage strengthens FII inflows, providing a bullish cushion for the Nifty 50. The rupee is expected to remain stable or appreciate slightly against the dollar as capital flows into Indian equities.",
-  "source" : "BusinessLine",
-  "publishedAt" : "07-Nov-2026 15:03 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-07T15:07:06",
   "title" : "FIIs pump Rs 45,960 crore into Indian stocks in a week; is the tide finally turning for Dalal Street?",
   "impact" : "The Indian market is showing strong bullish momentum driven by record FII inflows and a massive relief rally. Nifty is expected to sustain upward pressure if it holds key support levels, while lower crude prices provide tailwinds for the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising interest rates will likely dampen investor sentiment and trigger profit booking in interest-sensitive sectors. Nifty is expected to face immediate overhead resistance as borrowing costs increase. The rupee may witness short-term volatility due to potential shifts in foreign capital flows.",
   "source" : "Economic Times",
   "publishedAt" : "04-Dec-2026 10:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-04T15:06:47",
+  "title" : "US firms pour $46 billion into India's tech sector",
+  "impact" : "Strong foreign direct investment bolsters investor confidence, likely pushing Nifty toward a bullish breakout. Increased dollar inflows will provide support to the Rupee against volatility.",
+  "source" : "Economic Times",
+  "publishedAt" : "04-Dec-2026 14:44 IST",
   "score" : 7
 } ]
