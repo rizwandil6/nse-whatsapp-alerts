@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-06T17:17:02",
-  "title" : "Sensex roars with 1,718-point Diwali blockbuster",
-  "impact" : "The record-breaking Diwali surge signals a strong positive sentiment shift and renewed buyer confidence in Indian equities. Nifty is expected to sustain momentum near its recent highs with the rupee finding support due to increased foreign investor interest.",
-  "source" : "Economic Times",
-  "publishedAt" : "06-Nov-2026 10:48 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-06T18:33:18",
   "title" : "Sensex today | Stock Market Highlights: Stock markets on fire; Sensex jumps 1,718 points, Nifty reclaims 25,000",
   "impact" : "The Indian market exhibits strong bullish momentum as indices decouple from global volatility. Nifty is expected to sustain its recovery above 25,000, while falling crude oil prices provide a tailwind for the rupee.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "04-Dec-2026 09:25 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-04T09:31:56",
+  "title" : "RBI MPC Meeting LIVE updates: Repo rate decision today, economists expect 25 or 50 basis point hike",
+  "impact" : "The interest rate hike is expected to trigger short-term volatility in the Nifty as liquidity tightens. The rupee may gain strength against the dollar due to higher interest rate differentials, potentially pressuring export-oriented sectors.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "04-Dec-2026 09:27 IST",
+  "score" : 8
 } ]
