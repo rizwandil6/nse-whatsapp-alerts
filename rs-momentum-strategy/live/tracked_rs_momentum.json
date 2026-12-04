@@ -298,42 +298,18 @@
   "entryDate": "2026-11-30",
   "entryPrice": 2562.2,
   "rsRankAtEntry": 82.34165067178503,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "HAL": {
-  "entryDate": "2026-11-30",
-  "entryPrice": 5410,
-  "rsRankAtEntry": 81.38195777351248,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "TANLA": {
-  "entryDate": "2026-11-30",
-  "entryPrice": 657.8,
-  "rsRankAtEntry": 85.79654510556622,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "AXISCADES": {
-  "entryDate": "2026-12-01",
-  "entryPrice": 1893.7,
-  "rsRankAtEntry": 80.42226487523992,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "FINCABLES": {
-  "entryDate": "2026-12-01",
-  "entryPrice": 1222,
-  "rsRankAtEntry": 82.91746641074856,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
+  "salesGrowth3Y": 34
  },
  "FORCEMOT": {
   "entryDate": "2026-12-01",
   "entryPrice": 22725,
   "rsRankAtEntry": 80.80614203454894,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
+  "salesGrowth3Y": 22
+ },
+ "MARKSANS": {
+  "entryDate": "2026-12-02",
+  "entryPrice": 286.8,
+  "rsRankAtEntry": 80.23032629558541,
+  "salesGrowth3Y": 17
  }
 }

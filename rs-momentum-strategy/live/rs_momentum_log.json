@@ -3226,5 +3226,57 @@
   "date": "2026-12-01",
   "price": 22725,
   "rsRankAtEntry": 80.80614203454894
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "MARKSANS",
+  "date": "2026-12-02",
+  "price": 286.8,
+  "rsRankAtEntry": 80.23032629558541,
+  "salesGrowth3Y": 17
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "AZAD",
+  "date": "2026-12-04",
+  "price": 2562.2,
+  "rsRankAtEntry": 82.34165067178503,
+  "salesGrowth3Y": 34
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "HAL",
+  "date": "2026-12-04",
+  "price": 5410,
+  "rsRankAtEntry": 81.38195777351248
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "TANLA",
+  "date": "2026-12-04",
+  "price": 657.8,
+  "rsRankAtEntry": 85.79654510556622
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "AXISCADES",
+  "date": "2026-12-04",
+  "price": 1893.7,
+  "rsRankAtEntry": 80.42226487523992
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "FINCABLES",
+  "date": "2026-12-04",
+  "price": 1222,
+  "rsRankAtEntry": 82.91746641074856
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "FORCEMOT",
+  "date": "2026-12-04",
+  "price": 22725,
+  "rsRankAtEntry": 80.80614203454894,
+  "salesGrowth3Y": 22
  }
 ]
