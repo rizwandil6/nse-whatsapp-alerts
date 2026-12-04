@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-07T10:17:16",
-  "title" : "Dollar jumps after strong US payrolls report",
-  "impact" : "The Indian market faces downward pressure as a stronger dollar and rising US Treasury yields lead to FII outflows. The INR is expected to weaken, and the Nifty will likely trade with a bearish bias amid global risk-off sentiment.",
-  "source" : "Economic Times",
-  "publishedAt" : "07-Nov-2026 09:41 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-07T10:32:30",
   "title" : "Iran's Qeshm Island rocked by new missile strikes",
   "impact" : "Geopolitical escalation in the Middle East will likely trigger a risk-off sentiment in Indian equity markets. Nifty is expected to see a sharp gap-down opening with elevated volatility, while the rupee may weaken further against the dollar due to rising crude oil prices.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "04-Dec-2026 12:24 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-04T12:34:32",
+  "title" : "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
+  "impact" : "The upward revision to GDP growth signals long-term macroeconomic strength, likely fueling a bullish sentiment across Nifty 50. Improved economic outlook should attract foreign institutional inflows, providing underlying support to the Indian Rupee against the dollar.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "04-Dec-2026 12:28 IST",
+  "score" : 8
 } ]
