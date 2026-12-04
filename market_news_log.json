@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-06T19:18:40",
-  "title" : "Retail inflation may breach 6% in October amid rising food prices",
-  "impact" : "Sticky inflation will likely push Nifty lower as rate cut expectations for December are deferred. Rupee is expected to face depreciation pressure against the dollar due to lower real interest rate differentials.",
-  "source" : "BusinessLine",
-  "publishedAt" : "06-Nov-2026 19:05 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-06T19:18:42",
   "title" : "₹20 tn Diwali boost as Nifty hits multi-year high",
   "impact" : "The multi-year high in Nifty indicates strong investor optimism and robust liquidity inflows during the festive season. Nifty is expected to maintain upward momentum while the rupee may show slight appreciation supported by increased foreign sentiment.",
@@ -3497,5 +3490,12 @@
   "impact" : "The sharp rate hike signals an aggressive tightening cycle, leading to near-term volatility and a correction in Nifty indices. The rupee is expected to stabilize or gain slightly against the dollar as higher yields attract capital inflows.",
   "source" : "BusinessLine",
   "publishedAt" : "04-Dec-2026 10:23 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2026-12-04T10:47:57",
+  "title" : "RBI raises FY27 growth forecast to 7.5%, hikes rates",
+  "impact" : "The interest rate hike signals a contractionary policy shift, likely putting pressure on Nifty in the near term. The rupee may appreciate due to higher yields, though high growth forecasts provide a supportive floor.",
+  "source" : "Economic Times",
+  "publishedAt" : "04-Dec-2026 10:10 IST",
   "score" : 8
 } ]
