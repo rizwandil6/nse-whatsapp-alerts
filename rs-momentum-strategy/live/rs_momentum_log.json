@@ -3278,5 +3278,12 @@
   "price": 22725,
   "rsRankAtEntry": 80.80614203454894,
   "salesGrowth3Y": 22
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "PETRONET",
+  "date": "2026-12-03",
+  "price": 345,
+  "rsRankAtEntry": 80.80614203454894
  }
 ]
