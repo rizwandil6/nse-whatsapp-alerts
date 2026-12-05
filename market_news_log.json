@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-09T14:46:21",
-  "title" : "India presses power reset amid wars &amp; AI shadow",
-  "impact" : "Global geopolitical uncertainty and AI-driven energy demand lead to market volatility. Nifty may face consolidation near resistance as investors prioritize energy security and infrastructure stability, while the rupee remains pressured by oil price fluctuations.",
-  "source" : "Economic Times",
-  "publishedAt" : "09-Nov-2026 14:11 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-09T14:46:46",
   "title" : "HSBC, Citi turn bullish as Indian stocks draw record inflows",
   "impact" : "The sentiment shift suggests sustained momentum for Indian equities with Nifty targets upgraded to 28,000. Foreign inflows are likely to support rupee stability despite volatility from profit booking.",
@@ -3497,5 +3490,12 @@
   "impact" : "The news poses a significant sentiment risk for the Indian IT sector, potentially leading to increased volatility in the Nifty IT index. The uncertainty surrounding visa approvals may trigger currency pressure on the Rupee due to potential repatriation concerns.",
   "source" : "Economic Times",
   "publishedAt" : "05-Dec-2026 18:29 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-05T21:38:18",
+  "title" : "Saudi urges civilians to evacuate oil facility",
+  "impact" : "The news raises geopolitical tensions leading to potential spikes in global crude oil prices. This is expected to pressure Nifty towards lower levels due to inflation concerns and create downward pressure on the Indian Rupee against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "05-Dec-2026 21:02 IST",
   "score" : 7
 } ]
