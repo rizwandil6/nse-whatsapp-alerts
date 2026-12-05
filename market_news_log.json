@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-09T13:14:44",
-  "title" : "HSBC, Citi turn bullish as domestic markets draw record inflows",
-  "impact" : "Foreign institutional inflows are expected to bolster Nifty 50 toward all-time highs as sentiment shifts toward cyclical and domestic growth. The rupee is likely to remain stable or appreciate slightly against the dollar due to sustained capital inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "09-Nov-2026 13:06 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-09T14:46:21",
   "title" : "India presses power reset amid wars &amp; AI shadow",
   "impact" : "Global geopolitical uncertainty and AI-driven energy demand lead to market volatility. Nifty may face consolidation near resistance as investors prioritize energy security and infrastructure stability, while the rupee remains pressured by oil price fluctuations.",
@@ -3497,5 +3490,12 @@
   "impact" : "The government asset monetization progress signals strong fiscal discipline and increased capital expenditure capacity. Nifty is expected to trend upward as investor confidence grows, with moderate support for the rupee due to potential foreign inflows.",
   "source" : "Economic Times",
   "publishedAt" : "05-Dec-2026 16:05 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-05T18:52:50",
+  "title" : "US launches nationwide H-1B, PERM audit",
+  "impact" : "The news poses a significant sentiment risk for the Indian IT sector, potentially leading to increased volatility in the Nifty IT index. The uncertainty surrounding visa approvals may trigger currency pressure on the Rupee due to potential repatriation concerns.",
+  "source" : "Economic Times",
+  "publishedAt" : "05-Dec-2026 18:29 IST",
   "score" : 7
 } ]
