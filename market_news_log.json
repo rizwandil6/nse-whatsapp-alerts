@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-09T17:03:42",
-  "title" : "India's investment outlook strengthens",
-  "impact" : "The positive capex outlook and corporate revenue growth provide a bullish tailwind for the Nifty, suggesting sustained index strength. Easing energy price concerns should stabilize the rupee by narrowing the current account deficit.",
-  "source" : "Economic Times",
-  "publishedAt" : "09-Nov-2026 16:44 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-09T18:34:58",
   "title" : "HSBC upgrades India to Overweight, cuts China to Neutral in Asia strategy shift",
   "impact" : "HSBC upgrade will likely trigger significant FII inflows into Indian equities, boosting Nifty towards immediate resistance levels. Sustained credit growth supports a bullish trend for the INR against the USD.",
@@ -3497,5 +3490,12 @@
   "impact" : "Development of strategic infrastructure in the Northeast boosts long-term capital expenditure sentiment. Nifty is expected to remain positive with a bias toward infrastructure and defense, while the rupee remains stable amid regional stability gains.",
   "source" : "Economic Times",
   "publishedAt" : "06-Dec-2026 07:41 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-06T12:25:47",
+  "title" : "Iran's oil income could hit zero for first time in 47 years",
+  "impact" : "Global oil supply concerns will likely increase volatility and trigger a bearish trend for Indian indices. Nifty may face downward pressure due to elevated input costs, while the rupee is expected to weaken against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "06-Dec-2026 07:20 IST",
   "score" : 7
 } ]
