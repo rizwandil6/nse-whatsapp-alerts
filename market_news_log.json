@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-09T23:56:19",
-  "title" : "US market remains tied to tech stocks despite sharp AI sell-off",
-  "impact" : "Global tech volatility and US sector concentration risks will likely pressure Indian IT and high-beta stocks. Nifty is expected to witness consolidation or downward bias while the Rupee faces potential volatility from global capital flow shifts.",
-  "source" : "Economic Times",
-  "publishedAt" : "09-Nov-2026 16:46 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-10T00:11:24",
   "title" : "5 reasons why Wall Street added $1.5T today",
   "impact" : "The positive US cues and tech-led rally will likely trigger a bullish opening for Indian indices. Nifty is expected to test higher resistance levels as IT and energy sectors gain momentum, while lower oil prices provide relief to the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical risk in the Hormuz strait will likely trigger a risk-off sentiment in the Indian equity markets. Expect Nifty to open lower with volatility as crude oil price spikes exert upward pressure on inflation and weaken the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "06-Dec-2026 17:43 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-06T19:14:15",
+  "title" : "Mutual Funds raise banking bets as credit growth, asset quality improve",
+  "impact" : "The increased institutional confidence in banking suggests a stable Nifty outlook as financials hold significant index weight. Robust credit growth signals economic expansion and likely strengthens the rupee against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "06-Dec-2026 18:52 IST",
   "score" : 7
 } ]
