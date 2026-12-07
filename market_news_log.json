@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-10T03:27:49",
-  "title" : "US stocks: Dow rockets 1,100 points, S&amp;P over 2% as oil slide cools inflation worries; Nvidia slumps",
-  "impact" : "Global sentiment recovery and falling crude oil prices will likely trigger a positive opening for Nifty, with cooling inflation fears boosting domestic investor sentiment. The rupee is expected to strengthen as lower oil prices reduce import bill pressures.",
-  "source" : "Economic Times",
-  "publishedAt" : "10-Nov-2026 02:44 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-10T06:58:27",
   "title" : "Fossil fuel emissions fall due to Iran war, RE",
   "impact" : "Heightened geopolitical risk from the Iran conflict and soaring oil prices create volatility in the Indian market. Nifty may face consolidation due to import-cost inflation and rupee depreciation against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "The push for cheaper AI intelligence accelerates digital transformation for Indian enterprises. Expect a bullish bias for Nifty IT with moderate positive sentiment for the rupee due to potential service export growth.",
   "source" : "Economic Times",
   "publishedAt" : "07-Dec-2026 08:47 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-07T10:02:45",
+  "title" : "Crude oil price today: Brent futures gain on fresh reports of attacks on vessels",
+  "impact" : "Rising crude oil prices are likely to weigh on Indian markets, potentially dragging Nifty lower due to inflationary concerns. The rupee is expected to face downward pressure as the import bill widens and oil marketing margins tighten.",
+  "source" : "BusinessLine",
+  "publishedAt" : "07-Dec-2026 09:50 IST",
   "score" : 7
 } ]
