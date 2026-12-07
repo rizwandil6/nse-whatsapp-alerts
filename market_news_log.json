@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-10T01:27:39",
-  "title" : "Citi downgrades US stocks to 'neutral' as AI sell-off, regulatory risks mount",
-  "impact" : "Indian markets will likely face near-term volatility due to global risk-off sentiment and contagion from US tech corrections. Nifty may witness profit booking in IT heavyweights, while the rupee could face pressure from FII outflows seeking safety.",
-  "source" : "Economic Times",
-  "publishedAt" : "10-Nov-2026 00:42 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-10T03:27:49",
   "title" : "US stocks: Dow rockets 1,100 points, S&amp;P over 2% as oil slide cools inflation worries; Nvidia slumps",
   "impact" : "Global sentiment recovery and falling crude oil prices will likely trigger a positive opening for Nifty, with cooling inflation fears boosting domestic investor sentiment. The rupee is expected to strengthen as lower oil prices reduce import bill pressures.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rate hikes increase borrowing costs, pressuring equity valuations and liquidity. Nifty likely faces short-term volatility or correction as cost of capital rises, while rupee may find support from interest rate differentials.",
   "source" : "Economic Times",
   "publishedAt" : "07-Dec-2026 00:26 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-07T09:17:27",
+  "title" : "AI's next frontier is cheaper intelligence: Nadella",
+  "impact" : "The push for cheaper AI intelligence accelerates digital transformation for Indian enterprises. Expect a bullish bias for Nifty IT with moderate positive sentiment for the rupee due to potential service export growth.",
+  "source" : "Economic Times",
+  "publishedAt" : "07-Dec-2026 08:47 IST",
   "score" : 7
 } ]
