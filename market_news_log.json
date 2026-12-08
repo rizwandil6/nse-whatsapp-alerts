@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-11T14:18:27",
-  "title" : "Moody’s ups growth forecast for India to 7%, cautions high inflation",
-  "impact" : "The upgrade to 7 percent growth provides a strong medium-term bullish signal for Indian equities. However, Nifty may face short-term volatility due to inflation and interest rate concerns, with the rupee likely remaining pressured against a strong dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "11-Nov-2026 14:00 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-11T14:34:40",
   "title" : "Iran says tanker struck mine",
   "impact" : "Heightened geopolitical tension in the Strait of Hormuz will trigger a sharp spike in global crude oil prices. This creates severe headwinds for the Indian market, likely pushing Nifty lower and putting significant downward pressure on the rupee due to higher import costs.",
@@ -3497,5 +3490,12 @@
   "impact" : "HDFCBANK carries high weightage in Nifty, so leadership changes cause temporary volatility in banking indices. The broader market sentiment may face pressure until stability is signaled, though rupee impact remains neutral.",
   "source" : "Economic Times",
   "publishedAt" : "08-Dec-2026 11:48 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-08T14:20:03",
+  "title" : "India eyes trade hat-trick with US, EU and Canada",
+  "impact" : "New trade agreements with major Western economies should boost investor sentiment and long-term export growth. Expect a Nifty upward bias on macro stability and moderate rupee appreciation due to increased forex inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "08-Dec-2026 11:14 IST",
   "score" : 7
 } ]
