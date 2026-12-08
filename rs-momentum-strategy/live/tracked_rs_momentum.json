@@ -162,12 +162,6 @@
   "rsRankAtEntry": 84.61538461538461,
   "salesGrowth3Y": 66
  },
- "PRUDENT": {
-  "entryDate": "2026-09-17",
-  "entryPrice": 3501.6,
-  "rsRankAtEntry": 82.8740157480315,
-  "salesGrowth3Y": 30
- },
  "SHAILY": {
   "entryDate": "2026-09-17",
   "entryPrice": 3149.8,
@@ -316,6 +310,34 @@
   "entryDate": "2026-12-03",
   "entryPrice": 345,
   "rsRankAtEntry": 80.80614203454894,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "LTTS": {
+  "entryDate": "2026-12-06",
+  "entryPrice": 4503.9,
+  "rsRankAtEntry": 84.45297504798465,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "METROPOLIS": {
+  "entryDate": "2026-12-06",
+  "entryPrice": 631.2,
+  "rsRankAtEntry": 80.61420345489442,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "PRIVISCL": {
+  "entryDate": "2026-12-06",
+  "entryPrice": 3894.5,
+  "rsRankAtEntry": 80.03838771593091,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "TECHM": {
+  "entryDate": "2026-12-06",
+  "entryPrice": 963.05,
+  "rsRankAtEntry": 84.26103646833013,
   "salesGrowth3Y": null,
   "fundamentalsPending": true
  }

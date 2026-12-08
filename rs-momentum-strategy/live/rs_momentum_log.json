@@ -3285,5 +3285,40 @@
   "date": "2026-12-03",
   "price": 345,
   "rsRankAtEntry": 80.80614203454894
+ },
+ {
+  "type": "EXIT",
+  "symbol": "PRUDENT",
+  "date": "2026-12-06",
+  "price": 2729.7,
+  "pnlPct": -22.04420836189171
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "LTTS",
+  "date": "2026-12-06",
+  "price": 4503.9,
+  "rsRankAtEntry": 84.45297504798465
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "METROPOLIS",
+  "date": "2026-12-06",
+  "price": 631.2,
+  "rsRankAtEntry": 80.61420345489442
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "PRIVISCL",
+  "date": "2026-12-06",
+  "price": 3894.5,
+  "rsRankAtEntry": 80.03838771593091
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "TECHM",
+  "date": "2026-12-06",
+  "price": 963.05,
+  "rsRankAtEntry": 84.26103646833013
  }
 ]
