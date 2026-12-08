@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-11T13:17:49",
-  "title" : "Moody's raises India's FY27 growth estimate to 7% on broad-based momentum",
-  "impact" : "The upgrade to 7 percent growth reinforces a bullish macro outlook for Indian equities, supporting Nifty toward record highs. Foreign inflows may stabilize the rupee despite persistent inflationary concerns.",
-  "source" : "BusinessLine",
-  "publishedAt" : "11-Nov-2026 13:16 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-11T13:48:11",
   "title" : "Indices hold gains at noon; M&M, IndiGo top Nifty charts as IT stocks drag",
   "impact" : "Indian markets are showing strong bullish momentum driven by heavyweights, with Nifty likely to sustain above 25,200. The sharp rally in indices is expected to provide stability to the rupee against the USD.",
@@ -3497,5 +3490,12 @@
   "impact" : "Logistics efficiency improvements are a structural tailwind for Indian industrial growth. Expect Nifty to remain bullish with increased momentum in infrastructure and manufacturing segments, though the rupee will likely remain stable as cost-cutting improves export competitiveness.",
   "source" : "Economic Times",
   "publishedAt" : "08-Dec-2026 12:23 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-08T13:33:20",
+  "title" : "Siemens sees India entering a ‘very strong’ investment cycle",
+  "impact" : "The positive outlook on India's investment cycle supports a bullish Nifty trend driven by increased private capex. The rupee is expected to remain stable to slightly firmer as long-term foreign direct investment inflows improve sentiment.",
+  "source" : "BusinessLine",
+  "publishedAt" : "08-Dec-2026 13:18 IST",
   "score" : 7
 } ]
