@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-11T10:16:37",
-  "title" : "Markets surge after Diwali; Nifty crosses 25,350 as FII inflows hit ₹53,170 crore this month",
-  "impact" : "The market sentiment is strongly bullish following robust FII inflows and cooling crude oil prices. Nifty is expected to sustain its momentum above 25,350 while the rupee may witness marginal strengthening due to increased foreign capital infusion.",
-  "source" : "BusinessLine",
-  "publishedAt" : "11-Nov-2026 10:10 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-11T10:46:49",
   "title" : "Bond yields spike most since tariff meltdown on rate-hike bets",
   "impact" : "Rising global bond yields will likely trigger FII outflows from Indian equities, causing a bearish trend. Expect Nifty to face strong overhead resistance and the Rupee to remain under pressure against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "India is positioned as a primary alternative global supply chain hub, driving strong institutional inflows. Nifty is expected to trend upward toward record highs, while the rupee benefits from robust foreign direct investment sentiments.",
   "source" : "Economic Times",
   "publishedAt" : "07-Dec-2026 21:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-08T08:09:11",
+  "title" : "India needs a Trump card to tackle US tariffs",
+  "impact" : "Protectionist US trade policies could trigger volatility in Indian indices by pressuring export-heavy sectors. Nifty may face consolidation near support levels as the Rupee weakens against the Dollar due to capital outflow risks.",
+  "source" : "Economic Times",
+  "publishedAt" : "07-Dec-2026 23:18 IST",
   "score" : 7
 } ]
