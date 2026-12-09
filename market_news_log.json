@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T12:32:24",
-  "title" : "$2 bn inflow looms as MSCI adds, cuts Indian stocks",
-  "impact" : "The $2 billion passive inflow provides strong technical support for the Nifty, helping to stabilize indices against FII selling. The rupee is expected to remain range-bound as the inflow offsets outflow pressures.",
-  "source" : "Economic Times",
-  "publishedAt" : "12-Nov-2026 08:40 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-12T13:52:15",
   "title" : "Renewables save India $100 billion in fuel imports",
   "impact" : "Positive macro sentiment as reduced import bills strengthen the current account and balance of payments. Nifty is expected to maintain upward momentum with the Rupee gaining stability against the USD due to decreased oil-linked demand.",
@@ -3497,5 +3490,12 @@
   "impact" : "The upward revision in GDP growth fosters a bullish long-term outlook for the Indian markets, though immediate Nifty volatility is expected due to sticky inflation concerns. Persistent inflation and elevated interest rates exert sustained pressure on the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "09-Dec-2026 13:37 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-09T15:07:28",
+  "title" : "ADB raises India’s growth forecast by 10 bps to 7.1% for FY27",
+  "impact" : "The upward revision to 7.1% growth reinforces India's resilient macro narrative, likely driving Nifty toward fresh highs. Sustained growth optimism is expected to support the rupee against volatility.",
+  "source" : "BusinessLine",
+  "publishedAt" : "09-Dec-2026 15:01 IST",
   "score" : 7
 } ]
