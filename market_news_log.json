@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-11T21:12:54",
-  "title" : "STT collection jumps 50% during April-November",
-  "impact" : "The record surge in STT collection signals high trading volumes and robust retail participation, likely sustaining bullish momentum for brokerage firms and exchange-linked entities. Nifty is expected to maintain upward bias on strong liquidity, though the rupee may face marginal pressure due to potential FII outflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "11-Nov-2026 21:09 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-11T21:28:00",
   "title" : "Crude oil prices may fall to $75 by December as West Asia tensions ease",
   "impact" : "Lower crude prices will bolster Nifty by reducing India's current account deficit and cooling inflation. The rupee is expected to stabilize or appreciate against the dollar, enhancing foreign institutional investor inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "The market remains in a consolidation phase near record highs as investors await the outcome of the Federal Reserve policy meeting. Nifty is likely to trade with volatility while the rupee remains under pressure against the dollar ahead of the global interest rate guidance.",
   "source" : "BusinessLine",
   "publishedAt" : "09-Dec-2026 09:44 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-09T10:08:58",
+  "title" : "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+  "impact" : "Global liquidity tightening and rising sovereign yields pose a risk to Indian equity valuations. Nifty may face volatility and consolidation as foreign institutional investors turn cautious. Rupee likely to face downward pressure due to dollar strength amidst global debt competition.",
+  "source" : "BusinessLine",
+  "publishedAt" : "09-Dec-2026 09:27 IST",
   "score" : 7
 } ]
