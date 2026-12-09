@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T09:30:17",
-  "title" : "Nvidia crashes 10% on Huang-less co future",
-  "impact" : "Indian markets are likely to face negative sentiment due to Nvidia being a global bellwether for the AI and semiconductor rally. Nifty is expected to witness short-term volatility as global risk appetite contracts, while the rupee may face pressure from foreign institutional investor outflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "12-Nov-2026 08:51 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-12T10:30:31",
   "title" : "FII drive Nifty rally; all eyes on inflation print",
   "impact" : "Continued FII inflows are providing strong upward momentum to the Nifty. Investors remain cautious ahead of CPI inflation data which will dictate the RBI monetary policy trajectory and rupee stability.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "09-Dec-2026 11:49 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-09T13:15:14",
+  "title" : "8th CPC: 5 payouts that will be impacted",
+  "impact" : "The implementation of the 8th CPC is expected to boost consumer spending and drive Nifty higher via increased domestic demand. The rupee may face slight pressure due to increased fiscal spending but remains stable on strong economic growth indicators.",
+  "source" : "Economic Times",
+  "publishedAt" : "09-Dec-2026 12:45 IST",
+  "score" : 7
 } ]
