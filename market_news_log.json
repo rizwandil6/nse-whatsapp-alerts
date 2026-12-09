@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T19:05:07",
-  "title" : "Retail inflation crosses RBI’s upper limit for first time in two years, comes in at 6.1% in October 2026",
-  "impact" : "Heightened inflation expectations will likely trigger a bearish sentiment across Indian equities. Nifty faces significant resistance and potential correction as rate cut hopes diminish, while the rupee is expected to weaken against the dollar due to macro instability.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "12-Nov-2026 18:53 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-12T19:51:04",
   "title" : "PLI schemes attract ₹2.40 lakh crore investment, generate ₹22.66 lakh crore production",
   "impact" : "The positive manufacturing data reinforces India's long-term growth narrative, likely boosting Nifty sentiment toward record highs. Foreign institutional inflows may increase, providing modest support to the rupee against the dollar.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "09-Dec-2026 18:02 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-10T01:00:23",
+  "title" : "U.S. Fed raises interest rates despite extraordinary Trump pressure",
+  "impact" : "The US rate hike exerts downward pressure on Indian indices as foreign institutional investors pull liquidity. Expect Nifty volatility with a bearish bias and potential depreciation of the Indian Rupee.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "10-Dec-2026 00:53 IST",
+  "score" : 7
 } ]
