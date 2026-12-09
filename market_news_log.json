@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-11T21:28:00",
-  "title" : "Crude oil prices may fall to $75 by December as West Asia tensions ease",
-  "impact" : "Lower crude prices will bolster Nifty by reducing India's current account deficit and cooling inflation. The rupee is expected to stabilize or appreciate against the dollar, enhancing foreign institutional investor inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "11-Nov-2026 21:24 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-11T21:28:07",
   "title" : "India raises fertilizer subsidy by 64%, vastly overshooting budget estimates amid global price surge",
   "impact" : "The significant fiscal slippage may pressure the Nifty due to inflation concerns and potential for higher government borrowing. The rupee could face downward pressure as the fiscal deficit widens and inflationary expectations rise.",
@@ -3497,5 +3490,12 @@
   "impact" : "Global liquidity tightening and rising sovereign yields pose a risk to Indian equity valuations. Nifty may face volatility and consolidation as foreign institutional investors turn cautious. Rupee likely to face downward pressure due to dollar strength amidst global debt competition.",
   "source" : "BusinessLine",
   "publishedAt" : "09-Dec-2026 09:27 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-09T10:24:07",
+  "title" : "Crude oil prices edge higher on reports of continued attacks on vessels, energy infrastructure",
+  "impact" : "Rising crude oil prices will pressure Indian markets by increasing the import bill and widening the current account deficit. Expect Nifty to face volatility as the rupee likely weakens against the dollar, dampening sentiment for consumption-heavy sectors.",
+  "source" : "BusinessLine",
+  "publishedAt" : "09-Dec-2026 10:10 IST",
   "score" : 7
 } ]
