@@ -3334,5 +3334,56 @@
   "date": "2026-12-07",
   "price": 2773.8,
   "rsRankAtEntry": 80.03838771593091
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "PETRONET",
+  "date": "2026-12-10",
+  "price": 345,
+  "rsRankAtEntry": 80.80614203454894
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "LTTS",
+  "date": "2026-12-10",
+  "price": 4503.9,
+  "rsRankAtEntry": 84.45297504798465
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "METROPOLIS",
+  "date": "2026-12-10",
+  "price": 631.2,
+  "rsRankAtEntry": 80.61420345489442
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "PRIVISCL",
+  "date": "2026-12-10",
+  "price": 3894.5,
+  "rsRankAtEntry": 80.03838771593091,
+  "salesGrowth3Y": 17
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "TECHM",
+  "date": "2026-12-10",
+  "price": 963.05,
+  "rsRankAtEntry": 84.26103646833013
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "DATAPATTNS",
+  "date": "2026-12-10",
+  "price": 4812,
+  "rsRankAtEntry": 82.91746641074856
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "MANKIND",
+  "date": "2026-12-10",
+  "price": 2773.8,
+  "rsRankAtEntry": 80.03838771593091,
+  "salesGrowth3Y": 18
  }
 ]

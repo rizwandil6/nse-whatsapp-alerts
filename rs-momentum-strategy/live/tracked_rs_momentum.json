@@ -306,53 +306,16 @@
   "rsRankAtEntry": 80.23032629558541,
   "salesGrowth3Y": 17
  },
- "PETRONET": {
-  "entryDate": "2026-12-03",
-  "entryPrice": 345,
-  "rsRankAtEntry": 80.80614203454894,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "LTTS": {
-  "entryDate": "2026-12-06",
-  "entryPrice": 4503.9,
-  "rsRankAtEntry": 84.45297504798465,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "METROPOLIS": {
-  "entryDate": "2026-12-06",
-  "entryPrice": 631.2,
-  "rsRankAtEntry": 80.61420345489442,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
  "PRIVISCL": {
   "entryDate": "2026-12-06",
   "entryPrice": 3894.5,
   "rsRankAtEntry": 80.03838771593091,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "TECHM": {
-  "entryDate": "2026-12-06",
-  "entryPrice": 963.05,
-  "rsRankAtEntry": 84.26103646833013,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "DATAPATTNS": {
-  "entryDate": "2026-12-07",
-  "entryPrice": 4812,
-  "rsRankAtEntry": 82.91746641074856,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
+  "salesGrowth3Y": 17
  },
  "MANKIND": {
   "entryDate": "2026-12-07",
   "entryPrice": 2773.8,
   "rsRankAtEntry": 80.03838771593091,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
+  "salesGrowth3Y": 18
  }
 }
