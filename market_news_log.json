@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T20:10:10",
-  "title" : "Retail inflation crosses 6% in October, one more rate hike imminent",
-  "impact" : "The breach of the 6% inflation threshold signals a hawkish shift from the RBI, likely leading to a bearish trend in Nifty. Expect volatility in yields and a weakening rupee due to potential delays in rate cuts.",
-  "source" : "BusinessLine",
-  "publishedAt" : "12-Nov-2026 20:00 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-12T20:25:18",
   "title" : "Rupee hits one-week low, slips past 94 per dollar",
   "impact" : "The weakening rupee puts downward pressure on Indian equities by increasing import costs and fueling FII outflows. Nifty is expected to witness short-term volatility as rising currency depreciation risks dampen investor sentiment.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "10-Dec-2026 06:54 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-10T07:31:54",
+  "title" : "US commander urged more planning before Iran war",
+  "impact" : "Geopolitical tension in the Middle East is likely to trigger risk-off sentiment in Indian equity markets. Nifty is expected to open lower with increased volatility, while the rupee may face depreciation pressure due to higher crude oil import costs.",
+  "source" : "Economic Times",
+  "publishedAt" : "10-Dec-2026 07:01 IST",
+  "score" : 7
 } ]
