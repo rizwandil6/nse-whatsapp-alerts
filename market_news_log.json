@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T19:51:51",
-  "title" : "'India will have one of the best deals with US'",
-  "impact" : "Enhanced US-India trade ties are expected to provide a bullish tailwind for Indian equities. Nifty is likely to test higher resistance levels as investor sentiment improves, while the rupee may find support against the dollar due to potential trade surplus expansion.",
-  "source" : "Economic Times",
-  "publishedAt" : "12-Nov-2026 19:00 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-12T20:10:10",
   "title" : "Retail inflation crosses 6% in October, one more rate hike imminent",
   "impact" : "The breach of the 6% inflation threshold signals a hawkish shift from the RBI, likely leading to a bearish trend in Nifty. Expect volatility in yields and a weakening rupee due to potential delays in rate cuts.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "10-Dec-2026 05:44 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-10T07:01:34",
+  "title" : "US Fed raises interest rates, signals more hikes on the way",
+  "impact" : "Indian markets are expected to face significant selling pressure due to global liquidity tightening. Nifty likely to see a sharp correction toward support levels, while the Rupee is poised to weaken against the US Dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "10-Dec-2026 06:54 IST",
+  "score" : 8
 } ]
