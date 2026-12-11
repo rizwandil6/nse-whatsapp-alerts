@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T20:26:25",
-  "title" : "India's inflation breaches RBI's red line in October",
-  "impact" : "The breach of the RBI comfort zone triggers fears of delayed rate cuts, leading to a bearish trend for Indian equities. Nifty faces downward pressure toward key support levels, while the rupee remains vulnerable to further depreciation against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "12-Nov-2026 16:03 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-12T20:27:16",
   "title" : "AI industry faces uncertainty as Nvidia CEO quits",
   "impact" : "The Indian technology and AI-linked sector is likely to face high volatility as sentiment sours following leadership uncertainty at the leading global GPU provider. Nifty IT index could see short-term selling pressure, though broader markets may remain stable. The rupee might face marginal weakness due to foreign portfolio outflows from high-growth tech stocks.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Tata Sons IPO will likely boost broader market sentiment and liquidity, potentially acting as a major catalyst for Nifty 50. Increased foreign interest in a conglomerate giant could exert moderate upward pressure on the Indian rupee due to large-scale capital inflows.",
   "source" : "Economic Times",
   "publishedAt" : "10-Dec-2026 20:34 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2026-12-11T06:37:18",
+  "title" : "Global Market Today: Asian stocks slide as AI jitters sink tech firms",
+  "impact" : "The Indian market faces significant downward pressure as global risk-off sentiment and rising US bond yields dampen investor confidence. Expect a gap-down opening for Nifty with sustained volatility, while the rupee will likely weaken further against the strengthening dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "11-Dec-2026 06:11 IST",
   "score" : 8
 } ]
