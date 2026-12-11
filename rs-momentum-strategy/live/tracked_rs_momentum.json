@@ -30,12 +30,6 @@
   "rsRankAtEntry": 89.05325443786982,
   "salesGrowth3Y": 15
  },
- "CGPOWER": {
-  "entryDate": "2026-07-30",
-  "entryPrice": 863.4,
-  "rsRankAtEntry": 82.24852071005917,
-  "salesGrowth3Y": 21
- },
  "COFORGE": {
   "entryDate": "2026-08-02",
   "entryPrice": 1768,
@@ -317,5 +311,33 @@
   "entryPrice": 2773.8,
   "rsRankAtEntry": 80.03838771593091,
   "salesGrowth3Y": 18
+ },
+ "DATAPATTNS": {
+  "entryDate": "2026-12-09",
+  "entryPrice": 4587,
+  "rsRankAtEntry": 80.11472275334609,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "HAL": {
+  "entryDate": "2026-12-09",
+  "entryPrice": 5475,
+  "rsRankAtEntry": 80.30592734225621,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "ITCHOTELS": {
+  "entryDate": "2026-12-09",
+  "entryPrice": 202.65,
+  "rsRankAtEntry": 81.83556405353728,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "KPRMILL": {
+  "entryDate": "2026-12-09",
+  "entryPrice": 1245.4,
+  "rsRankAtEntry": 80.68833652007649,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }

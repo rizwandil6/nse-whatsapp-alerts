@@ -3385,5 +3385,40 @@
   "price": 2773.8,
   "rsRankAtEntry": 80.03838771593091,
   "salesGrowth3Y": 18
+ },
+ {
+  "type": "EXIT",
+  "symbol": "CGPOWER",
+  "date": "2026-12-09",
+  "price": 803.9,
+  "pnlPct": -6.891359740560575
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "DATAPATTNS",
+  "date": "2026-12-09",
+  "price": 4587,
+  "rsRankAtEntry": 80.11472275334609
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "HAL",
+  "date": "2026-12-09",
+  "price": 5475,
+  "rsRankAtEntry": 80.30592734225621
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "ITCHOTELS",
+  "date": "2026-12-09",
+  "price": 202.65,
+  "rsRankAtEntry": 81.83556405353728
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "KPRMILL",
+  "date": "2026-12-09",
+  "price": 1245.4,
+  "rsRankAtEntry": 80.68833652007649
  }
 ]
