@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-13T09:26:24",
-  "title" : "Nvidia must find a way forward without Huang",
-  "impact" : "The Nvidia leadership crisis triggers a global tech sell-off, likely dragging Nifty lower due to FII risk aversion. Expect elevated volatility in IT stocks and potential downward pressure on the rupee due to dollar strength.",
-  "source" : "Economic Times",
-  "publishedAt" : "13-Nov-2026 08:31 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-13T09:57:53",
   "title" : "G-Sec yields harden on retail inflation breaching the 6% mark",
   "impact" : "The breach of the 6% inflation target triggers expectations of monetary tightening, likely leading to a bearish consolidation in the Nifty. Rising bond yields will pressure the INR as the interest rate differential narrows and foreign institutional selling increases.",
@@ -3497,5 +3490,12 @@
   "impact" : "This major capital infusion reinforces foreign investor confidence in India's macroeconomic stability and growth trajectory. Nifty is expected to maintain a bullish bias, while increased capital inflows provide support to the Rupee against the Dollar.",
   "source" : "Economic Times",
   "publishedAt" : "11-Dec-2026 16:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-11T20:08:38",
+  "title" : "Bank credit surges 20.3% at November-end",
+  "impact" : "Strong credit growth signals robust economic activity, supporting a bullish outlook for Nifty 50. The rising credit-deposit gap may pressure banking liquidity, potentially keeping the rupee range-bound with a slight hawkish bias.",
+  "source" : "Economic Times",
+  "publishedAt" : "11-Dec-2026 19:35 IST",
   "score" : 7
 } ]
