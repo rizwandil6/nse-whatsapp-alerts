@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-12T20:27:18",
-  "title" : "Nvidia CEO Huang resigns with immediate effect",
-  "impact" : "The Indian equity market will likely face significant volatility and a short-term sell-off due to global semiconductor supply chain uncertainty. Nifty is expected to open with a gap down tracking NASDAQ futures, putting downward pressure on the INR.",
-  "source" : "Economic Times",
-  "publishedAt" : "12-Nov-2026 19:26 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-13T02:36:57",
   "title" : "Jensen Huang’s Nvidia exit raises fears over the future of AI financing",
   "impact" : "The leadership crisis at the world's most valuable company will likely trigger a risk-off sentiment in Indian IT and tech-heavy indices. Nifty is expected to open with a gap down due to global contagion risks, with the rupee likely facing pressure as foreign institutional investors pull liquidity from emerging market tech exposures.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "11-Dec-2026 06:32 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-11T07:37:48",
+  "title" : "Nifty may see a gap down opening of over 200 points",
+  "impact" : "The Indian market is expected to face significant selling pressure following global cues. Nifty is poised for a sharp gap-down opening, while the rupee may face depreciation against the dollar due to Fed hawkishness.",
+  "source" : "BusinessLine",
+  "publishedAt" : "11-Dec-2026 07:34 IST",
+  "score" : 8
 } ]
