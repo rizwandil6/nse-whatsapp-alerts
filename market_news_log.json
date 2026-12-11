@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-13T09:57:53",
-  "title" : "G-Sec yields harden on retail inflation breaching the 6% mark",
-  "impact" : "The breach of the 6% inflation target triggers expectations of monetary tightening, likely leading to a bearish consolidation in the Nifty. Rising bond yields will pressure the INR as the interest rate differential narrows and foreign institutional selling increases.",
-  "source" : "BusinessLine",
-  "publishedAt" : "13-Nov-2026 09:39 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-13T09:57:56",
   "title" : "October retail inflation surge may weigh on housing demand, raise rate hike concerns: Knight Frank, PHDCCI",
   "impact" : "Sticky inflation will likely induce a bearish trend in Indian markets due to delayed rate cut expectations. Nifty may face overhead resistance and consolidation, while the rupee remains under pressure against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong credit growth signals robust economic activity, supporting a bullish outlook for Nifty 50. The rising credit-deposit gap may pressure banking liquidity, potentially keeping the rupee range-bound with a slight hawkish bias.",
   "source" : "Economic Times",
   "publishedAt" : "11-Dec-2026 19:35 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-11T21:09:20",
+  "title" : "Large-caps lead recovery as falling crude lifts sentiment; Nifty, Sensex end near day’s high",
+  "impact" : "The Indian market shows strong bullish momentum as lower crude prices reduce inflationary pressure. Nifty is expected to sustain its recovery trend toward higher resistance levels, supported by the significant appreciation of the rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "11-Dec-2026 21:04 IST",
   "score" : 7
 } ]
