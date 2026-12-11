@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-13T14:25:53",
-  "title" : "Phoenix rises! India best performing stock market",
-  "impact" : "Positive sentiment continues to drive index valuations higher, supported by robust foreign institutional inflows. Nifty is expected to sustain its upward momentum with the rupee maintaining stability against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "13-Nov-2026 10:02 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-13T14:58:27",
   "title" : "Sensex, Nifty's explosive rally pushes market to pre-Middle East war levels. How long will they take to scale fresh peaks?",
   "impact" : "The Indian market is showing strong recovery momentum toward previous highs, though short-term consolidation is expected. Nifty is consolidating near 25,350 with a bias toward 26,000+, while stable oil prices provide support for a range-bound rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "Brent crude dropping below $85 acts as a major tailwind for the Indian market by cooling inflation risks and reducing the import bill. Expect Nifty to exhibit a bullish bias as macro sentiment improves, providing support to the rupee against the dollar.",
   "source" : "Economic Times",
   "publishedAt" : "11-Dec-2026 16:41 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-11T22:40:07",
+  "title" : "India's next big railway engineering feat",
+  "impact" : "Continued infrastructure spending will likely sustain Nifty momentum towards all-time highs. The rupee is expected to remain stable as increased domestic engineering capabilities reduce import reliance for major projects.",
+  "source" : "Economic Times",
+  "publishedAt" : "11-Dec-2026 21:49 IST",
   "score" : 7
 } ]
