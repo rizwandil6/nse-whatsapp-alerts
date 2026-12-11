@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-13T08:40:01",
-  "title" : "Trump warns Iran \"they will not exist\"",
-  "impact" : "Geopolitical escalation risks trigger risk-off sentiment in Indian equity markets. Nifty is likely to face downward pressure due to FII outflows, while the Rupee is expected to weaken against the dollar on rising safe-haven demand.",
-  "source" : "Economic Times",
-  "publishedAt" : "13-Nov-2026 08:15 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-13T09:10:57",
   "title" : "India bond selloff may continue as Treasury rout, fresh debt sale hurt",
   "impact" : "Rising yields and inflationary pressure are expected to keep the Nifty under selling pressure as FIIs trim exposure. The rupee will likely remain volatile and pressured against the dollar due to elevated oil prices and the global Treasury rout.",
@@ -3497,5 +3490,12 @@
   "impact" : "The potential listing of Tata Sons will likely boost investor sentiment towards the Tata group, supporting Nifty index stability. Increased liquidity expectations for the Shapoorji Pallonji group may encourage positive capital inflows without significantly impacting the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "11-Dec-2026 09:29 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-11T13:01:23",
+  "title" : "Hormuz disruption threatens to raise India’s food import costs as freight, fuel prices climb",
+  "impact" : "Heightened geopolitical risk in Hormuz creates inflationary pressure on India, dampening sentiment. Nifty may face volatility due to rising cost-push inflation, while the rupee faces further depreciation pressure against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "11-Dec-2026 12:52 IST",
   "score" : 7
 } ]
