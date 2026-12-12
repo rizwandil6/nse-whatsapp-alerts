@@ -3420,5 +3420,56 @@
   "date": "2026-12-09",
   "price": 1245.4,
   "rsRankAtEntry": 80.68833652007649
+ },
+ {
+  "type": "EXIT",
+  "symbol": "ATLANTAELE",
+  "date": "2026-12-10",
+  "price": 1308.6,
+  "pnlPct": -13.182511776023356
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "BANCOINDIA",
+  "date": "2026-12-10",
+  "price": 798.1,
+  "rsRankAtEntry": 81.45315487571702,
+  "salesGrowth3Y": 19
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "UNOMINDA",
+  "date": "2026-12-10",
+  "price": 1436,
+  "rsRankAtEntry": 80.68833652007649,
+  "salesGrowth3Y": 20
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "DATAPATTNS",
+  "date": "2026-12-12",
+  "price": 4587,
+  "rsRankAtEntry": 80.11472275334609
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "HAL",
+  "date": "2026-12-12",
+  "price": 5475,
+  "rsRankAtEntry": 80.30592734225621
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "ITCHOTELS",
+  "date": "2026-12-12",
+  "price": 202.65,
+  "rsRankAtEntry": 81.83556405353728
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "KPRMILL",
+  "date": "2026-12-12",
+  "price": 1245.4,
+  "rsRankAtEntry": 80.68833652007649
  }
 ]
