@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-15T15:25:19",
-  "title" : "WPI inflation, crude oil prices and FII activity to steer stock markets this week",
-  "impact" : "The market is expected to remain range-bound with a cautious bias as investors await WPI data and cues from FII flows. Nifty is likely to consolidate near current levels, while the rupee faces downward pressure from rising crude oil prices.",
-  "source" : "BusinessLine",
-  "publishedAt" : "15-Nov-2026 15:06 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-15T16:10:29",
   "title" : "H-1B probe may widen, warns US official",
   "impact" : "The news adds significant regulatory headwinds for the Indian IT sector, potentially weighing on Nifty IT and broad market sentiment. The rupee may face indirect pressure due to potential moderation in software export growth and talent mobility challenges.",
@@ -3497,5 +3490,12 @@
   "impact" : "The market maintains a cautiously constructive bias following recent gains. Nifty is expected to consolidate near resistance levels pending inflation data and FII flows, while the rupee faces volatility from fluctuating crude oil prices.",
   "source" : "BusinessLine",
   "publishedAt" : "13-Dec-2026 16:03 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-13T18:11:39",
+  "title" : "Food prices may push November retail inflation to 6.3% or higher",
+  "impact" : "Sticky inflation will likely trigger a bearish sentiment and delay RBI rate cut expectations. Nifty is expected to face consolidation or downward pressure near key support levels, while the rupee may weaken against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "13-Dec-2026 18:09 IST",
   "score" : 7
 } ]
