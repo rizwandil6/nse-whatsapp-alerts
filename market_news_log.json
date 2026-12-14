@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-16T12:52:16",
-  "title" : "CDS warns no one is safe in future wars",
-  "impact" : "Heightened geopolitical risk will likely trigger a risk-off sentiment in Indian equity markets. Expect Nifty to face short-term volatility and downward pressure while the rupee may face depreciation due to increased safe-haven demand for the US dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "16-Nov-2026 12:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-16T13:22:30",
   "title" : "India’s wholesale inflation surges to 12.3% in October as energy prices rise",
   "impact" : "High wholesale inflation signals sustained cost-push pressure, likely dampening Nifty sentiment. Expect volatility as markets price in a delayed RBI rate cut cycle and potential rupee depreciation due to rising import costs.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "14-Dec-2026 22:16 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-14T23:32:35",
+  "title" : "Trump announces 3-day Russia-Ukraine war truce",
+  "impact" : "Global risk sentiment will turn sharply positive, likely driving a significant gap-up opening for Nifty. The Indian rupee is expected to strengthen against the dollar due to reduced geopolitical risk premium and lower crude oil volatility.",
+  "source" : "Economic Times",
+  "publishedAt" : "14-Dec-2026 23:00 IST",
+  "score" : 8
 } ]
