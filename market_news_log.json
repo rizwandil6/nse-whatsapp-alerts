@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-15T23:28:21",
-  "title" : "Putin issues nuclear ultimatum to UK, France",
-  "impact" : "Heightened geopolitical risk will trigger a risk-off sentiment in Indian equity markets, likely leading to a gap-down opening for Nifty. The Rupee is expected to weaken further against the USD due to safe-haven demand and capital outflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "15-Nov-2026 23:08 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-16T00:44:34",
   "title" : "Big 4 turn India's boom phase into biz opportunity",
   "impact" : "The expansion of global consultancy firms into India signals strong institutional confidence in long-term economic growth. Nifty is expected to sustain upward momentum as corporate governance and project execution standards improve. The rupee is likely to remain stable with a slight bullish bias due to increased foreign investment inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Expect Nifty to witness volatility and downward pressure as borrowing costs rise. The rupee may find temporary stability but equity outflows from FIIs could weigh on index momentum.",
   "source" : "https://www.thehindu.com/business/Economy/?service=rss",
   "publishedAt" : "13-Dec-2026 23:36 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T08:59:44",
+  "title" : "Trump sets the tone for G20 with trade, war &amp; peace",
+  "impact" : "Heightened geopolitical uncertainty and protectionist trade rhetoric may trigger short-term volatility in Nifty. Expect defensive positioning leading to pressure on the Rupee due to strengthening USD demand.",
+  "source" : "Economic Times",
+  "publishedAt" : "14-Dec-2026 08:42 IST",
   "score" : 7
 } ]
