@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-15T17:40:39",
-  "title" : "Policy support, exporter resilience drive strong Oct trade performance: CII",
-  "impact" : "Strong export data suggests improving macroeconomic health and industrial momentum. Expect a bullish bias for Nifty with potential support for the rupee due to narrowing trade deficit concerns.",
-  "source" : "BusinessLine",
-  "publishedAt" : "15-Nov-2026 17:36 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-15T18:56:30",
   "title" : "Standard Chartered turns overweight on India; Neutral on global equities and fixed income",
   "impact" : "Standard Chartered's overweight stance on India signals sustained FII inflow confidence. Expect Nifty to consolidate with an upward bias as foreign institutional capital remains committed. Rupee is likely to stabilize as equity inflows offset global volatility.",
@@ -3497,5 +3490,12 @@
   "impact" : "The dollar rally will pressure the Indian Rupee, leading to FII outflows and volatility in Nifty. Expect a bearish bias as rising yields dampen liquidity and sentiment for emerging market equities.",
   "source" : "BusinessLine",
   "publishedAt" : "14-Dec-2026 06:20 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T06:43:49",
+  "title" : "63% of stocks set to end 2026 in red despite Sensex, Nifty resilience",
+  "impact" : "The Indian market faces a divergence where index resilience masks widespread underlying weakness. Nifty is expected to remain range-bound with high volatility, while the rupee remains under pressure from persistent FII flows and global macroeconomic headwinds.",
+  "source" : "Economic Times",
+  "publishedAt" : "14-Dec-2026 06:04 IST",
   "score" : 7
 } ]
