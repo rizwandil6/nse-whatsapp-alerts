@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-16T11:35:14",
-  "title" : "Sensex soars aided by foreign hand &amp; desi Q2 show",
-  "impact" : "Positive sentiment from foreign inflows and strong quarterly earnings will likely push Nifty toward recent resistance levels. The rupee may gain slight stability as foreign capital interest strengthens.",
-  "source" : "Economic Times",
-  "publishedAt" : "16-Nov-2026 09:39 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-16T11:50:59",
   "title" : "G-Sec yields harden again as inflation worries eclipse global tailwinds",
   "impact" : "Rising G-Sec yields and inflation concerns will likely exert downward pressure on Nifty 50 due to FII outflows. The INR is expected to remain weak against the USD, adding to volatility in bond and equity markets.",
@@ -3497,5 +3490,12 @@
   "impact" : "The proposed fee hike poses significant headwinds for the IT services sector and overall market sentiment regarding export-oriented earnings. Nifty may face volatility due to margin pressure on tech majors, while the rupee could face minor depreciation pressure from potential outflow risks.",
   "source" : "Economic Times",
   "publishedAt" : "14-Dec-2026 14:15 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T19:42:49",
+  "title" : "India’s trade deficit jumps 335% to $33.5 billion in November 2026 on higher oil, gold and metal imports",
+  "impact" : "The record trade deficit will likely trigger short-term volatility in Nifty due to macro concerns. Increased dollar demand for oil and gold imports will exert depreciation pressure on the Indian Rupee.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "14-Dec-2026 19:30 IST",
   "score" : 7
 } ]
