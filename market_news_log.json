@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-15T18:56:30",
-  "title" : "Standard Chartered turns overweight on India; Neutral on global equities and fixed income",
-  "impact" : "Standard Chartered's overweight stance on India signals sustained FII inflow confidence. Expect Nifty to consolidate with an upward bias as foreign institutional capital remains committed. Rupee is likely to stabilize as equity inflows offset global volatility.",
-  "source" : "BusinessLine",
-  "publishedAt" : "15-Nov-2026 18:37 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-15T23:28:21",
   "title" : "Putin issues nuclear ultimatum to UK, France",
   "impact" : "Heightened geopolitical risk will trigger a risk-off sentiment in Indian equity markets, likely leading to a gap-down opening for Nifty. The Rupee is expected to weaken further against the USD due to safe-haven demand and capital outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian market faces a divergence where index resilience masks widespread underlying weakness. Nifty is expected to remain range-bound with high volatility, while the rupee remains under pressure from persistent FII flows and global macroeconomic headwinds.",
   "source" : "Economic Times",
   "publishedAt" : "14-Dec-2026 06:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T08:44:37",
+  "title" : "Why the RBI may raise rates further",
+  "impact" : "Expect Nifty to witness volatility and downward pressure as borrowing costs rise. The rupee may find temporary stability but equity outflows from FIIs could weigh on index momentum.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "13-Dec-2026 23:36 IST",
   "score" : 7
 } ]
