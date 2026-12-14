@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-16T11:04:27",
-  "title" : "India faces a painful return to higher repo rates",
-  "impact" : "Expect Nifty to face consolidation or downward pressure as borrowing costs rise for corporate India. The INR may strengthen slightly due to higher yields, but equity inflows could moderate as cost of capital increases.",
-  "source" : "Economic Times",
-  "publishedAt" : "16-Nov-2026 10:14 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-16T11:35:10",
   "title" : "Are your SIPs helping foreign investors exit India?",
   "impact" : "Sustained FII selling pressure combined with domestic liquidity absorption will likely keep Nifty under volatility. Continued outflows exert downward pressure on the rupee as domestic inflows offset but do not fully neutralize foreign liquidations.",
@@ -3497,5 +3490,12 @@
   "impact" : "Positive sentiment for Nifty as trade deals improve long-term FDI inflow prospects. Expect short-term rupee appreciation due to increased export competitiveness and foreign capital interest.",
   "source" : "BusinessLine",
   "publishedAt" : "14-Dec-2026 16:28 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T16:40:22",
+  "title" : "Retail inflation rises to 6.17% in November",
+  "impact" : "Sticky inflation above the RBI target band of 6% pressures Nifty to consolidate with a downward bias. The rupee is expected to face volatility due to reduced expectations of immediate interest rate cuts.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "14-Dec-2026 16:38 IST",
   "score" : 7
 } ]
