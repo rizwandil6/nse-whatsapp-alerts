@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-16T00:44:34",
-  "title" : "Big 4 turn India's boom phase into biz opportunity",
-  "impact" : "The expansion of global consultancy firms into India signals strong institutional confidence in long-term economic growth. Nifty is expected to sustain upward momentum as corporate governance and project execution standards improve. The rupee is likely to remain stable with a slight bullish bias due to increased foreign investment inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "16-Nov-2026 00:19 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-16T00:44:37",
   "title" : "Peak repo rate pegged lower at 6%, Dec hike on",
   "impact" : "The market is pricing in a 25bps hike, leading to short-term volatility in Nifty as investors adjust to a lower terminal rate expectation. The rupee is expected to stabilize due to cooling crude prices and improved sentiment regarding the hiking cycle trajectory.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical uncertainty and protectionist trade rhetoric may trigger short-term volatility in Nifty. Expect defensive positioning leading to pressure on the Rupee due to strengthening USD demand.",
   "source" : "Economic Times",
   "publishedAt" : "14-Dec-2026 08:42 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-14T10:00:14",
+  "title" : "Crude oil prices rise as reports of attacks on Saudi energy targets emerge",
+  "impact" : "Rising crude oil prices are likely to exert downward pressure on Nifty due to inflationary concerns and higher import costs. The Indian Rupee is expected to face volatility against the USD, weighing on overall market sentiment.",
+  "source" : "BusinessLine",
+  "publishedAt" : "14-Dec-2026 09:45 IST",
   "score" : 7
 } ]
