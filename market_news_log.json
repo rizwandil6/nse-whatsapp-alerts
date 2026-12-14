@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-16T13:22:30",
-  "title" : "India’s wholesale inflation surges to 12.3% in October as energy prices rise",
-  "impact" : "High wholesale inflation signals sustained cost-push pressure, likely dampening Nifty sentiment. Expect volatility as markets price in a delayed RBI rate cut cycle and potential rupee depreciation due to rising import costs.",
-  "source" : "BusinessLine",
-  "publishedAt" : "16-Nov-2026 13:18 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-16T13:37:45",
   "title" : "India's wholesale inflation quickens to 12.29%",
   "impact" : "The breach of the 6% retail inflation threshold and surge in wholesale inflation create strong headwinds for the Indian equity market. Expect Nifty to face significant downward pressure as market participants price in a likely RBI repo rate hike in December, pressuring the Rupee due to rising interest rate expectations and persistent cost-push inflation.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "14-Dec-2026 23:00 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-15T00:47:50",
+  "title" : "India-US agreement likely after Modi-Trump meet",
+  "impact" : "Enhanced trade relations could boost investor sentiment and Nifty outlook. The Rupee is expected to stabilize or strengthen against the USD due to potential capital inflows and bilateral economic cooperation.",
+  "source" : "Economic Times",
+  "publishedAt" : "14-Dec-2026 19:47 IST",
+  "score" : 7
 } ]
