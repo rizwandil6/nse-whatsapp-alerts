@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-17T00:01:07",
-  "title" : "US to make firms think twice before hiring abroad",
-  "impact" : "The US protectionist stance creates volatility for Nifty, particularly in the IT index. The rupee may face downward pressure due to potential capital outflows and reduced service export revenue visibility.",
-  "source" : "Economic Times",
-  "publishedAt" : "16-Nov-2026 20:46 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-17T00:32:06",
   "title" : "Nvidia earnings spotlight shifts to leadership, AI financing after Huang exit",
   "impact" : "Global tech volatility driven by Nvidia's leadership crisis will trigger defensive selling in Indian IT bellwethers. Expect Nifty to face downward pressure with increased FII outflows, putting temporary depreciation stress on the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "The trade deal signals improved export prospects and higher foreign exchange inflows for India. Nifty is expected to trend upward on positive sentiment, while the Rupee should strengthen against the dollar due to a narrowing trade deficit.",
   "source" : "BusinessLine",
   "publishedAt" : "15-Dec-2026 09:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-15T09:50:32",
+  "title" : "Sensex, Nifty rise as India-US trade deal lifts investor sentiment",
+  "impact" : "The India-US trade deal creates a positive ripple effect, likely pushing Nifty toward immediate resistance levels. Sustained institutional inflows and improved trade relations are expected to provide support to the Indian Rupee against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "15-Dec-2026 09:37 IST",
   "score" : 7
 } ]
