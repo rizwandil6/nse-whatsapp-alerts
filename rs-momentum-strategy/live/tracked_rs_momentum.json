@@ -317,5 +317,17 @@
   "entryPrice": 1436,
   "rsRankAtEntry": 80.68833652007649,
   "salesGrowth3Y": 20
+ },
+ "GOKEX": {
+  "entryDate": "2026-12-13",
+  "entryPrice": 918.35,
+  "rsRankAtEntry": 82.79158699808795,
+  "salesGrowth3Y": 22
+ },
+ "LODHA": {
+  "entryDate": "2026-12-13",
+  "entryPrice": 1259.2,
+  "rsRankAtEntry": 81.45315487571702,
+  "salesGrowth3Y": 21
  }
 }

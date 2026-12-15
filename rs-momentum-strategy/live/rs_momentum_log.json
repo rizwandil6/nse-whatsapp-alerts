@@ -3471,5 +3471,21 @@
   "date": "2026-12-12",
   "price": 1245.4,
   "rsRankAtEntry": 80.68833652007649
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "GOKEX",
+  "date": "2026-12-13",
+  "price": 918.35,
+  "rsRankAtEntry": 82.79158699808795,
+  "salesGrowth3Y": 22
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "LODHA",
+  "date": "2026-12-13",
+  "price": 1259.2,
+  "rsRankAtEntry": 81.45315487571702,
+  "salesGrowth3Y": 21
  }
 ]
