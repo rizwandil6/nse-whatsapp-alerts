@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-17T07:03:42",
-  "title" : "Morgan Stanley expects the Sensex to hit 95,000 in 2027",
-  "impact" : "Morgan Stanley's base case for Sensex 95,000 suggests a sustained structural bull run for Indian equities. The positive outlook on domestic growth should support Nifty upward momentum and encourage FII inflows, providing stability to the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "17-Nov-2026 06:25 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-17T07:33:51",
   "title" : "Net dollar purchases more than halve in October as hedging curbs support rupee",
   "impact" : "Stabilization of the rupee reduces currency volatility, bolstering investor sentiment for Indian equities. The Nifty is expected to sustain upward momentum as reduced hedging costs and stable currency attract foreign capital inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "The trade deal acts as a structural tailwind for Indian exports, likely boosting Nifty sentiment by improving margin predictability. The rupee is expected to stabilize or gain marginally on the back of anticipated higher export inflows and reduced trade deficit pressure.",
   "source" : "Economic Times",
   "publishedAt" : "15-Dec-2026 07:29 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-15T11:52:52",
+  "title" : "Rupee reclaims 92 mark, bond yields ease on US trade deal optimism",
+  "impact" : "The positive sentiment from a US trade deal and stabilizing rupee should drive a bullish bias for the Nifty. Lower bond yields and reduced import costs from softer crude provide a macro boost to Indian equities.",
+  "source" : "BusinessLine",
+  "publishedAt" : "15-Dec-2026 11:40 IST",
   "score" : 7
 } ]
