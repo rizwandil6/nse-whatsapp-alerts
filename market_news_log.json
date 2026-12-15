@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-17T15:23:27",
-  "title" : "India Inc logs best quarterly profit growth in four years, fuelling market revival hopes",
-  "impact" : "Broad-based earnings growth strengthens investor sentiment and justifies current valuations. Nifty is expected to maintain its upward trajectory with sustained institutional buying. Rupee may see stability due to increased capital inflows into equities.",
-  "source" : "BusinessLine",
-  "publishedAt" : "17-Nov-2026 15:08 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-17T15:23:47",
   "title" : "Kotak recalls India's brush with a Lehman moment",
   "impact" : "The commentary on systemic stability creates short-term volatility and risk-off sentiment in Indian equity markets. Nifty faces downward pressure as institutional investors recalibrate exposure to financial systemic risk. The rupee may witness depreciation against the USD due to potential foreign capital outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Lower US bond yields improve liquidity for emerging markets, likely providing a bullish sentiment for Indian equities. Nifty is expected to sustain upward momentum as FII selling pressure eases. The Rupee is likely to strengthen against the USD, providing support to import-heavy sectors.",
   "source" : "Economic Times",
   "publishedAt" : "15-Dec-2026 18:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-15T19:27:58",
+  "title" : "Kotak Neo sees Nifty 50 at 28,980 by December 2027 on earnings recovery",
+  "impact" : "The report reinforces a long-term bullish outlook for the Nifty 50, supported by sustained double-digit earnings growth projections through FY27. This sentiment is likely to stabilize foreign institutional inflows and support a relatively steady rupee against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "15-Dec-2026 19:24 IST",
   "score" : 7
 } ]
