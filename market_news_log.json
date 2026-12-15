@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-17T09:34:39",
-  "title" : "Wholesale inflation may average around 11% in FY27: UBI",
-  "impact" : "Persistently high wholesale inflation expectations may force the RBI to delay rate cuts, putting pressure on Nifty near-term. The rupee is likely to face depreciation headwinds due to elevated energy import costs and trade deficit concerns.",
-  "source" : "BusinessLine",
-  "publishedAt" : "17-Nov-2026 09:25 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-17T09:49:46",
   "title" : "Inflation's next stop: 11%? UBI flags triple shock",
   "impact" : "High inflation expectations will likely trigger a sharp correction in Indian equity markets due to potential RBI hawkishness. Nifty is expected to face significant selling pressure towards lower support levels as bond yields rise, further weakening the rupee against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "The trade deal is expected to provide a structural boost to Indian exports and manufacturing, supporting a positive Nifty trend. Improved trade dynamics will likely lead to stability or slight appreciation of the Rupee against the Dollar.",
   "source" : "Economic Times",
   "publishedAt" : "15-Dec-2026 11:06 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-15T12:23:13",
+  "title" : "Modi names big winners from India-US deal",
+  "impact" : "The trade deal acts as a structural tailwind for Indian exports, likely boosting Nifty sentiment toward large-cap manufacturers. Expected surge in export volumes could provide stability to the Rupee against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "15-Dec-2026 07:15 IST",
   "score" : 7
 } ]
