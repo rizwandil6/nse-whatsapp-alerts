@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T18:50:53",
-  "title" : "The world is just one glitch away from chaos",
-  "impact" : "Global tech disruptions trigger risk-off sentiment in Indian indices, likely leading to a gap-down opening for Nifty. Increased volatility is expected as investors pivot toward defensive assets and the rupee faces depreciation pressure against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "18-Nov-2026 13:42 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-18T21:07:44",
   "title" : "India’s Oct. crude import bill soars 87.5% to $19.5-bn amid West Asia tensions, volumes up 11%",
   "impact" : "Rising import costs increase fiscal pressure and inflation concerns, likely dragging Nifty lower. The rupee faces significant depreciation pressure against the dollar due to higher demand for foreign currency to fund energy imports.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian market faces a bearish trend due to global monetary tightening fears and domestic microfinance sector stress. Nifty is expected to witness further consolidation or downside support testing near 25,500 with potential rupee depreciation.",
   "source" : "BusinessLine",
   "publishedAt" : "16-Dec-2026 16:19 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T19:16:12",
+  "title" : "S&amp;P 500 nears correction: Is a crash next?",
+  "impact" : "Global volatility in US equities is likely to trigger a bearish sentiment and foreign institutional selling in Indian markets. Nifty faces immediate resistance and may test support levels near 24,000 as investors turn risk-averse. The rupee is expected to depreciate against the dollar due to capital outflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "16-Dec-2026 18:04 IST",
   "score" : 7
 } ]
