@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T05:54:39",
-  "title" : "Rupee defies dollar rally, climbs to 7-month high on falling oil prices",
-  "impact" : "The Indian market shows strong bullish resilience driven by massive foreign fund inflows and cooling oil prices. Nifty is expected to maintain upward momentum as a safe haven, while the rupee continues to gain strength against the global dollar rally.",
-  "source" : "Economic Times",
-  "publishedAt" : "18-Nov-2026 05:28 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-18T08:14:25",
   "title" : "Ambani aims for more stars in Starlink face-off",
   "impact" : "The escalating competition in the satellite internet space signals aggressive capital expenditure by major conglomerates. Nifty is expected to remain range-bound with high volatility in telecom-adjacent sectors while the rupee maintains stability against currency fluctuations.",
@@ -3497,5 +3490,12 @@
   "impact" : "Sticky inflation likely to induce a hawkish RBI stance, putting downward pressure on Nifty due to premium valuation concerns. Expect high volatility in mid-caps and further depreciation of the Indian Rupee against the dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "16-Dec-2026 08:58 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T10:07:10",
+  "title" : "Sensex trades below 84,000 as global selloff rattles investor sentiment",
+  "impact" : "The index is facing significant selling pressure due to negative global cues. Nifty is expected to test immediate support levels as risk-off sentiment dominates, likely pressuring the rupee against the USD.",
+  "source" : "BusinessLine",
+  "publishedAt" : "16-Dec-2026 09:59 IST",
   "score" : 7
 } ]
