@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-19T09:43:51",
-  "title" : "MF industry aims to raise AUM-to-GDP ratio to 65%",
-  "impact" : "Increased AUM penetration will provide sustained long-term domestic liquidity flow into Indian equities. Nifty expected to see structural support as retail participation grows and rupee likely stabilizes due to consistent domestic institutional inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "18-Nov-2026 21:13 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-19T09:58:58",
   "title" : "Nifty opens below 25,200; IT bleeds as Fed jitters, Anthropic IPO reshape market mood",
   "impact" : "The Indian market faces downward pressure due to global risk-off sentiment and Fed hawkishness. Nifty is expected to remain volatile below the 25,200 level while the strengthening dollar exerts depreciation pressure on the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "The broad market sentiment faces pressure due to potential inflationary impact on consumer spending. Nifty may face volatility as rising costs affect discretionary demand and retail sentiment. The rupee may face slight downward pressure if inflation concerns force tighter monetary policy.",
   "source" : "Economic Times",
   "publishedAt" : "16-Dec-2026 00:43 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T22:36:45",
+  "title" : "India Inc sees big gains from EU trade pact",
+  "impact" : "The trade pact is expected to provide a structural boost to Indian exports, keeping Nifty in a bullish trend. Increased FDI inflows and export revenue are likely to provide stability and support to the Indian Rupee against the Euro.",
+  "source" : "Economic Times",
+  "publishedAt" : "16-Dec-2026 22:12 IST",
   "score" : 7
 } ]
