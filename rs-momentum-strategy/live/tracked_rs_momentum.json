@@ -329,5 +329,19 @@
   "entryPrice": 1259.2,
   "rsRankAtEntry": 81.45315487571702,
   "salesGrowth3Y": 21
+ },
+ "SHRIPISTON": {
+  "entryDate": "2026-12-14",
+  "entryPrice": 4737.9,
+  "rsRankAtEntry": 84.7328244274809,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "SOLARINDS": {
+  "entryDate": "2026-12-14",
+  "entryPrice": 20100,
+  "rsRankAtEntry": 80.1526717557252,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }
