@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T16:50:13",
-  "title" : "RBI may hike interest rates by 75 bps: Goldman",
-  "impact" : "Aggressive rate hikes will tighten liquidity, exerting downward pressure on Nifty 50 and mid-cap indices. The rupee is expected to strengthen as higher yields attract foreign capital, but rising borrowing costs will weigh on corporate margins.",
-  "source" : "Economic Times",
-  "publishedAt" : "18-Nov-2026 16:11 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-18T18:05:33",
   "title" : "India on track to hit $1 trillion exports this year: Comm Secy",
   "impact" : "Robust export data signals resilient economic growth and boosts investor confidence in the Nifty 50. Improved trade balance expectations are likely to provide stability or slight appreciation to the Indian Rupee against the dollar.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "16-Dec-2026 14:49 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-16T16:14:13",
+  "title" : "Four foes attack bulls as Sensex slumps 922 points",
+  "impact" : "The Sensex correction signals a broader market risk-off sentiment driven by profit booking and valuation concerns. Nifty is expected to witness short-term volatility with support testing lower levels, while the rupee remains under pressure due to foreign institutional selling.",
+  "source" : "Economic Times",
+  "publishedAt" : "16-Dec-2026 09:59 IST",
+  "score" : 7
 } ]
