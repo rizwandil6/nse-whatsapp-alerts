@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T18:50:46",
-  "title" : "Goldman Sachs upgrades India to overweight, sets Nifty target of 28,500",
-  "impact" : "Goldman Sachs upgrade signals strong institutional inflows targeting a Nifty level of 28,500. Expect positive momentum for large-cap indices and potential rupee appreciation due to increased foreign portfolio investment.",
-  "source" : "BusinessLine",
-  "publishedAt" : "18-Nov-2026 18:46 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-18T18:50:50",
   "title" : "Public sector banks record ₹1.1 lakh cr profit in April-September",
   "impact" : "Strong PSU bank earnings signal systemic financial stability and credit growth. Expect Nifty to consolidate with a bullish bias as banking sentiment improves, with the rupee likely strengthening due to increased foreign capital inflow interest.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "16-Dec-2026 17:32 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-16T18:30:33",
+  "title" : "Sensex crashes 923 points, Nifty below 25,700 as financials, IT stocks drag",
+  "impact" : "The Indian market sentiment has turned decisively bearish following a sharp breakdown below key support levels. Nifty faces further downside risk toward 25,500, while the rupee is expected to remain under pressure due to foreign institutional selling.",
+  "source" : "BusinessLine",
+  "publishedAt" : "16-Dec-2026 18:13 IST",
+  "score" : 8
 } ]
