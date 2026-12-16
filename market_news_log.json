@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T05:54:34",
-  "title" : "Sensex, Nifty hit 9-month highs as bank stocks lead market rally",
-  "impact" : "The Indian market exhibits strong bullish momentum as indices hit nine-month highs driven by heavy FPI inflows. The Nifty is expected to enter a phase of consolidation while the rupee remains resilient due to declining global oil prices.",
-  "source" : "Economic Times",
-  "publishedAt" : "18-Nov-2026 05:37 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-18T05:54:39",
   "title" : "Rupee defies dollar rally, climbs to 7-month high on falling oil prices",
   "impact" : "The Indian market shows strong bullish resilience driven by massive foreign fund inflows and cooling oil prices. Nifty is expected to maintain upward momentum as a safe haven, while the rupee continues to gain strength against the global dollar rally.",
@@ -3497,5 +3490,12 @@
   "impact" : "Global tech sell-off and Fed rate concerns will likely trigger a gap-down opening for Indian indices. Nifty is expected to test key support levels as risk-off sentiment prevails, while the rupee may face downward pressure against a strengthening dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "16-Dec-2026 07:42 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T09:06:39",
+  "title" : "RBI may hike interest rates again as food inflation keeps India’s retail prices above 6%",
+  "impact" : "Sticky inflation likely to induce a hawkish RBI stance, putting downward pressure on Nifty due to premium valuation concerns. Expect high volatility in mid-caps and further depreciation of the Indian Rupee against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "16-Dec-2026 08:58 IST",
   "score" : 7
 } ]
