@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T13:17:42",
-  "title" : "India's growth seen at annual 7.6% in Sept quarter",
-  "impact" : "Strong GDP growth signals robust economic health, likely driving the Nifty 50 toward all-time highs. Positive investor sentiment will likely appreciate the rupee against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "18-Nov-2026 13:00 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-18T13:32:55",
   "title" : "India considers 50% cut in STT on stocks, higher tax on derivatives",
   "impact" : "The reduction in STT on cash equities will likely boost long-term retail inflows and improve market liquidity. Expect Nifty to see support from increased cash segment buying, while the rupee remains largely unaffected by these domestic tax policy changes.",
@@ -3497,5 +3490,12 @@
   "impact" : "The trade deal signals a reduction in bilateral friction, fostering positive sentiment for industrial exporters and the INR. Nifty is expected to see a bullish bias as manufacturing and logistics sentiment improves.",
   "source" : "Economic Times",
   "publishedAt" : "16-Dec-2026 06:36 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T12:55:48",
+  "title" : "Sensex crashes over 800 points, Nifty sheds 215 points as PSU banks, IT stocks drag",
+  "impact" : "The Indian equity market is currently facing a sharp correction led by heavy selling in banking and IT sectors. Nifty is likely to test immediate support levels as investor sentiment turns cautious. The rupee may experience slight downward pressure due to foreign institutional outflows.",
+  "source" : "BusinessLine",
+  "publishedAt" : "16-Dec-2026 12:49 IST",
   "score" : 7
 } ]
