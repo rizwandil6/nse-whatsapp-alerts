@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-18T21:07:44",
-  "title" : "India’s Oct. crude import bill soars 87.5% to $19.5-bn amid West Asia tensions, volumes up 11%",
-  "impact" : "Rising import costs increase fiscal pressure and inflation concerns, likely dragging Nifty lower. The rupee faces significant depreciation pressure against the dollar due to higher demand for foreign currency to fund energy imports.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "18-Nov-2026 20:56 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-18T21:53:57",
   "title" : "Softer oil, global AI reset to boost India’s growth and FDI in FY28: CEA Nageswaran",
   "impact" : "Lower oil prices reduce India's import bill and CAD, supporting Nifty performance. The rupee is expected to strengthen as easing global inflation pressures reduce volatility in foreign capital flows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Global volatility in US equities is likely to trigger a bearish sentiment and foreign institutional selling in Indian markets. Nifty faces immediate resistance and may test support levels near 24,000 as investors turn risk-averse. The rupee is expected to depreciate against the dollar due to capital outflows.",
   "source" : "Economic Times",
   "publishedAt" : "16-Dec-2026 18:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-16T19:31:20",
+  "title" : "Investors flee stocks for US treasury bonds",
+  "impact" : "Rising US yields drive FII outflows from Indian equities causing short-term volatility. Nifty may face downward pressure toward support levels as liquidity shifts abroad, putting depreciation pressure on the Indian rupee.",
+  "source" : "Economic Times",
+  "publishedAt" : "16-Dec-2026 19:01 IST",
   "score" : 7
 } ]
