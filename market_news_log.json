@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-19T14:32:44",
-  "title" : "FPIs buy ₹45,960 crore in a week, surpassing October’s total equity outflows",
-  "impact" : "FPI buying spree signals a strong trend reversal for the Indian equity market, likely driving Nifty toward previous record highs. Increased capital inflows are expected to provide support to the Rupee against the Dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "19-Nov-2026 14:18 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-19T15:33:42",
   "title" : "FII floodgates open in India, but JPMorgan sees risk",
   "impact" : "Increased FII inflows are providing immediate liquidity support to the Indian equity markets. Nifty is expected to remain in a consolidation zone with a slight bullish bias, while the rupee faces upward pressure from sustained capital inflows.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "17-Dec-2026 12:16 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-17T14:00:41",
+  "title" : "Goldman sees $60 bn coming to India’s equity markets",
+  "impact" : "The projected $60 billion inflow provides a strong structural tailwind for Indian equities, likely pushing Nifty to new record highs. Expect the rupee to strengthen due to sustained FPI buying, providing a buffer against global volatility.",
+  "source" : "Economic Times",
+  "publishedAt" : "17-Dec-2026 05:49 IST",
+  "score" : 8
 } ]
