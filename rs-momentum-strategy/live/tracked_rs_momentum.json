@@ -343,5 +343,19 @@
   "rsRankAtEntry": 80.1526717557252,
   "salesGrowth3Y": null,
   "fundamentalsPending": true
+ },
+ "ITCHOTELS": {
+  "entryDate": "2026-12-15",
+  "entryPrice": 201.54,
+  "rsRankAtEntry": 80.1526717557252,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "LTTS": {
+  "entryDate": "2026-12-15",
+  "entryPrice": 4497.6,
+  "rsRankAtEntry": 80.91603053435115,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }

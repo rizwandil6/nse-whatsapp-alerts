@@ -1,5 +1,27 @@
 [
  {
+  "symbol": "LTTS",
+  "entryDate": "2026-12-15",
+  "entryPrice": 4497.6,
+  "status": "open",
+  "exitDate": null,
+  "exitPrice": null,
+  "returnWhileOpen": null,
+  "currentPrice": 4497.6,
+  "returnSinceEntry": 0
+ },
+ {
+  "symbol": "ITCHOTELS",
+  "entryDate": "2026-12-15",
+  "entryPrice": 201.54,
+  "status": "open",
+  "exitDate": null,
+  "exitPrice": null,
+  "returnWhileOpen": null,
+  "currentPrice": 201.54,
+  "returnSinceEntry": 0
+ },
+ {
   "symbol": "SHRIPISTON",
   "entryDate": "2026-12-14",
   "entryPrice": 4737.9,
@@ -7,8 +29,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 4737.9,
-  "returnSinceEntry": 0
+  "currentPrice": 4626.6,
+  "returnSinceEntry": -2.3491420249477466
  },
  {
   "symbol": "SOLARINDS",
@@ -18,8 +40,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 20100,
-  "returnSinceEntry": 0
+  "currentPrice": 19985,
+  "returnSinceEntry": -0.572139303482587
  },
  {
   "symbol": "LODHA",
@@ -29,8 +51,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1248,
-  "returnSinceEntry": -0.8894536213468905
+  "currentPrice": 1249,
+  "returnSinceEntry": -0.8100381194409185
  },
  {
   "symbol": "GOKEX",
@@ -40,8 +62,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 927.9,
-  "returnSinceEntry": 1.039908531605592
+  "currentPrice": 930,
+  "returnSinceEntry": 1.268579517613108
  },
  {
   "symbol": "PRIVISCL",
@@ -51,8 +73,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 3957,
-  "returnSinceEntry": 1.6048273205803056
+  "currentPrice": 3937.1,
+  "returnSinceEntry": 1.093850301707534
  },
  {
   "symbol": "MANKIND",
@@ -62,8 +84,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2822.1,
-  "returnSinceEntry": 1.7412935323382985
+  "currentPrice": 2806,
+  "returnSinceEntry": 1.160862354892199
  },
  {
   "symbol": "BANCOINDIA",
@@ -73,8 +95,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 770.2,
-  "returnSinceEntry": -3.4958025310111487
+  "currentPrice": 734.95,
+  "returnSinceEntry": -7.91254228793384
  },
  {
   "symbol": "UNOMINDA",
@@ -84,8 +106,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1451.6,
-  "returnSinceEntry": 1.0863509749303557
+  "currentPrice": 1441.1,
+  "returnSinceEntry": 0.355153203342612
  },
  {
   "symbol": "AZAD",
@@ -95,8 +117,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2709.6,
-  "returnSinceEntry": 5.752868628522368
+  "currentPrice": 2655.6,
+  "returnSinceEntry": 3.645304816173604
  },
  {
   "symbol": "FORCEMOT",
@@ -106,8 +128,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 25745,
-  "returnSinceEntry": 13.28932893289329
+  "currentPrice": 25640,
+  "returnSinceEntry": 12.827282728272827
  },
  {
   "symbol": "MARKSANS",
@@ -117,8 +139,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 282.55,
-  "returnSinceEntry": -1.4818688981868897
+  "currentPrice": 280.8,
+  "returnSinceEntry": -2.092050209205021
  },
  {
   "symbol": "COHANCE",
@@ -128,8 +150,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 545.75,
-  "returnSinceEntry": 8.585356148030238
+  "currentPrice": 540.8,
+  "returnSinceEntry": 7.6004775169120435
  },
  {
   "symbol": "PRESTIGE",
@@ -139,8 +161,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1739.4,
-  "returnSinceEntry": -5.0597674799410415
+  "currentPrice": 1736.7,
+  "returnSinceEntry": -5.207139348288842
  },
  {
   "symbol": "JLHL",
@@ -150,8 +172,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 309.6,
-  "returnSinceEntry": -10.3388357949609
+  "currentPrice": 303.3,
+  "returnSinceEntry": -12.163336229365768
  },
  {
   "symbol": "AGARWALEYE",
@@ -161,8 +183,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 582.35,
-  "returnSinceEntry": 1.0673377299548727
+  "currentPrice": 582.2,
+  "returnSinceEntry": 1.0413051023950017
  },
  {
   "symbol": "THOMASCOOK",
@@ -172,8 +194,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 137.2,
-  "returnSinceEntry": -8.28877005347594
+  "currentPrice": 138.13,
+  "returnSinceEntry": -7.66711229946524
  },
  {
   "symbol": "TRENT",
@@ -183,8 +205,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 3204.2,
-  "returnSinceEntry": -3.4763224484877724
+  "currentPrice": 3155.3,
+  "returnSinceEntry": -4.94939149295095
  },
  {
   "symbol": "NEULANDLAB",
@@ -194,8 +216,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 23290,
-  "returnSinceEntry": 7.624768946395563
+  "currentPrice": 22850,
+  "returnSinceEntry": 5.591497227356747
  },
  {
   "symbol": "VIJAYA",
@@ -205,8 +227,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1585.4,
-  "returnSinceEntry": 6.581512605042023
+  "currentPrice": 1560.6,
+  "returnSinceEntry": 4.9142857142857075
  },
  {
   "symbol": "MOTHERSON",
@@ -216,8 +238,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 169,
-  "returnSinceEntry": 2.1518375241779513
+  "currentPrice": 168.37,
+  "returnSinceEntry": 1.7710348162475864
  },
  {
   "symbol": "PWL",
@@ -227,8 +249,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 145.32,
-  "returnSinceEntry": 3.978248425872927
+  "currentPrice": 139.6,
+  "returnSinceEntry": -0.11448196908986591
  },
  {
   "symbol": "ATLANTAELE",
@@ -238,8 +260,8 @@
   "exitDate": "2026-12-10",
   "exitPrice": 1308.6,
   "returnWhileOpen": -13.182511776023356,
-  "currentPrice": 1329.3,
-  "returnSinceEntry": -11.809195249784384
+  "currentPrice": 1364.5,
+  "returnSinceEntry": -9.473893717242749
  },
  {
   "symbol": "APARINDS",
@@ -249,8 +271,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 15055,
-  "returnSinceEntry": 2.645394422854026
+  "currentPrice": 14669,
+  "returnSinceEntry": 0.013636053726051681
  },
  {
   "symbol": "PHOENIXLTD",
@@ -260,8 +282,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2304.9,
-  "returnSinceEntry": 8.414863593603014
+  "currentPrice": 2293.2,
+  "returnSinceEntry": 7.864534336782682
  },
  {
   "symbol": "PRICOLLTD",
@@ -271,8 +293,8 @@
   "exitDate": "2026-11-15",
   "exitPrice": 615,
   "returnWhileOpen": -6.761673741661617,
-  "currentPrice": 639.35,
-  "returnSinceEntry": -3.0700424499696783
+  "currentPrice": 635.6,
+  "returnSinceEntry": -3.6385688295936927
  },
  {
   "symbol": "INDHOTEL",
@@ -282,8 +304,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 911.4,
-  "returnSinceEntry": 16.502620478077468
+  "currentPrice": 907,
+  "returnSinceEntry": 15.94017640291449
  },
  {
   "symbol": "IGIL",
@@ -293,8 +315,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 467.65,
-  "returnSinceEntry": 22.694477239931786
+  "currentPrice": 448.85,
+  "returnSinceEntry": 17.762035943854137
  },
  {
   "symbol": "BSE",
@@ -304,8 +326,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 4060,
-  "returnSinceEntry": 15.656335460346396
+  "currentPrice": 4038,
+  "returnSinceEntry": 15.02962625341841
  },
  {
   "symbol": "ANANDRATHI",
@@ -315,8 +337,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2414.4,
-  "returnSinceEntry": 14.037407897222762
+  "currentPrice": 2408,
+  "returnSinceEntry": 13.735121859059143
  },
  {
   "symbol": "INDGN",
@@ -326,8 +348,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 702.25,
-  "returnSinceEntry": 17.374226976433235
+  "currentPrice": 683.35,
+  "returnSinceEntry": 14.215276617081743
  },
  {
   "symbol": "PRUDENT",
@@ -337,8 +359,8 @@
   "exitDate": "2026-12-06",
   "exitPrice": 2729.7,
   "returnWhileOpen": -22.04420836189171,
-  "currentPrice": 2922,
-  "returnSinceEntry": -16.552433173406442
+  "currentPrice": 2951.1,
+  "returnSinceEntry": -15.721384509938312
  },
  {
   "symbol": "SHAILY",
@@ -348,8 +370,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 3538.6,
-  "returnSinceEntry": 12.343640866086727
+  "currentPrice": 3455.9,
+  "returnSinceEntry": 9.718077338243694
  },
  {
   "symbol": "ETERNAL",
@@ -359,8 +381,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 408.6,
-  "returnSinceEntry": 19.473684210526322
+  "currentPrice": 406.95,
+  "returnSinceEntry": 18.99122807017544
  },
  {
   "symbol": "LLOYDSENT",
@@ -370,8 +392,8 @@
   "exitDate": "2026-10-21",
   "exitPrice": 63.74,
   "returnWhileOpen": -19.99497928956947,
-  "currentPrice": 56.57,
-  "returnSinceEntry": -28.994602736287185
+  "currentPrice": 55.4,
+  "returnSinceEntry": -30.463160537216023
  },
  {
   "symbol": "RATEGAIN",
@@ -381,8 +403,8 @@
   "exitDate": "2026-11-10",
   "exitPrice": 686.95,
   "returnWhileOpen": -17.10510438035477,
-  "currentPrice": 632.5,
-  "returnSinceEntry": -23.675636539157722
+  "currentPrice": 629.4,
+  "returnSinceEntry": -24.04971642331363
  },
  {
   "symbol": "CARTRADE",
@@ -392,8 +414,8 @@
   "exitDate": "2026-10-29",
   "exitPrice": 2189.8,
   "returnWhileOpen": -25.400286162022205,
-  "currentPrice": 2552.6,
-  "returnSinceEntry": -13.040812155072567
+  "currentPrice": 2627.4,
+  "returnSinceEntry": -10.492607481092866
  },
  {
   "symbol": "URBANCO",
@@ -403,8 +425,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 193.82,
-  "returnSinceEntry": 11.68606661288464
+  "currentPrice": 192.82,
+  "returnSinceEntry": 11.109830586608275
  },
  {
   "symbol": "SUDARSCHEM",
@@ -414,8 +436,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1094.2,
-  "returnSinceEntry": -11.80785040702829
+  "currentPrice": 1097.6,
+  "returnSinceEntry": -11.533811557991468
  },
  {
   "symbol": "BRIGADE",
@@ -425,8 +447,8 @@
   "exitDate": "2026-10-08",
   "exitPrice": 548.8,
   "returnWhileOpen": -22.953811596237543,
-  "currentPrice": 593.75,
-  "returnSinceEntry": -16.643268285834615
+  "currentPrice": 596.65,
+  "returnSinceEntry": -16.23613645935701
  },
  {
   "symbol": "LOTUSDEV",
@@ -436,8 +458,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 234.51,
-  "returnSinceEntry": 21.350582147477358
+  "currentPrice": 239.75,
+  "returnSinceEntry": 24.0620957309185
  },
  {
   "symbol": "MANYAVAR",
@@ -447,8 +469,8 @@
   "exitDate": "2026-11-05",
   "exitPrice": 472.8,
   "returnWhileOpen": -20.430831369909125,
-  "currentPrice": 483.7,
-  "returnSinceEntry": -18.596432177717947
+  "currentPrice": 477.9,
+  "returnSinceEntry": -19.572534500168302
  },
  {
   "symbol": "SPARC",
@@ -458,8 +480,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 180.1,
-  "returnSinceEntry": -13.292571373549666
+  "currentPrice": 177.18,
+  "returnSinceEntry": -14.698377545616484
  },
  {
   "symbol": "ENTERO",
@@ -469,8 +491,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1729.7,
-  "returnSinceEntry": 13.067067590534718
+  "currentPrice": 1700.8,
+  "returnSinceEntry": 11.17793175578507
  },
  {
   "symbol": "OPTIEMUS",
@@ -480,8 +502,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 740.65,
-  "returnSinceEntry": 26.45552330544646
+  "currentPrice": 719.5,
+  "returnSinceEntry": 22.844459620966358
  },
  {
   "symbol": "SKIPPER",
@@ -491,8 +513,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 499.3,
-  "returnSinceEntry": -13.165217391304346
+  "currentPrice": 492.05,
+  "returnSinceEntry": -14.426086956521736
  },
  {
   "symbol": "THYROCARE",
@@ -502,8 +524,8 @@
   "exitDate": "2026-11-10",
   "exitPrice": 488.95,
   "returnWhileOpen": -16.275684931506852,
-  "currentPrice": 502.1,
-  "returnSinceEntry": -14.023972602739724
+  "currentPrice": 513.65,
+  "returnSinceEntry": -12.046232876712333
  },
  {
   "symbol": "ANTHEM",
@@ -513,8 +535,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1036.7,
-  "returnSinceEntry": 12.312442446238025
+  "currentPrice": 1022.3,
+  "returnSinceEntry": 10.752396944910894
  },
  {
   "symbol": "JYOTICNC",
@@ -524,8 +546,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1163.6,
-  "returnSinceEntry": 14.90076034363581
+  "currentPrice": 1132.3,
+  "returnSinceEntry": 11.810012836970465
  },
  {
   "symbol": "YATHARTH",
@@ -535,8 +557,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1084,
-  "returnSinceEntry": 12.29669532787735
+  "currentPrice": 1085.4,
+  "returnSinceEntry": 12.441727960219636
  },
  {
   "symbol": "ACE",
@@ -546,8 +568,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1329.2,
-  "returnSinceEntry": 12.187711006076983
+  "currentPrice": 1321.8,
+  "returnSinceEntry": 11.563133018230925
  },
  {
   "symbol": "GOKULAGRO",
@@ -557,8 +579,8 @@
   "exitDate": "2026-11-24",
   "exitPrice": 204.26,
   "returnWhileOpen": -15.949304583984864,
-  "currentPrice": 197.57,
-  "returnSinceEntry": -18.702164430911044
+  "currentPrice": 190.58,
+  "returnSinceEntry": -21.578470907744215
  },
  {
   "symbol": "NYKAA",
@@ -568,8 +590,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 376.8,
-  "returnSinceEntry": 15.106155491064605
+  "currentPrice": 376.1,
+  "returnSinceEntry": 14.892317091797768
  },
  {
   "symbol": "VIYASH",
@@ -579,8 +601,8 @@
   "exitDate": "2026-11-18",
   "exitPrice": 235.84,
   "returnWhileOpen": -13.102431834929984,
-  "currentPrice": 229.74,
-  "returnSinceEntry": -15.350036845983778
+  "currentPrice": 229.61,
+  "returnSinceEntry": -15.397936624907874
  },
  {
   "symbol": "NUVAMA",
@@ -601,8 +623,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 24875,
-  "returnSinceEntry": 20.846288379323745
+  "currentPrice": 25265,
+  "returnSinceEntry": 22.740963855421686
  },
  {
   "symbol": "TBOTEK",
@@ -612,8 +634,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1518.2,
-  "returnSinceEntry": -10.694117647058821
+  "currentPrice": 1521.1,
+  "returnSinceEntry": -10.523529411764711
  },
  {
   "symbol": "AEGISVOPAK",
@@ -645,8 +667,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 3963,
-  "returnSinceEntry": 43.62338274199977
+  "currentPrice": 3955,
+  "returnSinceEntry": 43.333454136918775
  },
  {
   "symbol": "COFORGE",
@@ -656,8 +678,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2286.5,
-  "returnSinceEntry": 29.326923076923077
+  "currentPrice": 2258,
+  "returnSinceEntry": 27.714932126696834
  },
  {
   "symbol": "KEI",
@@ -667,8 +689,8 @@
   "exitDate": "2026-09-06",
   "exitPrice": 4704,
   "returnWhileOpen": -14.472727272727273,
-  "currentPrice": 3746.2,
-  "returnSinceEntry": -31.88727272727273
+  "currentPrice": 3720,
+  "returnSinceEntry": -32.36363636363636
  },
  {
   "symbol": "IPCALAB",
@@ -678,8 +700,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1784.3,
-  "returnSinceEntry": 1.0934844192634536
+  "currentPrice": 1800.1,
+  "returnSinceEntry": 1.9886685552407881
  },
  {
   "symbol": "CUMMINSIND",
@@ -689,8 +711,8 @@
   "exitDate": "2026-10-25",
   "exitPrice": 4385.5,
   "returnWhileOpen": -19.17618872097309,
-  "currentPrice": 4313,
-  "returnSinceEntry": -20.51234795429414
+  "currentPrice": 4300,
+  "returnSinceEntry": -20.7519351271655
  },
  {
   "symbol": "THELEELA",
@@ -700,8 +722,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 756.85,
-  "returnSinceEntry": 46.110038610038615
+  "currentPrice": 768.75,
+  "returnSinceEntry": 48.407335907335906
  },
  {
   "symbol": "ZYDUSWELL",
@@ -711,8 +733,8 @@
   "exitDate": "2026-10-04",
   "exitPrice": 483.8,
   "returnWhileOpen": -9.375292685211203,
-  "currentPrice": 424.3,
-  "returnSinceEntry": -20.520745527769975
+  "currentPrice": 428.5,
+  "returnSinceEntry": -19.734007680059946
  },
  {
   "symbol": "SIEMENS",
@@ -722,8 +744,8 @@
   "exitDate": "2026-11-26",
   "exitPrice": 3595,
   "returnWhileOpen": -10.371478434305658,
-  "currentPrice": 3701.6,
-  "returnSinceEntry": -7.713787085514837
+  "currentPrice": 3765,
+  "returnSinceEntry": -6.133133881824982
  },
  {
   "symbol": "ZENTEC",
@@ -733,8 +755,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1851.6,
-  "returnSinceEntry": 1.747444774151003
+  "currentPrice": 1859.4,
+  "returnSinceEntry": 2.1760633036597503
  },
  {
   "symbol": "FSL",
@@ -744,8 +766,8 @@
   "exitDate": "2026-08-06",
   "exitPrice": 279.85,
   "returnWhileOpen": -15.376474145751425,
-  "currentPrice": 290.65,
-  "returnSinceEntry": -12.110674327184762
+  "currentPrice": 299.55,
+  "returnSinceEntry": -9.41941336558814
  },
  {
   "symbol": "REDINGTON",
@@ -755,8 +777,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 307.65,
-  "returnSinceEntry": -1.0612638687891982
+  "currentPrice": 309.8,
+  "returnSinceEntry": -0.3698343785174392
  },
  {
   "symbol": "CGPOWER",
@@ -766,8 +788,8 @@
   "exitDate": "2026-12-09",
   "exitPrice": 803.9,
   "returnWhileOpen": -6.891359740560575,
-  "currentPrice": 790,
-  "returnSinceEntry": -8.50127403289321
+  "currentPrice": 792,
+  "returnSinceEntry": -8.269631688672687
  },
  {
   "symbol": "MEDANTA",
@@ -777,8 +799,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1522,
-  "returnSinceEntry": 6.218158978295757
+  "currentPrice": 1505,
+  "returnSinceEntry": 5.031753786028328
  },
  {
   "symbol": "EICHERMOT",
@@ -788,8 +810,8 @@
   "exitDate": "2026-10-06",
   "exitPrice": 6960,
   "returnWhileOpen": -11.179173047473201,
-  "currentPrice": 8460,
-  "returnSinceEntry": 7.9632465543644715
+  "currentPrice": 8430,
+  "returnSinceEntry": 7.580398162327719
  },
  {
   "symbol": "HINDCOPPER",
@@ -799,8 +821,8 @@
   "exitDate": "2026-10-18",
   "exitPrice": 441.1,
   "returnWhileOpen": -10.309068727124846,
-  "currentPrice": 382.1,
-  "returnSinceEntry": -22.30581537210248
+  "currentPrice": 376.15,
+  "returnSinceEntry": -23.515656771045144
  },
  {
   "symbol": "POLYCAB",
@@ -810,8 +832,8 @@
   "exitDate": "2026-09-03",
   "exitPrice": 8300,
   "returnWhileOpen": -8.695891315109181,
-  "currentPrice": 7458,
-  "returnSinceEntry": -17.958308123865574
+  "currentPrice": 7408,
+  "returnSinceEntry": -18.508332874979374
  },
  {
   "symbol": "IKS",
@@ -821,8 +843,8 @@
   "exitDate": "2026-11-12",
   "exitPrice": 1634.1,
   "returnWhileOpen": -13.863264983395709,
-  "currentPrice": 1560.7,
-  "returnSinceEntry": -17.732328290548725
+  "currentPrice": 1552.9,
+  "returnSinceEntry": -18.14348215697643
  },
  {
   "symbol": "KALYANKJIL",
@@ -832,8 +854,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 706.5,
-  "returnSinceEntry": 22.997910863509755
+  "currentPrice": 702.85,
+  "returnSinceEntry": 22.362465181058504
  },
  {
   "symbol": "BIOCON",
@@ -843,8 +865,8 @@
   "exitDate": "2026-08-16",
   "exitPrice": 412,
   "returnWhileOpen": -5.763952424519668,
-  "currentPrice": 421,
-  "returnSinceEntry": -3.705397987191214
+  "currentPrice": 422.25,
+  "returnSinceEntry": -3.4194876486733734
  },
  {
   "symbol": "EMCURE",
@@ -854,8 +876,8 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 2222.3,
-  "returnSinceEntry": 24.624270973530738
+  "currentPrice": 2178.2,
+  "returnSinceEntry": 22.151188873934487
  },
  {
   "symbol": "TRITURBINE",
@@ -865,8 +887,8 @@
   "exitDate": "2026-08-18",
   "exitPrice": 569.65,
   "returnWhileOpen": -10.887759092686746,
-  "currentPrice": 464.65,
-  "returnSinceEntry": -27.313257723895195
+  "currentPrice": 474,
+  "returnSinceEntry": -25.850606179116152
  },
  {
   "symbol": "ZYDUSLIFE",
@@ -876,7 +898,7 @@
   "exitDate": null,
   "exitPrice": null,
   "returnWhileOpen": null,
-  "currentPrice": 1264.5,
-  "returnSinceEntry": 9.300717434523287
+  "currentPrice": 1253.2,
+  "returnSinceEntry": 8.323969228109599
  }
 ]

@@ -3501,5 +3501,19 @@
   "date": "2026-12-14",
   "price": 20100,
   "rsRankAtEntry": 80.1526717557252
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "ITCHOTELS",
+  "date": "2026-12-15",
+  "price": 201.54,
+  "rsRankAtEntry": 80.1526717557252
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "LTTS",
+  "date": "2026-12-15",
+  "price": 4497.6,
+  "rsRankAtEntry": 80.91603053435115
  }
 ]
