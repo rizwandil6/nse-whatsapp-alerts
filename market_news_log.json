@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-20T05:21:20",
-  "title" : "US stocks tumble 2% as Anthropic IPO fails to revive AI trade optimism",
-  "impact" : "Indian markets will likely open lower tracking global risk-off sentiment and tech weakness. Nifty is expected to test immediate support levels as FII selling intensifies. Rupee may face depreciation pressure against the US dollar due to safe-haven buying.",
-  "source" : "BusinessLine",
-  "publishedAt" : "20-Nov-2026 05:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-20T06:21:36",
   "title" : "FPIs pump record Rs 84,291 crore into Indian stocks in first half of November",
   "impact" : "Record inflows signal a major shift in FPI sentiment, driving a strong bullish trend for Nifty 50. The massive capital injection is providing significant support to the Indian rupee against global dollar strength.",
@@ -3497,5 +3490,12 @@
   "impact" : "Tightening liquidity will likely pressure Nifty to consolidate near support levels. Rising cost of funds may weaken the Rupee against the dollar due to lower capital inflows.",
   "source" : "Economic Times",
   "publishedAt" : "18-Dec-2026 00:25 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-18T00:56:01",
+  "title" : "Fed’s Beth Hammack signals more rate hikes in 2027; Goolsbee flags AI spending",
+  "impact" : "The hawkish Fed outlook will likely trigger FII outflows from Indian markets, putting pressure on Nifty towards key support levels. The rupee is expected to face depreciation pressure against the dollar due to a widening interest rate differential.",
+  "source" : "Economic Times",
+  "publishedAt" : "17-Dec-2026 23:36 IST",
   "score" : 7
 } ]
