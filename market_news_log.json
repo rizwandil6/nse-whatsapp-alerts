@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-20T13:10:51",
-  "title" : "Mega-hit ANT can't stop Asia's worst week in 6 yrs",
-  "impact" : "Global sentiment remains fragile following a major regional sell-off, signaling a cautious opening for Indian indices. Nifty is expected to face immediate downward pressure with volatility likely rising as the rupee remains under pressure against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "20-Nov-2026 08:54 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-20T13:10:56",
   "title" : "TCS, Infosys, other Indian IT stocks rally up to 4% amid global AI rout despite Anthropic's blockbuster listing",
   "impact" : "The Indian market faces volatility as IT stocks exhibit defensive strength amidst global risk-off sentiment. Nifty may face consolidation due to broader Asian weakness, while the rallying US dollar risks further rupee depreciation.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "18-Dec-2026 18:20 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-18T18:32:21",
+  "title" : "IDBI sale: RBI vets Fairfax's Rs 52,878-cr bid",
+  "impact" : "The successful divestment boosts investor confidence in the government's privatization agenda and fiscal discipline. Nifty likely to see positive sentiment in banking, while the rupee remains stable as the transaction involves significant foreign capital inflow.",
+  "source" : "Economic Times",
+  "publishedAt" : "18-Dec-2026 17:42 IST",
+  "score" : 7
 } ]
