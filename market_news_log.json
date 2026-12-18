@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-20T11:09:07",
-  "title" : "Rupee tops 93 vs USD for first time since April",
-  "impact" : "A breach of the 93 level against the USD signals significant rupee depreciation, likely triggering FII outflows and aggressive Nifty selling. Import-heavy sectors will face margin compression, increasing overall market volatility.",
-  "source" : "Economic Times",
-  "publishedAt" : "20-Nov-2026 10:38 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-20T11:39:31",
   "title" : "D-Street’s stellar rally faces valuation test as bond allure grows",
   "impact" : "The Nifty faces a consolidation phase as rising bond yields compress valuation multiples. Equity markets will likely shift from valuation-led rerating to an earnings-driven trajectory with heightened pressure on the rupee due to global yield differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "Sustained high crude prices will likely pressure domestic inflation and trade deficit, weighing on Nifty sentiment. Expect rupee volatility against the dollar and potential hawkishness from the RBI.",
   "source" : "BusinessLine",
   "publishedAt" : "18-Dec-2026 09:45 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-18T10:28:09",
+  "title" : "India Inc earnings growth seen slowing to 7-8% as tailwinds fade in 2027: Nuvama",
+  "impact" : "Broad market outlook turns cautious as earnings downgrades compress valuations. Nifty may face consolidation near support levels, while the rupee remains vulnerable to FII outflows triggered by slowing growth.",
+  "source" : "BusinessLine",
+  "publishedAt" : "18-Dec-2026 10:16 IST",
   "score" : 7
 } ]
