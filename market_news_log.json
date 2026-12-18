@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-20T13:56:09",
-  "title" : "Rupee rises above 93 against US dollar for first time in over seven months",
-  "impact" : "The strengthening rupee signals robust foreign institutional inflows into domestic equities. We expect a bullish trend for the Nifty 50 as reduced currency volatility enhances investor confidence and corporate import cost structures.",
-  "source" : "BusinessLine",
-  "publishedAt" : "20-Nov-2026 13:50 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-20T13:56:13",
   "title" : "Swadeshi, check? India gets to work on 'quality'",
   "impact" : "Focus on domestic quality manufacturing is expected to boost Nifty sentiment toward infrastructure and industrial sectors. The Rupee may see stability as increased local production reduces reliance on high-cost imports.",
@@ -3497,5 +3490,12 @@
   "impact" : "The move is expected to drive positive sentiment for the banking sector and improve long-term liquidity. Nifty may witness buying interest in financial heavyweights while the rupee could strengthen due to potential higher FPI inflows.",
   "source" : "BusinessLine",
   "publishedAt" : "18-Dec-2026 18:49 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-18T20:02:57",
+  "title" : "China responds to India's trade deal hat-trick",
+  "impact" : "The trade agreements signal long-term structural tailwinds for Indian exports and manufacturing, supporting a bullish Nifty trend. The rupee is likely to stabilize against the dollar as trade volume growth offsets the structural deficit with China.",
+  "source" : "Economic Times",
+  "publishedAt" : "18-Dec-2026 19:37 IST",
   "score" : 7
 } ]
