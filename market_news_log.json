@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-20T06:21:36",
-  "title" : "FPIs pump record Rs 84,291 crore into Indian stocks in first half of November",
-  "impact" : "Record inflows signal a major shift in FPI sentiment, driving a strong bullish trend for Nifty 50. The massive capital injection is providing significant support to the Indian rupee against global dollar strength.",
-  "source" : "Economic Times",
-  "publishedAt" : "20-Nov-2026 05:48 IST",
-  "score" : 9
-}, {
   "timestamp" : "2026-11-20T06:21:39",
   "title" : "India turns net overweight among Asia-Pacific fund managers after 10 months",
   "impact" : "Institutional sentiment shift to net overweight supports Nifty consolidation and potential upside. Increased FII interest provides a floor for the rupee despite broader regional rotation trends.",
@@ -3497,5 +3490,12 @@
   "impact" : "The hawkish Fed outlook will likely trigger FII outflows from Indian markets, putting pressure on Nifty towards key support levels. The rupee is expected to face depreciation pressure against the dollar due to a widening interest rate differential.",
   "source" : "Economic Times",
   "publishedAt" : "17-Dec-2026 23:36 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-18T06:41:30",
+  "title" : "TCS share in Tata Group's market cap hits 19-year low",
+  "impact" : "The decline in heavyweights like TCS creates a drag on Nifty index returns, potentially leading to range-bound consolidation. Sentiment remains cautious on IT, while stable inflows into consumer sectors help limit downside for broader indices.",
+  "source" : "Economic Times",
+  "publishedAt" : "18-Dec-2026 05:52 IST",
   "score" : 7
 } ]
