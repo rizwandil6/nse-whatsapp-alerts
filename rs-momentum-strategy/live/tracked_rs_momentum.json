@@ -334,28 +334,6 @@
   "entryDate": "2026-12-14",
   "entryPrice": 4737.9,
   "rsRankAtEntry": 84.7328244274809,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "SOLARINDS": {
-  "entryDate": "2026-12-14",
-  "entryPrice": 20100,
-  "rsRankAtEntry": 80.1526717557252,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "ITCHOTELS": {
-  "entryDate": "2026-12-15",
-  "entryPrice": 201.54,
-  "rsRankAtEntry": 80.1526717557252,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
- },
- "LTTS": {
-  "entryDate": "2026-12-15",
-  "entryPrice": 4497.6,
-  "rsRankAtEntry": 80.91603053435115,
-  "salesGrowth3Y": null,
-  "fundamentalsPending": true
+  "salesGrowth3Y": 20
  }
 }

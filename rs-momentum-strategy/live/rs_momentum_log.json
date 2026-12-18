@@ -3515,5 +3515,34 @@
   "date": "2026-12-15",
   "price": 4497.6,
   "rsRankAtEntry": 80.91603053435115
+ },
+ {
+  "type": "FUNDAMENTALS_CONFIRMED",
+  "symbol": "SHRIPISTON",
+  "date": "2026-12-18",
+  "price": 4737.9,
+  "rsRankAtEntry": 84.7328244274809,
+  "salesGrowth3Y": 20
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "SOLARINDS",
+  "date": "2026-12-18",
+  "price": 20100,
+  "rsRankAtEntry": 80.1526717557252
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "ITCHOTELS",
+  "date": "2026-12-18",
+  "price": 201.54,
+  "rsRankAtEntry": 80.1526717557252
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "LTTS",
+  "date": "2026-12-18",
+  "price": 4497.6,
+  "rsRankAtEntry": 80.91603053435115
  }
 ]
