@@ -3544,5 +3544,13 @@
   "date": "2026-12-18",
   "price": 4497.6,
   "rsRankAtEntry": 80.91603053435115
+ },
+ {
+  "type": "ENTRY",
+  "symbol": "ASTERDM",
+  "date": "2026-12-17",
+  "price": 880,
+  "rsRankAtEntry": 80.38095238095238,
+  "salesGrowth3Y": 16
  }
 ]
