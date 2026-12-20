@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-21T03:39:48",
-  "title" : "Nasdaq crashes 1,200 pts at close, erasing 2026 gains; S&amp;P 500, Dow enter correction",
-  "impact" : "The Indian market is expected to open with a significant gap down tracking the global tech selloff and correction in US indices. Nifty is likely to face intense selling pressure as foreign institutional investors turn risk-averse, putting downward pressure on the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "21-Nov-2026 02:46 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-21T09:56:06",
   "title" : "Wall Street Week Ahead: 'Black Friday' brings consumer spending into focus for AI-rocked market",
   "impact" : "Indian markets are likely to open with a bearish bias tracking weak US sentiments and tech sector corrections. Nifty may face selling pressure at key resistance levels while the rupee could face minor volatility against a potentially stronger dollar safe-haven demand.",
@@ -3497,5 +3490,12 @@
   "impact" : "The export boost is expected to provide a medium-term structural tailwind for the Nifty, favoring manufacturing and logistics. The increased trade volumes will likely support the rupee due to improved balance of payments and foreign exchange inflows.",
   "source" : "BusinessLine",
   "publishedAt" : "20-Dec-2026 14:27 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-20T15:27:59",
+  "title" : "Oil, FII trading activity, US GDP, inflation data key market drivers next week: Analysts",
+  "impact" : "Positive FII inflow momentum provides a floor to Nifty, likely keeping it in a consolidation to upward bias range. Global data points may keep the rupee volatile, potentially leading to mild depreciation pressure against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "20-Dec-2026 15:20 IST",
   "score" : 7
 } ]
