@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-21T09:56:06",
-  "title" : "Wall Street Week Ahead: 'Black Friday' brings consumer spending into focus for AI-rocked market",
-  "impact" : "Indian markets are likely to open with a bearish bias tracking weak US sentiments and tech sector corrections. Nifty may face selling pressure at key resistance levels while the rupee could face minor volatility against a potentially stronger dollar safe-haven demand.",
-  "source" : "Economic Times",
-  "publishedAt" : "21-Nov-2026 09:18 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-21T10:26:12",
   "title" : "Wall Street selloff deepens as Dow, S&P 500 enter correction; Nasdaq plunges 5.28%",
   "impact" : "Indian markets are likely to witness a significant gap-down opening today tracking the global selloff. Nifty is expected to test lower support levels as FII selling pressure intensifies, while the rupee may face downward pressure due to a risk-off sentiment and dollar strength.",
@@ -3497,5 +3490,12 @@
   "impact" : "Positive FII inflow momentum provides a floor to Nifty, likely keeping it in a consolidation to upward bias range. Global data points may keep the rupee volatile, potentially leading to mild depreciation pressure against the dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "20-Dec-2026 15:20 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-20T15:28:02",
+  "title" : "Centre's disinvestment kitty hits an eight-year high",
+  "impact" : "Strong fiscal health signals boost overall market sentiment and FII inflows. Nifty likely to test immediate resistance levels as government cash flows improve. Strengthening fiscal position supports rupee stability against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "20-Dec-2026 10:37 IST",
   "score" : 7
 } ]
