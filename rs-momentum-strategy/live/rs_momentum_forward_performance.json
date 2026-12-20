@@ -11,6 +11,28 @@
   "returnSinceEntry": -3.2039511175837245
  },
  {
+  "symbol": "GRAPHITE",
+  "entryDate": "2026-12-17",
+  "entryPrice": 868.35,
+  "status": "open",
+  "exitDate": null,
+  "exitPrice": null,
+  "returnWhileOpen": null,
+  "currentPrice": 868.35,
+  "returnSinceEntry": 0
+ },
+ {
+  "symbol": "HAL",
+  "entryDate": "2026-12-17",
+  "entryPrice": 5561.5,
+  "status": "open",
+  "exitDate": null,
+  "exitPrice": null,
+  "returnWhileOpen": null,
+  "currentPrice": 5561.5,
+  "returnSinceEntry": 0
+ },
+ {
   "symbol": "ASTERDM",
   "entryDate": "2026-12-17",
   "entryPrice": 880,

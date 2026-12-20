@@ -3552,5 +3552,19 @@
   "price": 880,
   "rsRankAtEntry": 80.38095238095238,
   "salesGrowth3Y": 16
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "GRAPHITE",
+  "date": "2026-12-17",
+  "price": 868.35,
+  "rsRankAtEntry": 82.85714285714286
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "HAL",
+  "date": "2026-12-17",
+  "price": 5561.5,
+  "rsRankAtEntry": 81.14285714285714
  }
 ]

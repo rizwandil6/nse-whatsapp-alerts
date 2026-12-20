@@ -341,5 +341,19 @@
   "entryPrice": 880,
   "rsRankAtEntry": 80.38095238095238,
   "salesGrowth3Y": 16
+ },
+ "GRAPHITE": {
+  "entryDate": "2026-12-17",
+  "entryPrice": 868.35,
+  "rsRankAtEntry": 82.85714285714286,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "HAL": {
+  "entryDate": "2026-12-17",
+  "entryPrice": 5561.5,
+  "rsRankAtEntry": 81.14285714285714,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }
