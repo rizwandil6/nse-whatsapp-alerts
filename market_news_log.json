@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-21T11:44:21",
-  "title" : "Nvidia's $2.6 trillion rout: Shares tumble 46% in 7 weeks, worst losing streak since 2008",
-  "impact" : "The US tech sell-off and AI bubble concerns will likely trigger a negative opening for Nifty and dampen sentiment in Indian IT and semiconductor-linked sectors. Expect increased volatility in the Rupee as FIIs may reduce exposure to high-beta technology assets.",
-  "source" : "Economic Times",
-  "publishedAt" : "21-Nov-2026 11:16 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-21T12:30:18",
   "title" : "AI to lead investment strategy in 2027; Energy and borrowing costs shape macro outlook: Barclays",
   "impact" : "Global volatility in bond yields and energy costs will likely lead to cautious sentiment and stock picking in the Indian market. Nifty may face consolidation with moderate rupee depreciation due to rising US yields.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tension in the Strait of Hormuz will likely trigger a risk-off sentiment in Indian markets. Nifty is expected to open with a gap-down and face selling pressure as crude oil supply concerns weigh on investor sentiment and depreciate the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "21-Dec-2026 06:44 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-21T09:04:53",
+  "title" : "AI push threatens $2.2 billion in IT revenue",
+  "impact" : "The news poses a significant earnings headwind for the high-margin IT sector, likely dragging down Nifty indices. Pressure on IT exports may increase selling pressure on the Rupee as revenue growth projections soften.",
+  "source" : "Economic Times",
+  "publishedAt" : "21-Dec-2026 06:00 IST",
   "score" : 7
 } ]
