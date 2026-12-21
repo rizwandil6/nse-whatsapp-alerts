@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-22T09:57:28",
-  "title" : "India Inc earnings outlook remains upbeat for H2",
-  "impact" : "Upbeat earnings outlook supports positive sentiment for Nifty and broad market indices. FII inflows may stabilize, providing a marginal cushion for the rupee against global volatility.",
-  "source" : "Economic Times",
-  "publishedAt" : "22-Nov-2026 09:03 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-22T11:13:52",
   "title" : "Wall Street asks what can save AI trade after Anthropic wipeout",
   "impact" : "Global tech rout and interest rate anxiety likely to trigger a bearish opening for Nifty, with foreign institutional selling pressure expected. Rupee may face depreciation risks as capital shifts toward safe-haven assets amid heightened volatility.",
@@ -3497,5 +3490,12 @@
   "impact" : "Oil price volatility signals potential inflationary pressure, likely causing short-term Nifty consolidation or bearish sentiment. The rupee may face depreciation pressure against the dollar due to higher import bills for crude.",
   "source" : "Economic Times",
   "publishedAt" : "21-Dec-2026 17:06 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-21T22:05:55",
+  "title" : "Strong growth, sticky inflation — What’s next for the Indian economy in 2027?",
+  "impact" : "Persistent inflation will likely force the RBI to delay rate cuts, maintaining high borrowing costs. Nifty may face consolidation near resistance levels, while the rupee faces depreciation pressure due to elevated import bills.",
+  "source" : "BusinessLine",
+  "publishedAt" : "21-Dec-2026 16:51 IST",
   "score" : 7
 } ]
