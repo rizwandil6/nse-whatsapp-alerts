@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-21T22:09:48",
-  "title" : "US Market Outlook: Indices plunge deeply",
-  "impact" : "Indian markets are likely to open with a significant gap down following negative cues from the US benchmarks. Nifty is expected to test lower support levels as risk-off sentiment prevails. The rupee may face downward pressure against the dollar due to global uncertainty.",
-  "source" : "BusinessLine",
-  "publishedAt" : "21-Nov-2026 21:52 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-22T06:56:12",
   "title" : "Nvidia faces US accounting probe: Report",
   "impact" : "Global tech volatility and Nvidia's crisis will likely trigger a risk-off sentiment in Indian equity markets. Nifty 50 faces potential downward pressure due to foreign institutional selling in the IT space, while the rupee may remain under pressure against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Sustained high oil prices are expected to pressure the Indian markets, keeping the Nifty in a consolidation phase. The rupee is likely to face depreciation headwinds, increasing inflationary concerns and bond yield volatility.",
   "source" : "BusinessLine",
   "publishedAt" : "21-Dec-2026 12:07 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-21T15:15:50",
+  "title" : "FM seeks Parl nod for ₹1.58L cr additional spending",
+  "impact" : "The government demand for additional spending signals fiscal expansion aimed at boosting growth, which is likely to keep Nifty indices supported. Increased liquidity and government capex could lead to slight downward pressure on the rupee due to higher borrowing requirements.",
+  "source" : "Economic Times",
+  "publishedAt" : "21-Dec-2026 14:47 IST",
   "score" : 7
 } ]
