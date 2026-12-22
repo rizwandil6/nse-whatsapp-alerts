@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-22T12:14:16",
-  "title" : "India's oil, gas import bill jumps 60% in Oct",
-  "impact" : "High oil import costs exert significant pressure on the INR, likely leading to a bearish trend for the Nifty due to inflationary concerns and potential RBI tightening. Increased current account deficit risks will weigh on overall market sentiment.",
-  "source" : "Economic Times",
-  "publishedAt" : "22-Nov-2026 11:24 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-22T14:59:57",
   "title" : "Nifty breakout, Bank Nifty warning and 2 stocks to buy: Vatsal Bhuva’s weekly strategy",
   "impact" : "Nifty is in a bullish breakout phase targeting 26,000-26,500 levels, though potential profit-taking in the overbought Bank Nifty remains a risk. A recovery in the rupee alongside stable global commodities is providing a supportive environment for further gains.",
@@ -3497,5 +3490,12 @@
   "impact" : "This strategic shift enhances long-term trade prospects and supply chain integration, likely boosting investor sentiment. Expect Nifty to remain bullish with a positive bias, while the rupee may gain stability through improved trade corridors.",
   "source" : "Economic Times",
   "publishedAt" : "22-Dec-2026 09:03 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-22T10:09:01",
+  "title" : "Sensex falls 426 points, Nifty slips below 25,500",
+  "impact" : "The market remains in a corrective phase due to sustained FII outflows and geopolitical risks. Nifty is expected to test deeper support levels below 25,500 as volatility persists. The Indian Rupee is likely to face depreciation pressure against the USD due to elevated Brent crude prices.",
+  "source" : "BusinessLine",
+  "publishedAt" : "22-Dec-2026 09:53 IST",
   "score" : 7
 } ]
