@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-22T16:15:15",
-  "title" : "IPO Street set for year-end revival; 29 firms eye ₹42,000 crore as sentiment improves",
-  "impact" : "The IPO revival signals robust liquidity and positive investor sentiment in the Indian primary market. Nifty is expected to consolidate with an upward bias as capital flows into new listings, keeping the Rupee stable due to sustained FII interest.",
-  "source" : "BusinessLine",
-  "publishedAt" : "22-Nov-2026 16:09 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-22T23:07:31",
   "title" : "Indian firms on global buying spree as cross-border M&A hits new high: StanChart CEO",
   "impact" : "The trend signals robust corporate confidence and global integration, likely supporting Nifty in a bullish consolidation phase. Increased capital outflows for acquisitions may exert slight depreciation pressure on the Indian Rupee in the short term.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian equity market is witnessing a significant correction driven by global bond yield pressure and FII outflows. Nifty is expected to face further downside if it fails to sustain current support levels, while the rupee faces potential depreciation pressure due to rising US yields.",
   "source" : "Economic Times",
   "publishedAt" : "22-Dec-2026 10:04 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-22T13:14:28",
+  "title" : "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+  "impact" : "Improved asset quality at public sector banks signals robust balance sheet health for the banking sector. This will likely provide a bullish push to Nifty indices and support the rupee through increased investor confidence.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "22-Dec-2026 13:13 IST",
   "score" : 7
 } ]
