@@ -3566,5 +3566,19 @@
   "date": "2026-12-17",
   "price": 5561.5,
   "rsRankAtEntry": 81.14285714285714
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "GRAPHITE",
+  "date": "2026-12-22",
+  "price": 868.35,
+  "rsRankAtEntry": 82.85714285714286
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "HAL",
+  "date": "2026-12-22",
+  "price": 5561.5,
+  "rsRankAtEntry": 81.14285714285714
  }
 ]
