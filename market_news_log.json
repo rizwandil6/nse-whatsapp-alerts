@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-23T01:53:21",
-  "title" : "Banks warn higher costs could hit demand",
-  "impact" : "The possibility of a 50 bps repo rate hike to combat inflation increases downside risk for equities. Nifty faces short-term volatility as tighter liquidity and consumption concerns weigh on investor sentiment, while the rupee may find minor support from higher interest rates.",
-  "source" : "Economic Times",
-  "publishedAt" : "23-Nov-2026 00:35 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-23T05:53:38",
   "title" : "FPIs turn aggressive buyers, invest Rs 1.18 lakh crore in November",
   "impact" : "Massive FPI inflows signal strong institutional confidence, driving Nifty toward the 26,000 mark. The surge in foreign capital is likely to strengthen the rupee and provide a major liquidity tailwind for large-cap indices.",
@@ -3497,5 +3490,12 @@
   "impact" : "Tight liquidity conditions will likely increase short-term volatility and pressure market sentiment. Nifty may face downward bias due to rising money market rates, while the rupee could see minor weakness against the dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "22-Dec-2026 13:41 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-22T14:34:22",
+  "title" : "US co's India bet plans to take on China's magnet grip",
+  "impact" : "The shift in global supply chains towards India provides a long-term structural tailwind for industrial growth. Nifty may see positive sentiment in manufacturing-heavy sectors, while the rupee could strengthen marginally on increased foreign direct investment inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "22-Dec-2026 13:40 IST",
   "score" : 7
 } ]
