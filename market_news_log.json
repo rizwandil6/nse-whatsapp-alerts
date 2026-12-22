@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-22T11:13:52",
-  "title" : "Wall Street asks what can save AI trade after Anthropic wipeout",
-  "impact" : "Global tech rout and interest rate anxiety likely to trigger a bearish opening for Nifty, with foreign institutional selling pressure expected. Rupee may face depreciation risks as capital shifts toward safe-haven assets amid heightened volatility.",
-  "source" : "Economic Times",
-  "publishedAt" : "22-Nov-2026 10:13 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-22T12:14:05",
   "title" : "India's oil, gas import bill jumps 60% in Oct as Brent nearly doubles; cooking-gas usage falls",
   "impact" : "Rising import bills will exert downward pressure on Nifty due to widening current account deficit concerns. Expect rupee depreciation against the dollar as demand for foreign currency increases to settle energy payments.",
@@ -3497,5 +3490,12 @@
   "impact" : "Persistent inflation will likely force the RBI to delay rate cuts, maintaining high borrowing costs. Nifty may face consolidation near resistance levels, while the rupee faces depreciation pressure due to elevated import bills.",
   "source" : "BusinessLine",
   "publishedAt" : "21-Dec-2026 16:51 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-22T06:37:52",
+  "title" : "India’s IPO market to end 2026 on a high with busiest December in 30 years",
+  "impact" : "The record-breaking IPO activity signals strong investor confidence and liquidity depth in the Indian primary market. Nifty is likely to see consolidation as capital gets diverted to new listings, while the rupee remains stable amid strong FDI inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "22-Dec-2026 06:01 IST",
   "score" : 7
 } ]
