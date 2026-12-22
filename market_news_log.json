@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-23T10:38:38",
-  "title" : "L&amp;T bags deal to deploy NVIDIA GPUs at its data centre",
-  "impact" : "The deal bolsters investor sentiment toward Indian IT and infrastructure firms pivoting to AI infrastructure. Nifty is expected to maintain a positive bias while the rupee remains stable against the dollar despite technology-led capital expenditure.",
-  "source" : "Economic Times",
-  "publishedAt" : "23-Nov-2026 09:55 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-23T10:53:49",
   "title" : "Share Market Highlights 30 May 2024: Sensex, Nifty end lower as US treasury yields climb",
   "impact" : "The Indian market faces downward pressure due to rising US yields and pre-election anxiety. Nifty is expected to exhibit heightened volatility with a bearish bias during the derivative settlement week, while the rupee remains vulnerable to FPI outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian market faces significant downward pressure due to global macro headwinds. Nifty is likely to struggle for support near 25,400 levels while the weakening rupee adds further selling pressure on foreign institutional flows.",
   "source" : "BusinessLine",
   "publishedAt" : "22-Dec-2026 16:24 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-22T17:19:32",
+  "title" : "Banks face worst cash crunch since 2010 on tax drain",
+  "impact" : "Liquidity tightness is expected to dampen short-term sentiment, exerting downward pressure on Nifty as borrowing costs spike. The rupee faces potential volatility due to reduced banking system liquidity and higher cost of funding.",
+  "source" : "Economic Times",
+  "publishedAt" : "22-Dec-2026 13:34 IST",
   "score" : 7
 } ]
