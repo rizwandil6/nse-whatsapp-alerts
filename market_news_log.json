@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-25T11:24:02",
-  "title" : "Huang boost fades quickly as AI fears sink TSMC, SK Hynix shares",
-  "impact" : "Global risk-off sentiment following the sell-off in semiconductor giants will likely trigger a sharp opening decline in the Nifty. Expect volatility as investors move toward safety, potentially weakening the rupee against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "25-Nov-2026 11:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-25T12:41:14",
   "title" : "HDFC Bank shares surge 4% as banking stocks stage sharp recovery",
   "impact" : "The sharp recovery in banking heavyweights suggests a strong bullish momentum for the overall Indian market. Nifty is expected to sustain its upward trajectory with improved investor sentiment, likely providing minor support to the rupee against the dollar.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "23-Dec-2026 20:56 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-23T22:24:10",
+  "title" : "US economy grows 4.3% in Q3 2026",
+  "impact" : "Strong US growth boosts global sentiment and FII inflows into India. Nifty is expected to open with a gap-up, while the Rupee should strengthen against the USD due to improved risk appetite.",
+  "source" : "Economic Times",
+  "publishedAt" : "23-Dec-2026 21:18 IST",
+  "score" : 7
 } ]
