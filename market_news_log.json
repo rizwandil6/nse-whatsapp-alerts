@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-24T14:33:42",
-  "title" : "PE-VC ‘mega’ deals hit three year high in 2026 (YTD) at $31 billion",
-  "impact" : "Increased PE-VC inflows provide long-term capital depth, fostering a bullish sentiment for private investment-heavy infrastructure and manufacturing. Nifty expected to find support at higher levels due to liquidity optimism, while the rupee remains stable against potential FII-led equity inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "24-Nov-2026 14:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-24T17:22:29",
   "title" : "El Nino nears historic peak as Pacific warming raises global weather extremes",
   "impact" : "El Nino poses risks to rural demand and inflation, likely creating volatility in Nifty. Rupee faces depreciation pressure if food inflation forces sustained high interest rates.",
@@ -3497,5 +3490,12 @@
   "impact" : "High inflation and eroding consumer purchasing power create a bearish outlook for Nifty due to slowing consumption. The rupee remains under pressure due to imported inflation and the need to defend against energy-related commodity shocks.",
   "source" : "Economic Times",
   "publishedAt" : "23-Dec-2026 11:28 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-23T13:32:35",
+  "title" : "Hunger for power exactly what these stocks want",
+  "impact" : "The structural demand for power infrastructure is bolstering sentiment in industrial and utility segments. Nifty is expected to maintain a positive bias supported by infrastructure heavyweights, while the rupee remains stable against dollar outflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "23-Dec-2026 10:24 IST",
   "score" : 7
 } ]
