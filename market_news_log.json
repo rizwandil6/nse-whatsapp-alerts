@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-24T09:43:46",
-  "title" : "Nvidia's Huang finds exoneration at AI speed",
-  "impact" : "The return of Jensen Huang provides a massive relief rally for global tech sentiment, likely boosting Nifty IT through positive correlation with US markets. Expect a bullish bias in Indian markets, with minimal impact on the rupee as this is a specific US corporate governance event.",
-  "source" : "Economic Times",
-  "publishedAt" : "24-Nov-2026 07:16 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-24T12:03:25",
   "title" : "India-EU free trade pact to open new opportunities for trade, investment: German state leader",
   "impact" : "The FTA will boost investor sentiment by fostering stronger trade ties and increasing FDI inflows into India. Expect Nifty to trend bullish on improved export outlook, with the rupee likely strengthening due to higher capital inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened climate risk threatens agriculture-led inflation, potentially capping Nifty upside due to persistent food supply shocks. Rupee may face pressure against the dollar as import bills for food and commodities rise amid weather-induced global volatility.",
   "source" : "Economic Times",
   "publishedAt" : "23-Dec-2026 10:18 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-23T11:46:07",
+  "title" : "Indian bonds stuck in narrow range as oil prices rise above $93",
+  "impact" : "Rising oil prices and tight liquidity are weighing on sentiment, likely keeping Nifty in a consolidation phase. The rupee is expected to remain under pressure against the dollar due to import costs and fiscal concerns.",
+  "source" : "BusinessLine",
+  "publishedAt" : "23-Dec-2026 11:30 IST",
   "score" : 7
 } ]
