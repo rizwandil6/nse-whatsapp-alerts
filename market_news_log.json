@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-24T13:00:33",
-  "title" : "Stock market holiday today: Are BSE, NSE closed on November 24? What to expect when markets reopen?",
-  "impact" : "The sharp 1.75 percent decline in Nifty reflects significant selling pressure and heightened volatility. Expect a cautious opening with potential for further downside if global cues remain weak, while the rupee faces depreciation pressure against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "24-Nov-2026 12:43 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-24T13:47:31",
   "title" : "Investors get richer by ₹34.61 lakh crore this month as Sensex posts 11% rally",
   "impact" : "The Indian equity market maintains a strong bullish momentum driven by FII inflows and positive corporate earnings. Nifty is expected to sustain its upward trajectory, while lower crude oil prices provide structural support to the Indian Rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "The energy shock resilience suggests stabilizing industrial input costs but risks of inflation persist. Expect Nifty to consolidate with high volatility, while the rupee remains pressured by global crude oil fluctuations.",
   "source" : "Economic Times",
   "publishedAt" : "23-Dec-2026 11:03 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-23T12:01:29",
+  "title" : "India targets 24x7 affordable power in 2027, but ₹7 lakh cr discoms' losses pose hurdle",
+  "impact" : "The power sector expansion supports long-term industrial growth but systemic discom debt remains a persistent macroeconomic drag. Nifty may face volatility due to power sector financial risks, while the INR could see marginal pressure from energy import dependencies.",
+  "source" : "BusinessLine",
+  "publishedAt" : "23-Dec-2026 11:46 IST",
   "score" : 7
 } ]
