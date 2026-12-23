@@ -3580,5 +3580,12 @@
   "date": "2026-12-22",
   "price": 5561.5,
   "rsRankAtEntry": 81.14285714285714
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "PETRONET",
+  "date": "2026-12-21",
+  "price": 337.5,
+  "rsRankAtEntry": 80.19047619047619
  }
 ]

@@ -341,5 +341,12 @@
   "entryPrice": 880,
   "rsRankAtEntry": 80.38095238095238,
   "salesGrowth3Y": 16
+ },
+ "PETRONET": {
+  "entryDate": "2026-12-21",
+  "entryPrice": 337.5,
+  "rsRankAtEntry": 80.19047619047619,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }
