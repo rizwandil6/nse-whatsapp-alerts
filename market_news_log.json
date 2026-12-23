@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-24T08:10:31",
-  "title" : "1 CEO, 31% stock surge &amp; WSt rally: The Huang effect",
-  "impact" : "Global tech-led sentiment from Jensen Huang's AI outlook will likely boost Nifty sentiment toward record highs. Foreign institutional inflows may strengthen, providing mild support to the rupee against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "24-Nov-2026 06:24 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-24T09:43:46",
   "title" : "Nvidia's Huang finds exoneration at AI speed",
   "impact" : "The return of Jensen Huang provides a massive relief rally for global tech sentiment, likely boosting Nifty IT through positive correlation with US markets. Expect a bullish bias in Indian markets, with minimal impact on the rupee as this is a specific US corporate governance event.",
@@ -3497,5 +3490,12 @@
   "impact" : "The gold loan crisis acts as a drag on financial services sentiment, potentially dampening Nifty breadth due to banking sector exposure. The rupee may face indirect pressure if systemic liquidity concerns lead to FII caution and short-term capital outflows.",
   "source" : "Economic Times",
   "publishedAt" : "22-Dec-2026 16:29 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-23T11:00:41",
+  "title" : "El Niño, fires &amp; floods: Earth’s $210B 2026 bill",
+  "impact" : "Heightened climate risk threatens agriculture-led inflation, potentially capping Nifty upside due to persistent food supply shocks. Rupee may face pressure against the dollar as import bills for food and commodities rise amid weather-induced global volatility.",
+  "source" : "Economic Times",
+  "publishedAt" : "23-Dec-2026 10:18 IST",
   "score" : 7
 } ]
