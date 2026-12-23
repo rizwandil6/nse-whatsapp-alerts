@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-25T09:52:38",
-  "title" : "Markets snap two-day losing streak with sharp gap-up; Banks, IT lead recovery",
-  "impact" : "The Indian equity market is witnessing a strong reversal with broad-based buying across large caps. Nifty is expected to sustain momentum above 25,700 levels with the positive sentiment likely providing minor support to the rupee.",
-  "source" : "BusinessLine",
-  "publishedAt" : "25-Nov-2026 09:39 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-25T11:08:41",
   "title" : "A ₹43,000 crore bet on banks and financial stocks: What changed in FIIs’ November flows?",
   "impact" : "The return of FII flows signals a bullish trend for Indian equities, supporting the Nifty to test higher levels despite valuation resistance. A stable rupee outlook is providing additional confidence to foreign investors, likely sustaining near-term liquidity.",
@@ -3497,5 +3490,12 @@
   "impact" : "The surge in IPO activity is expected to improve market liquidity and boost investor sentiment for Indian equities. Nifty is likely to maintain a bullish bias due to capital inflows, while the rupee may appreciate slightly on higher foreign portfolio investment.",
   "source" : "BusinessLine",
   "publishedAt" : "23-Dec-2026 20:31 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-23T20:38:02",
+  "title" : "Tata boss warns of a volatile world &amp; new normal",
+  "impact" : "The Tata Group's leadership outlook suggests a cautious sentiment for the Indian markets due to persistent global volatility. Nifty may face consolidation as investors price in execution risks, while potential oil shocks continue to exert downward pressure on the rupee.",
+  "source" : "Economic Times",
+  "publishedAt" : "23-Dec-2026 16:05 IST",
   "score" : 7
 } ]
