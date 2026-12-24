@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-25T12:41:14",
-  "title" : "HDFC Bank shares surge 4% as banking stocks stage sharp recovery",
-  "impact" : "The sharp recovery in banking heavyweights suggests a strong bullish momentum for the overall Indian market. Nifty is expected to sustain its upward trajectory with improved investor sentiment, likely providing minor support to the rupee against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "25-Nov-2026 12:33 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-25T13:28:33",
   "title" : "PL Capital raises Nifty target to 28,561, sees potential for double-digit returns",
   "impact" : "The upward revision to the Nifty target signals a positive medium-term sentiment supported by attractive valuation premiums. Market direction remains bullish as current P/E discounts attract institutional inflows, keeping the rupee stable against volatility.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong US growth boosts global sentiment and FII inflows into India. Nifty is expected to open with a gap-up, while the Rupee should strengthen against the USD due to improved risk appetite.",
   "source" : "Economic Times",
   "publishedAt" : "23-Dec-2026 21:18 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T06:55:30",
+  "title" : "India cuts red tape for some FDI including China",
+  "impact" : "This policy shift improves ease of doing business and signals increased capital inflow potential. Nifty is expected to see a bullish sentiment boost, with the rupee likely strengthening due to potential rise in long-term foreign investments.",
+  "source" : "Economic Times",
+  "publishedAt" : "23-Dec-2026 21:27 IST",
   "score" : 7
 } ]
