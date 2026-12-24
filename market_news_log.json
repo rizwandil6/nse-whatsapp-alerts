@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-26T09:45:59",
-  "title" : "Nifty, Sensex open higher as FII buying extends; IT stocks lead, NBFCs slip",
-  "impact" : "Sustained FII inflows maintain a bullish momentum for Indian equities. Nifty is expected to test higher resistance levels as liquidity support remains strong, while the INR may see minor appreciation pressure against the USD.",
-  "source" : "BusinessLine",
-  "publishedAt" : "26-Nov-2026 09:32 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-26T11:31:31",
   "title" : "Indian bonds tumble as Brent tops $95 per barrel, RBI flags food inflation risks",
   "impact" : "Rising oil prices and bond yields will trigger FII outflows and put pressure on Nifty towards key support levels. The rupee is expected to weaken further against the dollar due to a widening current account deficit.",
@@ -3497,5 +3490,12 @@
   "impact" : "Positive sentiment for the broader Indian market driven by domestic consumption growth. Nifty likely to see a bullish tilt towards auto and ancillary clusters with minimal immediate impact on the rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "24-Dec-2026 17:02 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T17:54:45",
+  "title" : "Indian Railways' first HAM projects",
+  "impact" : "The introduction of the HAM model in railway projects is expected to drive long-term infrastructure investment. This sentiment supports a positive outlook for the Nifty Infrastructure index while maintaining a stable outlook for the rupee due to long-term capital inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "24-Dec-2026 16:54 IST",
   "score" : 7
 } ]
