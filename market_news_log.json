@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-26T13:17:46",
-  "title" : "Nifty at 26-week high, Sensex up 0.47%; HDFC Bank, IT stocks lead; FMCG lags",
-  "impact" : "The Indian market is exhibiting strong momentum as Nifty hits a 26-week high driven by heavyweights. Continued inflow into Banking and IT is expected to sustain the bullish trend, likely keeping the rupee stable against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "26-Nov-2026 13:13 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-26T14:53:31",
   "title" : "How Trump's tariff salvo for India compare with rivals",
   "impact" : "Trump tariff threats create volatility for export-oriented sectors and manufacturing, likely putting pressure on Nifty in the near term. The rupee may weaken against the dollar due to trade deficit concerns and potential capital outflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "The acceleration in energy storage capacity is positive for the power and industrial sector, strengthening the long-term capex theme. Nifty is expected to maintain a steady upward trend driven by infrastructure and energy stocks, while the rupee remains stable amid industrial growth.",
   "source" : "BusinessLine",
   "publishedAt" : "24-Dec-2026 19:01 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T20:42:43",
+  "title" : "Centre eyes over ₹35,000 cr forex savings, more than 1 lakh jobs through aircraft manufacturing push",
+  "impact" : "The manufacturing push supports long-term industrial growth and Nifty sentiment by reducing import dependency. Rupee stability is expected to improve as forex outflows for aircraft imports decrease over time.",
+  "source" : "BusinessLine",
+  "publishedAt" : "24-Dec-2026 20:26 IST",
   "score" : 7
 } ]
