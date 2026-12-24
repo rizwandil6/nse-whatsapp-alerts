@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-26T14:53:35",
-  "title" : "Why is India turning its back on foreign vaults?",
-  "impact" : "The shift away from foreign gold vaults suggests rising domestic institutional control and sovereign security, likely leading to short-term Nifty volatility as FIIs adjust holdings. The rupee may face temporary pressure from capital outflow concerns offset by long-term domestic confidence.",
-  "source" : "Economic Times",
-  "publishedAt" : "26-Nov-2026 14:12 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-26T15:09:00",
   "title" : "Nifty IT jumps over 2% as HCLTech, Wipro, Infosys lead IT rally",
   "impact" : "The IT rally provides a positive momentum boost for the Nifty 50, likely leading to a bullish opening or intraday gains. Improved sentiment in large-cap IT stocks could stabilize the index against currency volatility and foreign institutional selling pressure.",
@@ -3497,5 +3490,12 @@
   "impact" : "The move signals a pro-FDI stance, likely boosting foreign institutional inflows and supporting a bullish Nifty trend. Improved legal certainty should stabilize the rupee against volatile capital flight risks.",
   "source" : "BusinessLine",
   "publishedAt" : "24-Dec-2026 21:44 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T22:19:52",
+  "title" : "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+  "impact" : "Rising FDI and FPI inflows provide strong liquidity support for Indian equities. Nifty is expected to maintain an upward bias despite the slight widening of the CAD. The Rupee is likely to stabilize as increased capital inflows help offset the higher current account deficit.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "24-Dec-2026 21:42 IST",
   "score" : 7
 } ]
