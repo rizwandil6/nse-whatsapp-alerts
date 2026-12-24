@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-25T13:44:55",
-  "title" : "HDFC Bank, ICICI Bank shares trade at a discount to global peers despite rally: Jefferies",
-  "impact" : "Positive sentiment for the Banking index is expected to provide strong tailwinds for Nifty. Increased foreign investor interest in Indian financials may strengthen the Rupee against the dollar in the near term.",
-  "source" : "Economic Times",
-  "publishedAt" : "25-Nov-2026 11:03 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-25T14:00:00",
   "title" : "Rupee rises to 7-month high of 92.42 per US dollar on strong equity inflows",
   "impact" : "The rupee surge signals strong FII confidence and capital inflows, boosting liquidity. Expect Nifty to test higher resistance levels as strengthening currency aids sentiment for growth-oriented sectors.",
@@ -3497,5 +3490,12 @@
   "impact" : "This signals a significant structural shift in the IT services model, likely pressuring Nifty IT index weightage. Expect moderate near-term volatility in benchmarks and potential rupee depreciation if export earnings growth slows due to AI-driven operational shifts.",
   "source" : "Economic Times",
   "publishedAt" : "24-Dec-2026 06:00 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T08:26:04",
+  "title" : "AI hits startup jobs in 2026; why IT revenue is at risk",
+  "impact" : "The IT-driven drag will likely exert downward pressure on Nifty, testing key support levels. The INR could face moderate depreciation risk due to potential earnings downgrades in the export-heavy technology sector.",
+  "source" : "Economic Times",
+  "publishedAt" : "24-Dec-2026 07:22 IST",
   "score" : 7
 } ]
