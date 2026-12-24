@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-26T15:09:00",
-  "title" : "Nifty IT jumps over 2% as HCLTech, Wipro, Infosys lead IT rally",
-  "impact" : "The IT rally provides a positive momentum boost for the Nifty 50, likely leading to a bullish opening or intraday gains. Improved sentiment in large-cap IT stocks could stabilize the index against currency volatility and foreign institutional selling pressure.",
-  "source" : "BusinessLine",
-  "publishedAt" : "26-Nov-2026 14:54 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-26T17:59:49",
   "title" : "NSE overtakes Deutsche Boerse, LSE to become world’s third-largest listed exchange at $64.1 billion",
   "impact" : "This milestone validates the maturity of Indian capital markets, likely driving sustained foreign institutional inflows. Nifty is expected to sustain its upward momentum with positive sentiment, while the rupee should see support from increased investor confidence.",
@@ -3497,5 +3490,12 @@
   "impact" : "Rising FDI and FPI inflows provide strong liquidity support for Indian equities. Nifty is expected to maintain an upward bias despite the slight widening of the CAD. The Rupee is likely to stabilize as increased capital inflows help offset the higher current account deficit.",
   "source" : "https://www.thehindu.com/business/Economy/?service=rss",
   "publishedAt" : "24-Dec-2026 21:42 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-24T22:35:04",
+  "title" : "Food inflation broadens as price pressures spread across states: RBI",
+  "impact" : "Persistent high inflation will likely dampen market sentiment and delay interest rate cut expectations from the RBI. Nifty may face consolidation or downward pressure as cost-push inflation weighs on margins, while the rupee could remain volatile against the dollar.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "24-Dec-2026 22:20 IST",
   "score" : 7
 } ]
