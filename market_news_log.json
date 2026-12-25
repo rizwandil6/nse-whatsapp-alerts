@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-27T16:05:48",
-  "title" : "Black Friday Sale! Sensex tanks 1K pts, Nifty below 25,600 after 2-day rally. 4 key triggers",
-  "impact" : "The Indian market faces a near-term correction due to profit booking and macro headwinds. Nifty is expected to consolidate below 25,650, while a weakening rupee continues to pressure foreign investor sentiment.",
-  "source" : "Economic Times",
-  "publishedAt" : "27-Nov-2026 10:06 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-27T16:35:54",
   "title" : "Rupee nosedives 60 paise to settle at 92.98 against US dollar",
   "impact" : "The sharp depreciation of the rupee is likely to trigger FII outflows and heighten inflationary concerns, putting pressure on the Nifty index to test lower support levels. Market sentiment remains cautious as import-intensive sectors face margin compression.",
@@ -3497,5 +3490,12 @@
   "impact" : "The requirement for massive capital expenditure to support green energy transition will drive long-term infrastructure investment. Nifty may face short-term liquidity pressure due to high financing needs, while the rupee remains pressured by rising import bills for power storage components.",
   "source" : "Economic Times",
   "publishedAt" : "25-Dec-2026 12:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-25T14:10:31",
+  "title" : "Japan's SMBC eyes 5% stake in Yes Bank",
+  "impact" : "The deal signals strong foreign institutional confidence in the Indian banking sector, likely providing a positive sentiment boost to Nifty Bank. The massive capital inflow supports long-term rupee stability while increasing liquidity in the private banking space.",
+  "source" : "Economic Times",
+  "publishedAt" : "25-Dec-2026 05:30 IST",
   "score" : 7
 } ]
