@@ -1,5 +1,16 @@
 [
  {
+  "symbol": "SOLARINDS",
+  "entryDate": "2026-12-23",
+  "entryPrice": 19440,
+  "status": "open",
+  "exitDate": null,
+  "exitPrice": null,
+  "returnWhileOpen": null,
+  "currentPrice": 19440,
+  "returnSinceEntry": 0
+ },
+ {
   "symbol": "POLYMED",
   "entryDate": "2026-12-22",
   "entryPrice": 2001.3,

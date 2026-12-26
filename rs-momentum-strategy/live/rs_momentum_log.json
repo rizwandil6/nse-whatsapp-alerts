@@ -3602,5 +3602,12 @@
   "date": "2026-12-24",
   "price": 337.5,
   "rsRankAtEntry": 80.19047619047619
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "SOLARINDS",
+  "date": "2026-12-23",
+  "price": 19440,
+  "rsRankAtEntry": 81.71428571428572
  }
 ]

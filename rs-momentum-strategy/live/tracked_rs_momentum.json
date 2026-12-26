@@ -347,5 +347,12 @@
   "entryPrice": 2001.3,
   "rsRankAtEntry": 81.33333333333333,
   "salesGrowth3Y": 19
+ },
+ "SOLARINDS": {
+  "entryDate": "2026-12-23",
+  "entryPrice": 19440,
+  "rsRankAtEntry": 81.71428571428572,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }
