@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-29T15:12:59",
-  "title" : "Indian economy likely to have grown between 7.4-7.8% in July-September quarter",
-  "impact" : "Robust GDP growth signals strong economic momentum, likely boosting investor sentiment and Nifty 50 upward bias. Sustained growth expectations may lead to rupee appreciation against the dollar due to increased foreign institutional inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "29-Nov-2026 15:02 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-29T16:28:33",
   "title" : "Tata Sons board to discuss listing, Chandra’s term",
   "impact" : "The potential IPO of the Tata Group holding company could trigger a massive liquidity event and boost market sentiment. Nifty is expected to see a bullish bias due to increased institutional participation, while the rupee may appreciate slightly on expected foreign capital inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Budget expectations are driving selective sectoral rotation with a focus on infrastructure and fiscal consolidation. Nifty is expected to consolidate with an upward bias ahead of announcements, while the rupee remains range-bound pending government capital expenditure targets.",
   "source" : "Economic Times",
   "publishedAt" : "27-Dec-2026 11:39 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-27T17:35:00",
+  "title" : "Flat market, wild year: The lesson 2026 offers for 2027",
+  "impact" : "The Indian market faces a period of volatility linked to oil-driven inflation and interest rate cycles. Nifty is expected to consolidate with a focus on earnings-backed growth, while the rupee remains pressured by global interest rate differentials.",
+  "source" : "Economic Times",
+  "publishedAt" : "27-Dec-2026 10:00 IST",
   "score" : 7
 } ]
