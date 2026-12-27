@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-29T19:30:53",
-  "title" : "RBI may hike repo rate by 50 bps in December",
-  "impact" : "Aggressive rate hikes by the RBI exert downward pressure on Indian equity markets, particularly banking and interest-sensitive sectors. Nifty is expected to witness volatility with a bearish bias as cost of capital rises, while the rupee may gain support due to interest rate differentials.",
-  "source" : "Economic Times",
-  "publishedAt" : "29-Nov-2026 19:07 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-30T00:20:37",
   "title" : "25 or 50 bps? Experts divided on RBI’s next rate move",
   "impact" : "The interest rate decision will drive volatility across Nifty as liquidity expectations shift. A 50 bps cut would be bullish for equity valuations, while a 25 bps hike or pause may weaken the Rupee and trigger profit-booking.",
@@ -3497,5 +3490,12 @@
   "impact" : "This major acquisition signals strong foreign investor confidence in the Indian banking sector. Nifty is expected to trend bullishly on positive sentiment, while the Rupee may see mild appreciation due to expected long-term capital inflows.",
   "source" : "Economic Times",
   "publishedAt" : "27-Dec-2026 17:30 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-27T18:51:51",
+  "title" : "India's exports may sustain growth momentum in FY27 as trade agreements widen market access: Govt",
+  "impact" : "Robust export data signals resilient economic growth and improved trade balance. Nifty is expected to maintain an upward trajectory as global market integration strengthens. The rupee is likely to remain stable or appreciate against the dollar due to improved forex inflows.",
+  "source" : "BusinessLine",
+  "publishedAt" : "27-Dec-2026 18:33 IST",
   "score" : 7
 } ]
