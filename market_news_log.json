@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T13:12:50",
-  "title" : "Tata Investment Corp, Tata Chemicals rally up to 5% ahead of Tata Sons board meeting today",
-  "impact" : "The potential IPO of Tata Sons acts as a major liquidity and sentiment booster for the broader Indian equity market. Expect Nifty to consolidate with a bullish bias as investor interest in conglomerate restructuring grows, with minimal direct impact on the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "30-Nov-2026 12:20 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-30T13:28:18",
   "title" : "50-bps RBI rate hike? Inflation and growth fuel debate",
   "impact" : "A 50-bps rate hike signals aggressive monetary tightening likely to dampen equity market sentiment. Nifty is expected to face significant downward pressure while the rupee may find support against the dollar due to higher interest rate differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "The political consolidation and passage of the delimitation package reduce policy uncertainty, fostering a positive environment for long-term domestic investment. Nifty is expected to exhibit a bullish bias on stability, while the rupee remains range-bound with potential for moderate strengthening on improved foreign investor sentiment.",
   "source" : "Economic Times",
   "publishedAt" : "28-Dec-2026 12:05 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T13:11:37",
+  "title" : "Trump warns China chip bill may spark World War III",
+  "impact" : "Heightened geopolitical tensions increase global risk aversion leading to FII outflows from Indian equities. Nifty likely to face downward pressure with the Rupee depreciating against the dollar due to safe-haven demand.",
+  "source" : "Economic Times",
+  "publishedAt" : "28-Dec-2026 09:05 IST",
   "score" : 7
 } ]
