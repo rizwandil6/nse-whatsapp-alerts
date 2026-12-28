@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T21:05:44",
-  "title" : "Industrial production jumps over 13% in October, driven by manufacturing, electricity",
-  "impact" : "Strong industrial data signals robust economic momentum, likely driving the Nifty toward fresh highs. The positive manufacturing outlook may support the rupee by attracting foreign capital inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "30-Nov-2026 20:59 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-01T06:52:21",
   "title" : "After November's 14% rally, can Sensex and Nifty extend gains in December?",
   "impact" : "The Indian market is expected to remain range-bound with a slight upward bias as buying broadens to mid and small-cap segments. Nifty may see consolidation after a record November rally, while the rupee faces pressure from fluctuating crude oil prices and global portfolio rebalancing.",
@@ -3497,5 +3490,12 @@
   "impact" : "The requirement for massive climate-related capital expenditure indicates a long-term shift toward infrastructure-heavy fiscal spending. Nifty is expected to see a bullish tilt for capital goods and utilities, while the rupee may face pressure from sustained public sector borrowing requirements.",
   "source" : "Economic Times",
   "publishedAt" : "28-Dec-2026 20:02 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T21:12:19",
+  "title" : "Rajya Sabha passes Railways (Amendment) Bill",
+  "impact" : "The passage of the bill enhances operational efficiency in the rail sector, providing a moderate boost to market sentiment. Nifty is likely to see positive momentum in rail-linked indices, while the rupee remains stable as this is an internal structural reform.",
+  "source" : "Economic Times",
+  "publishedAt" : "28-Dec-2026 20:24 IST",
   "score" : 7
 } ]
