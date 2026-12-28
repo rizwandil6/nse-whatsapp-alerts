@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T10:09:26",
-  "title" : "Crude oil price today: Brent futures gain as OPEC+ delays 2027 production decision",
-  "impact" : "Rising crude oil prices will pressure Indian markets by increasing import costs and inflation concerns. Expect Nifty to face resistance and volatility as the Rupee likely weakens against the USD.",
-  "source" : "BusinessLine",
-  "publishedAt" : "30-Nov-2026 09:56 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-30T10:09:33",
   "title" : "SBI sees market impact on likely 50 bps RBI rate hike",
   "impact" : "A 50 bps hike acts as a significant liquidity drag, likely triggering a bearish trend for the Nifty in the short term. The rupee may witness temporary volatility against the dollar as interest rate differentials shift.",
@@ -3497,5 +3490,12 @@
   "impact" : "The implementation of the 8th CPC is expected to boost consumer spending and drive domestic consumption, providing a tailwind for Nifty. Increased liquidity in the hands of government employees may exert mild inflationary pressure, potentially keeping the rupee range-bound against the dollar.",
   "source" : "Economic Times",
   "publishedAt" : "28-Dec-2026 08:00 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T11:00:18",
+  "title" : "Yes Bank rises as Japan's SMFG aims to increase stake",
+  "impact" : "The deal signals strong foreign institutional confidence in India's banking sector. Nifty is expected to lean bullish as financial stability improves, while the large capital inflow supports a strengthening rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "28-Dec-2026 10:40 IST",
   "score" : 7
 } ]
