@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T13:28:18",
-  "title" : "50-bps RBI rate hike? Inflation and growth fuel debate",
-  "impact" : "A 50-bps rate hike signals aggressive monetary tightening likely to dampen equity market sentiment. Nifty is expected to face significant downward pressure while the rupee may find support against the dollar due to higher interest rate differentials.",
-  "source" : "Economic Times",
-  "publishedAt" : "30-Nov-2026 05:30 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-30T16:17:23",
   "title" : "Economy grows 7.9% in Q2 FY27",
   "impact" : "Strong Q2 growth exceeding consensus estimates will boost investor sentiment and drive Nifty towards all-time highs. Anticipate foreign capital inflows and a strengthening Rupee against the dollar due to improved economic outlook.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tensions increase global risk aversion leading to FII outflows from Indian equities. Nifty likely to face downward pressure with the Rupee depreciating against the dollar due to safe-haven demand.",
   "source" : "Economic Times",
   "publishedAt" : "28-Dec-2026 09:05 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T13:57:08",
+  "title" : "As AI grows, what’s shrinking in Indian IT?",
+  "impact" : "The shift toward AI-driven efficiency poses a short-term transition risk for India's service-heavy IT sector. Nifty may face consolidation as large-cap IT earnings face margin pressure, while the rupee remains stable against USD.",
+  "source" : "Economic Times",
+  "publishedAt" : "28-Dec-2026 13:13 IST",
   "score" : 7
 } ]
