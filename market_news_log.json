@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T07:07:12",
-  "title" : "50-bps RBI hike on the cards? Inflation and growth fuel debate",
-  "impact" : "The possibility of a hawkish 50-bps hike creates short-term volatility and downward pressure on equity indices like Nifty. The rupee may witness temporary appreciation due to higher yields, but overall risk appetite is expected to dampen.",
-  "source" : "Economic Times",
-  "publishedAt" : "30-Nov-2026 05:30 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-11-30T08:07:47",
   "title" : "Nifty set for positive start; GDP data and RBI policy in focus",
   "impact" : "The Indian market is poised for a bullish opening tracking positive Asian cues and sustained FII inflows. Nifty is expected to sustain momentum toward key resistance levels, while the rupee benefits from robust capital inflows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Logistics advancement lowers the cost of doing business, supporting broader Nifty index momentum. Consistent infrastructure investment helps stabilize the rupee against volatile global supply chain disruptions.",
   "source" : "BusinessLine",
   "publishedAt" : "27-Dec-2026 20:07 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T06:29:38",
+  "title" : "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+  "impact" : "Global volatility and hawkish US rate expectations will likely pressure Indian indices, leading to a negative sentiment for Nifty. Persistent US high rates will keep the Rupee under depreciation pressure against the Dollar.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "28-Dec-2026 06:20 IST",
   "score" : 7
 } ]
