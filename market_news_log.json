@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T10:09:33",
-  "title" : "SBI sees market impact on likely 50 bps RBI rate hike",
-  "impact" : "A 50 bps hike acts as a significant liquidity drag, likely triggering a bearish trend for the Nifty in the short term. The rupee may witness temporary volatility against the dollar as interest rate differentials shift.",
-  "source" : "Economic Times",
-  "publishedAt" : "30-Nov-2026 09:40 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-30T10:39:37",
   "title" : "ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings",
   "impact" : "The banking-led rally suggests strong institutional optimism ahead of the policy week. Nifty is likely to test higher resistance levels as positive sentiment prevails, providing support to the Rupee against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "The deal signals strong foreign institutional confidence in India's banking sector. Nifty is expected to lean bullish as financial stability improves, while the large capital inflow supports a strengthening rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "28-Dec-2026 10:40 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-28T11:01:15",
+  "title" : "Info Edge shares fall 3% as Trump's offshoring review risks India's $100 billion GCC industry. What may be at stake?",
+  "impact" : "The overall Indian market sentiment faces uncertainty with potential headwinds for the IT and real estate sectors. Nifty may experience increased volatility as foreign institutional investors re-evaluate India exposure, keeping the rupee under pressure against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "28-Dec-2026 10:32 IST",
   "score" : 7
 } ]
