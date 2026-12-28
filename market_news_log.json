@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-11-30T11:40:51",
-  "title" : "Indian bonds sink as traders fear larger move in RBI policy",
-  "impact" : "Rising bond yields are expected to pressure equity valuations, particularly in growth-oriented stocks. Nifty is likely to face headwinds and profit-taking, while the rupee may face depreciation pressure due to narrowing interest rate differentials.",
-  "source" : "BusinessLine",
-  "publishedAt" : "30-Nov-2026 11:30 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-11-30T11:40:56",
   "title" : "Tata Sons braces for a boardroom battle",
   "impact" : "The boardroom dispute at the Tata holding company introduces uncertainty for the group's market valuation and governance standards. Nifty may face consolidation as investors monitor potential leadership instability and regulatory compliance delays.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "28-Dec-2026 11:37 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-28T11:51:56",
+  "title" : "Less is more: India to dollar lords before big cheque",
+  "impact" : "The shift toward dollar-denominated contracts for large infrastructure projects signals a move to stabilize project finance and mitigate currency volatility. Expect Nifty to remain volatile as institutional capital rebalances in response to potential rupee depreciation risks.",
+  "source" : "Economic Times",
+  "publishedAt" : "27-Dec-2026 23:49 IST",
+  "score" : 7
 } ]
