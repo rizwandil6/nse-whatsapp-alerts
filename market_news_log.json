@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T10:44:50",
-  "title" : "Why SEBI's proposal to scrap the Additional Disclosure Framework is the right call",
-  "impact" : "The move improves sentiment for Indian equities by reducing compliance friction for foreign capital, supporting Nifty performance. It acts as a positive catalyst for the rupee by encouraging long-term FPI inflows and reducing volatility.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 10:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T11:14:58",
   "title" : "PMI hits 9 month high in November; Manufacturing sector accelerates: S&P Global report",
   "impact" : "Robust PMI data signals strong economic momentum, likely boosting investor sentiment and Nifty 50 upward bias. Rupee is expected to stabilize or gain slightly due to increased manufacturing FDI and industrial production outlook.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "29-Dec-2026 16:10 IST",
   "score" : 9
+}, {
+  "timestamp" : "2026-12-29T16:23:54",
+  "title" : "India’s FDI inflows hit record in H1FY27",
+  "impact" : "Robust FDI inflows strengthen macroeconomic stability and Nifty outlook, supporting long-term structural bull trends. Sustained capital influx will likely provide tailwinds to the Indian Rupee against major global currencies.",
+  "source" : "Economic Times",
+  "publishedAt" : "29-Dec-2026 15:48 IST",
+  "score" : 8
 } ]
