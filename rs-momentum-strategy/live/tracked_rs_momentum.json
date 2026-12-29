@@ -138,12 +138,6 @@
   "rsRankAtEntry": 82.44575936883629,
   "salesGrowth3Y": 36
  },
- "SPARC": {
-  "entryDate": "2026-08-27",
-  "entryPrice": 207.71,
-  "rsRankAtEntry": 83.4319526627219,
-  "salesGrowth3Y": 99
- },
  "SUDARSCHEM": {
   "entryDate": "2026-08-31",
   "entryPrice": 1240.7,
@@ -347,5 +341,12 @@
   "entryPrice": 2001.3,
   "rsRankAtEntry": 81.33333333333333,
   "salesGrowth3Y": 19
+ },
+ "METROPOLIS": {
+  "entryDate": "2026-12-27",
+  "entryPrice": 662.05,
+  "rsRankAtEntry": 83.23809523809523,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }

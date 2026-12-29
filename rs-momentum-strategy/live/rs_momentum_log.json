@@ -3616,5 +3616,19 @@
   "date": "2026-12-28",
   "price": 19440,
   "rsRankAtEntry": 81.71428571428572
+ },
+ {
+  "type": "EXIT",
+  "symbol": "SPARC",
+  "date": "2026-12-27",
+  "price": 162.3,
+  "pnlPct": -21.862211737518653
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "METROPOLIS",
+  "date": "2026-12-27",
+  "price": 662.05,
+  "rsRankAtEntry": 83.23809523809523
  }
 ]
