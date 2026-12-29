@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T09:58:53",
-  "title" : "Crude oil prices today: Brent futures gain on reports of attacks in Strait of Hormuz",
-  "impact" : "Rising crude oil prices will pressure Indian markets due to heightened import bill concerns and fiscal deficit worries. Expect Nifty to face resistance at higher levels with the Rupee likely weakening against the USD.",
-  "source" : "BusinessLine",
-  "publishedAt" : "01-Dec-2026 09:52 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T10:44:38",
   "title" : "GST collection jumps 27% to ₹2.16 lakh crore in November on festive demand",
   "impact" : "Strong tax collections signal robust domestic demand, likely boosting investor sentiment and Nifty 50 upward momentum. The improved fiscal position supports rupee stability against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian equity market is currently facing a sharp correction led by heavyweights. Nifty is expected to witness further downside pressure towards immediate support levels while the weakening rupee exerts additional macroeconomic stress.",
   "source" : "BusinessLine",
   "publishedAt" : "29-Dec-2026 13:06 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-29T15:51:15",
+  "title" : "Households account for 58.3% of deposits, banks remained ‘resilient’ amid global uncertainties: RBI",
+  "impact" : "Banks facing tight liquidity may lead to higher cost of funds, potentially tempering Nifty gains. Rupee stability remains neutral, but banking sector margin pressure could weigh on overall market sentiment.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "29-Dec-2026 15:45 IST",
   "score" : 7
 } ]
