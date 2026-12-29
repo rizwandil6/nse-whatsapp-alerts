@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T07:26:49",
-  "title" : "Record FPI inflows fuel November rally as Sensex, Nifty post best gains since 2020",
-  "impact" : "The record FPI inflow signals a strong structural shift to bullish sentiment for Indian equities. Nifty is expected to sustain its upward momentum, and the massive foreign buying will likely provide significant support to the Indian Rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 06:31 IST",
-  "score" : 9
-}, {
   "timestamp" : "2026-12-01T07:56:55",
   "title" : "Buzzing stocks: Tata Sons IPO plan, PC Jeweller QIP, Zydus acquisition; 11 other stocks in focus",
   "impact" : "The Tata Sons IPO buzz is likely to trigger significant bullish sentiment in the Nifty 50 and large-cap space. Expect a positive opening for the indices with the rupee showing stability against the dollar due to expected heavy foreign inflow.",
@@ -3497,5 +3490,12 @@
   "impact" : "This announcement signals strong capital expenditure growth, favoring industrial expansion and long-term manufacturing recovery. Nifty is expected to lean bullish as sentiment improves for heavy engineering, while the rupee remains neutral to slightly supported by potential long-term FDI inflows.",
   "source" : "Economic Times",
   "publishedAt" : "29-Dec-2026 00:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-29T11:16:49",
+  "title" : "Inflation outlook: Food prices, weak winter sowing and West Asia risks cloud 2027 outlook",
+  "impact" : "Persistently high inflation and monetary tightening will likely dampen sentiment, leading to Nifty range-bound volatility with a downward bias. Expect depreciation pressure on the Indian Rupee as interest rate differentials persist amidst global geopolitical risks.",
+  "source" : "BusinessLine",
+  "publishedAt" : "29-Dec-2026 11:06 IST",
   "score" : 7
 } ]
