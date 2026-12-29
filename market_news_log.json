@@ -1,18 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T09:27:33",
-  "title" : "India’s stock rebound sets IPO market on course for record December rush",
-  "impact" : "Robust IPO pipeline signals renewed confidence and liquidity inflows into the Indian equity market. Nifty is expected to maintain a bullish trend as valuation premiums improve, while the Rupee should remain stable supported by steady FII participation.",
-  "source" : "BusinessLine",
-  "publishedAt" : "01-Dec-2026 09:19 IST",
-  "score" : 7
-}, {
-  "timestamp" : "2026-12-01T09:43:12",
-  "title" : "Tata Group stocks rise on reports of Tata Sons moving ahead with listing plan",
-  "impact" : "The potential IPO of Tata Sons acts as a major sentiment booster for the broader Indian equity market. Nifty is expected to sustain upward momentum with high liquidity, while the rupee remains stable against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "01-Dec-2026 09:37 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T09:58:53",
   "title" : "Crude oil prices today: Brent futures gain on reports of attacks in Strait of Hormuz",
   "impact" : "Rising crude oil prices will pressure Indian markets due to heightened import bill concerns and fiscal deficit worries. Expect Nifty to face resistance at higher levels with the Rupee likely weakening against the USD.",
@@ -3497,5 +3483,19 @@
   "impact" : "The electronics manufacturing push reinforces structural growth, boosting investor sentiment for industrial capital expenditure. Nifty is expected to sustain upward momentum on policy tailwinds, while increased local production supports rupee stability by narrowing import dependency.",
   "source" : "BusinessLine",
   "publishedAt" : "29-Dec-2026 12:21 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-29T12:34:46",
+  "title" : "Exports withstand global trade turbulence in 2026; focus shifts to FTA gains, diversification in 2027",
+  "impact" : "Heightened geopolitical tensions in Iran threaten supply chains and increase crude oil volatility. Nifty may face near-term consolidation due to risk-off sentiment, while the rupee remains under pressure against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "29-Dec-2026 12:16 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-29T13:20:05",
+  "title" : "Sensex sinks 509 points as selling deepens",
+  "impact" : "The Indian equity market is currently facing a sharp correction led by heavyweights. Nifty is expected to witness further downside pressure towards immediate support levels while the weakening rupee exerts additional macroeconomic stress.",
+  "source" : "BusinessLine",
+  "publishedAt" : "29-Dec-2026 13:06 IST",
   "score" : 7
 } ]
