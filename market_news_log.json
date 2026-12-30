@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T14:52:56",
-  "title" : "India's nuclear energy mission gets a big boost",
-  "impact" : "The nuclear energy mission provides long-term structural tailwinds for capital expenditure and energy security. Nifty is expected to lean bullish on increased industrial activity, while the rupee remains stable as reduced fossil fuel dependence improves the long-term current account balance.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 13:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T15:54:16",
   "title" : "Crisil ups India's FY27 GDP growth estimates to 7.3%",
   "impact" : "Upward revision to GDP growth signals robust macroeconomic health, likely fueling institutional buying. Nifty is expected to sustain bullish momentum targeting higher support levels. INR should remain stable or slightly appreciate due to increased foreign investor confidence.",
@@ -3497,5 +3490,12 @@
   "impact" : "Sustained long-term growth outlook boosts investor confidence, supporting Nifty at higher support levels. Rupee is expected to remain range-bound as exports provide structural support against global volatility.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Dec-2026 08:10 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T09:36:45",
+  "title" : "Rupee records steepest weekly fall since mid-September",
+  "impact" : "The weakening rupee and elevated oil prices create a negative sentiment for the broader Indian equity market. Expect Nifty to face resistance and volatility as FII outflows likely intensify due to currency depreciation.",
+  "source" : "BusinessLine",
+  "publishedAt" : "30-Dec-2026 09:19 IST",
   "score" : 7
 } ]
