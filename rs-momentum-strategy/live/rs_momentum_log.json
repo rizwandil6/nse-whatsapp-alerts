@@ -3630,5 +3630,12 @@
   "date": "2026-12-27",
   "price": 662.05,
   "rsRankAtEntry": 83.23809523809523
+ },
+ {
+  "type": "FUNDAMENTALS_FAILED",
+  "symbol": "METROPOLIS",
+  "date": "2026-12-30",
+  "price": 662.05,
+  "rsRankAtEntry": 83.23809523809523
  }
 ]
