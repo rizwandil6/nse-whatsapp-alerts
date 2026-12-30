@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T18:12:01",
-  "title" : "India’s GDP growth to average 7.3% in H2FY27",
-  "impact" : "The economy shows structural strength led by capex and exports, suggesting a bullish bias for the Nifty as it pivots toward manufacturing. Sustained GDP growth may exert slight pressure on the rupee due to import-linked investment demand but remains fundamentally supported.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 17:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T20:14:51",
   "title" : "AI demand fires up factories in Europe, Asia",
   "impact" : "The surge in AI-driven industrial demand provides a tailwind for capital goods and export-oriented tech, supporting Nifty bullish momentum. The rupee may see mild appreciation pressure due to potential FDI inflows into high-tech manufacturing.",
@@ -3497,5 +3490,12 @@
   "impact" : "The sentiment reinforces policy continuity and infrastructure focus, likely providing a bullish floor for the Nifty 50. Expect stable foreign inflows and support for the rupee due to anticipated sustained economic stability.",
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 12:00 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T13:00:41",
+  "title" : "Will FD rates rise above 9% in 2027 as CD ratio rises",
+  "impact" : "Rising FD rates would tighten systemic liquidity and increase the cost of capital for Indian corporates. This shift puts downward pressure on Nifty 50 valuations while providing some support to the Indian Rupee by attracting foreign debt inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 12:17 IST",
   "score" : 7
 } ]
