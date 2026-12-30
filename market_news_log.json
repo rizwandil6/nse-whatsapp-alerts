@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T16:10:01",
-  "title" : "Sensex tanks 538 pts as five worries shake Dalal Street",
-  "impact" : "The Sensex decline signals a broad risk-off sentiment driven by global macro headwinds and profit booking. Nifty is expected to witness further consolidation or a short-term breakdown below key support levels as FII selling intensifies, putting downward pressure on the Indian Rupee against the USD.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 10:49 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T18:12:01",
   "title" : "India’s GDP growth to average 7.3% in H2FY27",
   "impact" : "The economy shows structural strength led by capex and exports, suggesting a bullish bias for the Nifty as it pivots toward manufacturing. Sustained GDP growth may exert slight pressure on the rupee due to import-linked investment demand but remains fundamentally supported.",
@@ -3497,5 +3490,12 @@
   "impact" : "Uday Kotak's cautions regarding financial stability and systemic risks may trigger market volatility and profit-booking. Nifty is expected to witness consolidation with potential downward bias as institutional investors reassess risk premiums, exerting minor depreciation pressure on the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 11:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T12:26:08",
+  "title" : "'Not a single weak moment': PM's '26 report card",
+  "impact" : "The sentiment reinforces policy continuity and infrastructure focus, likely providing a bullish floor for the Nifty 50. Expect stable foreign inflows and support for the rupee due to anticipated sustained economic stability.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 12:00 IST",
   "score" : 7
 } ]
