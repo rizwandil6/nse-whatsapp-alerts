@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T04:34:45",
-  "title" : "India’s forex reserves gain $46.7 billion in first half of FY27 despite valuation losses",
-  "impact" : "Strong forex reserves strengthen the Rupee against the dollar and enhance macro stability. This improves foreign investor sentiment, supporting a positive outlook for Nifty amidst better liquidity buffers.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Dec-2026 04:14 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T06:19:56",
   "title" : "Tata, SP Group stocks soar as Tata Sons' board backs IPO",
   "impact" : "The potential listing of Tata Sons acts as a major sentiment booster for the broader market and Nifty, potentially fueling liquidity in conglomerate stocks. The rupee remains largely insulated as this is primarily a domestic corporate governance and capital restructuring event.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 14:34 IST",
   "score" : 8
+}, {
+  "timestamp" : "2026-12-30T20:09:16",
+  "title" : "SMBC to take control of Yes Bank in $5.7 bn deal",
+  "impact" : "The deal signals strong foreign interest in Indian banking stability, likely boosting sentiment for the financial sector. Nifty is expected to open with a positive bias, while the rupee may appreciate slightly on capital inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 15:38 IST",
+  "score" : 7
 } ]
