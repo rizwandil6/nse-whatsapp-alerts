@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T00:17:00",
-  "title" : "US faces first population decline in 236 years",
-  "impact" : "Overall Indian markets may face volatility as US consumption and labor demand weaken, potentially hurting export sentiment. Nifty could see corrective pressure in IT-heavy portfolios while the rupee may face depreciation due to reduced remittance flows and global risk-off sentiment.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 23:24 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-02T03:19:33",
   "title" : "S&amp;P 500, Nasdaq hit two-week highs as Nvidia-led AI rebound extends",
   "impact" : "The positive momentum in US tech and AI stocks is likely to lift sentiment in Indian markets, providing a bullish opening for Nifty 50. Renewed interest in growth and tech-related stocks should offset fears of US rate hikes, while the rupee remains stable against the USD.",
@@ -3497,5 +3490,12 @@
   "impact" : "El Nino risks pose a threat to rural consumption and inflation, leading to potential volatility in Nifty. Expect defensive positioning and rupee weakness due to potential food inflation pressures.",
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 14:31 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T16:12:55",
+  "title" : "War and oil bruise markets; 2027 hinges on earnings",
+  "impact" : "Geopolitical tensions and rising oil prices create volatility, forcing a consolidation phase. Nifty is expected to face resistance near record highs as institutional flows stabilize, with potential rupee depreciation weighing on sentiment.",
+  "source" : "BusinessLine",
+  "publishedAt" : "30-Dec-2026 16:06 IST",
   "score" : 7
 } ]
