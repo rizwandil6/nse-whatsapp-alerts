@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T22:13:55",
-  "title" : "US job openings hit 2-1/2-year high in Oct",
-  "impact" : "Strong US labor data increases probability of hawkish Fed stance, potentially leading to FII outflows from India. Expect Nifty to face selling pressure due to strengthening USD and higher bond yields impacting the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "01-Dec-2026 21:27 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T00:17:00",
   "title" : "US faces first population decline in 236 years",
   "impact" : "Overall Indian markets may face volatility as US consumption and labor demand weaken, potentially hurting export sentiment. Nifty could see corrective pressure in IT-heavy portfolios while the rupee may face depreciation due to reduced remittance flows and global risk-off sentiment.",
@@ -3497,5 +3490,12 @@
   "impact" : "This announcement signals a structural tailwind for industrial and power infrastructure, likely driving Nifty higher due to increased capex visibility. The rupee may see modest support from long-term capital inflows attracted to digital and energy infrastructure development.",
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 13:34 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T15:04:08",
+  "title" : "Govt makes contingency plans for El Nino risks",
+  "impact" : "El Nino risks pose a threat to rural consumption and inflation, leading to potential volatility in Nifty. Expect defensive positioning and rupee weakness due to potential food inflation pressures.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 14:31 IST",
   "score" : 7
 } ]
