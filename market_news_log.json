@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-01T21:03:58",
-  "title" : "Indian markets have 8-10% upside potential as FPI inflows return: Prateek Agrawal, MD and CEO, Motilal Oswal AMC",
-  "impact" : "Renewed FPI interest signals a shift toward mid-to-high single-digit index growth. Nifty is expected to retest previous highs as foreign liquidity support strengthens the Rupee against the dollar.",
-  "source" : "BusinessLine",
-  "publishedAt" : "01-Dec-2026 20:52 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-01T22:13:55",
   "title" : "US job openings hit 2-1/2-year high in Oct",
   "impact" : "Strong US labor data increases probability of hawkish Fed stance, potentially leading to FII outflows from India. Expect Nifty to face selling pressure due to strengthening USD and higher bond yields impacting the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tensions in West Asia and currency depreciation are exerting downward pressure on Nifty, creating short-term volatility. The rupee's weakness is expected to tighten liquidity, likely capping immediate upside until trade relations stabilize.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Dec-2026 14:00 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T14:18:45",
+  "title" : "Tata Power's 3.8 GW pipeline bets big on AI boom",
+  "impact" : "This announcement signals a structural tailwind for industrial and power infrastructure, likely driving Nifty higher due to increased capex visibility. The rupee may see modest support from long-term capital inflows attracted to digital and energy infrastructure development.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 13:34 IST",
   "score" : 7
 } ]
