@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T06:35:10",
-  "title" : "FPI inflows surge in stocks, but Indian bonds miss out",
-  "impact" : "Record equity inflows support a bullish Nifty trend, though potential rate hikes and narrow debt differentials may dampen sentiment. Rupee is expected to show resilience due to stable debt flows and recovering foreign interest.",
-  "source" : "Economic Times",
-  "publishedAt" : "02-Dec-2026 06:10 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T07:20:20",
   "title" : "Trump says tariffs have unlocked $22 trillion bonanza",
   "impact" : "Broad protectionist trade policies could trigger global market volatility and risk-off sentiment in India. Nifty may face downward pressure due to FII outflows as trade uncertainty grows. The Indian Rupee is likely to face depreciation pressure against a strengthening dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Regulatory easing promotes increased capital inflows and operational efficiency across the Indian equity landscape. Nifty is expected to trend higher with improved investor sentiment, while the rupee remains stable amid enhanced foreign investment prospects.",
   "source" : "BusinessLine",
   "publishedAt" : "30-Dec-2026 21:48 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T00:10:33",
+  "title" : "27 for 2027: Trends shaping the year ahead",
+  "impact" : "The Indian market faces volatility from AI-driven disruption and cybersecurity risks, though strong GDP growth continues to support the underlying sentiment. Nifty may experience sector-specific rotations driven by tech-heavy consolidation, while the rupee remains sensitive to geopolitical-induced energy costs.",
+  "source" : "Economic Times",
+  "publishedAt" : "30-Dec-2026 23:00 IST",
   "score" : 7
 } ]
