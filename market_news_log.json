@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T06:19:56",
-  "title" : "Tata, SP Group stocks soar as Tata Sons' board backs IPO",
-  "impact" : "The potential listing of Tata Sons acts as a major sentiment booster for the broader market and Nifty, potentially fueling liquidity in conglomerate stocks. The rupee remains largely insulated as this is primarily a domestic corporate governance and capital restructuring event.",
-  "source" : "Economic Times",
-  "publishedAt" : "02-Dec-2026 05:37 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T06:35:10",
   "title" : "FPI inflows surge in stocks, but Indian bonds miss out",
   "impact" : "Record equity inflows support a bullish Nifty trend, though potential rate hikes and narrow debt differentials may dampen sentiment. Rupee is expected to show resilience due to stable debt flows and recovering foreign interest.",
@@ -3497,5 +3490,12 @@
   "impact" : "The deal signals strong foreign interest in Indian banking stability, likely boosting sentiment for the financial sector. Nifty is expected to open with a positive bias, while the rupee may appreciate slightly on capital inflows.",
   "source" : "Economic Times",
   "publishedAt" : "30-Dec-2026 15:38 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-30T21:55:09",
+  "title" : "2026: SEBI loosens the reins for easier business",
+  "impact" : "Regulatory easing promotes increased capital inflows and operational efficiency across the Indian equity landscape. Nifty is expected to trend higher with improved investor sentiment, while the rupee remains stable amid enhanced foreign investment prospects.",
+  "source" : "BusinessLine",
+  "publishedAt" : "30-Dec-2026 21:48 IST",
   "score" : 7
 } ]
