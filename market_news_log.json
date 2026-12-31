@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T12:22:02",
-  "title" : "Moody’s revises India’s 2026 power sector outlook to positive from stable",
-  "impact" : "The positive outlook for the power sector is likely to support broader Nifty indices through energy stability. Increased infrastructure investment sentiment will keep the Rupee stable against volatility.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Dec-2026 12:05 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-03T12:55:15",
   "title" : "80% odds of El Nino continuing through May 2027, says WMO",
   "impact" : "Prolonged El Nino poses significant risks to monsoon patterns, potentially spiking food inflation and pressuring the Nifty. Expect volatility in the INR due to potential import-driven inflation and supply-side constraints.",
@@ -3497,5 +3490,12 @@
   "impact" : "The reforms will likely lead to short-term volatility due to tightened IPO fund scrutiny but drive long-term structural efficiency. Nifty is expected to consolidate as liquidity shifts, with a neutral impact on the rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 21:52 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T22:33:01",
+  "title" : "Israel aims to revive India-Middle East-Europe economic corridor plan",
+  "impact" : "The revival of IMEC is a long-term structural positive for Indian infrastructure and logistics. Nifty may see a steady upward bias driven by capital goods and rail stocks, while the Rupee could benefit from improved long-term trade competitiveness.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 22:20 IST",
   "score" : 7
 } ]
