@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T16:32:23",
-  "title" : "Rupee drops 55 paise to settle at 92.97 against US dollar",
-  "impact" : "The sharp rupee depreciation and rising crude oil prices create a negative sentiment for Indian equities. Expect Nifty to face strong selling pressure near resistance levels as FII outflows likely intensify.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Dec-2026 16:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T16:32:26",
   "title" : "Market sell-off continues: Sensex falls 852 points, IT stocks lead losses",
   "impact" : "The Indian market sentiment remains bearish due to sustained institutional selling and profit booking in heavyweights. Nifty 50 is likely to face near-term pressure testing support at 25,500 while the rupee faces headwinds from consistent FII outflows.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 11:19 IST",
   "score" : 7
+}, {
+  "timestamp" : "2026-12-31T11:59:42",
+  "title" : "From cautious to bullish: Global brokerages raise India bets as 2026 progresses",
+  "impact" : "Global brokerage upgrades signal strong institutional inflows into India, driving Nifty towards new lifetime highs. The rupee is expected to stabilize against the dollar as foreign portfolio investment sentiment turns positive.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 11:51 IST",
+  "score" : 8
 } ]
