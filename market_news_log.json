@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T10:21:30",
-  "title" : "Crude oil futures extend gains on reports of more attacks on vessels in Strait of Hormuz",
-  "impact" : "Rising crude oil prices will pressure Indian indices like Nifty due to heightened inflation concerns and fiscal deficit worries. Expect downward pressure on the rupee as oil import costs escalate.",
-  "source" : "BusinessLine",
-  "publishedAt" : "02-Dec-2026 10:14 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T12:39:58",
   "title" : "Crude oil, US yields weigh on D-Street: Sensex plunges 1,270 points",
   "impact" : "The Indian equity market faces strong downward pressure driven by global macro headwinds. Nifty is expected to test immediate support levels as investor sentiment remains fragile with the rupee likely to depreciate against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Hawkish Fed minutes will likely trigger foreign institutional outflow from Indian equities. Nifty faces downward pressure toward support levels while the rupee is expected to weaken against the dollar due to yield differentials.",
   "source" : "Economic Times",
   "publishedAt" : "31-Dec-2026 06:27 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T08:12:57",
+  "title" : "Trump mulling new attacks on Iran: Reports",
+  "impact" : "Heightened geopolitical tensions in the Middle East typically trigger risk-off sentiment in Indian equity markets. Expect Nifty to face downward pressure due to FII outflows, while the Rupee is likely to weaken against the dollar amid rising crude oil import costs.",
+  "source" : "Economic Times",
+  "publishedAt" : "31-Dec-2026 07:38 IST",
   "score" : 7
 } ]
