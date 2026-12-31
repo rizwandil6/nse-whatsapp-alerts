@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T10:50:30",
-  "title" : "RBI set for another rate hike as inflation bites",
-  "impact" : "Rate hikes increase borrowing costs, likely leading to a bearish trend for Indian equity indices. Nifty 50 may face resistance and volatility, while the rupee is likely to gain strength against the dollar due to higher interest rate differentials.",
-  "source" : "Economic Times",
-  "publishedAt" : "03-Dec-2026 10:25 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-03T11:36:02",
   "title" : "India Inc’s missing engine starts firing after a decade-long lull. What it could mean for the economy and stocks",
   "impact" : "The revival of private capex signals a broader, more sustainable earnings-led rally for the Indian market. Nifty is expected to sustain its valuation premium, while the rupee may find support from increased FDI and capital inflows into manufacturing.",
@@ -3497,5 +3490,12 @@
   "impact" : "Doubling of retail investor base provides a long-term liquidity cushion for Indian equities, supporting Nifty at higher valuations. Expect reduced volatility and sustained capital inflows, keeping the rupee stable against potential global outflows.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 19:14 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T19:47:22",
+  "title" : "PE-VC investments reach a four-year high at $48.5 billion in 2026",
+  "impact" : "Robust PE-VC inflows signal strong global confidence in India's growth narrative, supporting a bullish Nifty trend. Higher capital infusion boosts liquidity, generally exerting a stable to slightly positive impact on the rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 19:33 IST",
   "score" : 7
 } ]
