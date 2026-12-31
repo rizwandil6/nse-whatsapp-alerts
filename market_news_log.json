@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T10:50:23",
-  "title" : "BSE shares rise 2% after SEBI approval for MSCI India Index derivatives",
-  "impact" : "This development enhances market depth and attracts foreign institutional inflows by providing global investors with hedging tools. Expect neutral to bullish sentiment for Nifty as index volatility management improves, with minimal direct impact on the rupee.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Dec-2026 10:43 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-03T10:50:30",
   "title" : "RBI set for another rate hike as inflation bites",
   "impact" : "Rate hikes increase borrowing costs, likely leading to a bearish trend for Indian equity indices. Nifty 50 may face resistance and volatility, while the rupee is likely to gain strength against the dollar due to higher interest rate differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "Robust capex spending signals a strong push for economic growth, likely keeping the Nifty in a bullish trend. Improved fiscal discipline during the initial months should provide stability to the rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 18:41 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T19:32:16",
+  "title" : "MF investor base set to double to 12 crore in 3-4 years: Aditya Birla Sun Life AMC",
+  "impact" : "Doubling of retail investor base provides a long-term liquidity cushion for Indian equities, supporting Nifty at higher valuations. Expect reduced volatility and sustained capital inflows, keeping the rupee stable against potential global outflows.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 19:14 IST",
   "score" : 7
 } ]
