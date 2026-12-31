@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-02T16:32:31",
-  "title" : "Sensex plunges over 850 points on five fears",
-  "impact" : "The Sensex drop triggers a broad-based sell-off across the Nifty 50, indicating high risk aversion. Expect Nifty to test immediate support levels as volatility spikes and the rupee faces depreciation pressure against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "02-Dec-2026 09:45 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-02T19:24:22",
   "title" : "Rs 1,200 crore bet! RIL promoters buy 87 lakh shares in November as stock recovers",
   "impact" : "Promoter buying in India's largest market cap stock bolsters sentiment for Nifty 50, potentially triggering a broader index rebound. Currency impact is likely neutral to marginally positive due to increased investor confidence in large-cap domestic value.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tension in the Strait of Hormuz will trigger risk-off sentiment in Indian equity markets. Nifty is expected to open with a sharp gap-down due to supply chain fears and rising crude oil prices will pressure the rupee further.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 13:11 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2026-12-31T13:30:16",
+  "title" : "India’s balance of payments set to turn surplus in FY27, says RBI",
+  "impact" : "The projected balance of payments surplus acts as a strong macro stabilizer, likely driving Nifty higher due to increased capital inflows. The Indian Rupee is expected to strengthen against the dollar, reducing imported inflation and boosting investor sentiment.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 13:15 IST",
   "score" : 8
 } ]
