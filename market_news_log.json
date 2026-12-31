@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T11:36:02",
-  "title" : "India Inc’s missing engine starts firing after a decade-long lull. What it could mean for the economy and stocks",
-  "impact" : "The revival of private capex signals a broader, more sustainable earnings-led rally for the Indian market. Nifty is expected to sustain its valuation premium, while the rupee may find support from increased FDI and capital inflows into manufacturing.",
-  "source" : "Economic Times",
-  "publishedAt" : "03-Dec-2026 09:27 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-03T12:22:02",
   "title" : "Moody’s revises India’s 2026 power sector outlook to positive from stable",
   "impact" : "The positive outlook for the power sector is likely to support broader Nifty indices through energy stability. Increased infrastructure investment sentiment will keep the Rupee stable against volatility.",
@@ -3497,5 +3490,12 @@
   "impact" : "Robust PE-VC inflows signal strong global confidence in India's growth narrative, supporting a bullish Nifty trend. Higher capital infusion boosts liquidity, generally exerting a stable to slightly positive impact on the rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 19:33 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T22:02:46",
+  "title" : "SEBI’s 2027 reforms to lower investment thresholds, tighten scrutiny of IPO funds",
+  "impact" : "The reforms will likely lead to short-term volatility due to tightened IPO fund scrutiny but drive long-term structural efficiency. Nifty is expected to consolidate as liquidity shifts, with a neutral impact on the rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 21:52 IST",
   "score" : 7
 } ]
