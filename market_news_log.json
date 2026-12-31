@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T09:50:08",
-  "title" : "Sensex, Nifty open higher ahead of RBI policy decision",
-  "impact" : "The market displays bullish sentiment with investors factoring in potential RBI policy stability. Expect Nifty to test higher resistance levels, while the rupee likely remains range-bound pending the interest rate announcement.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Dec-2026 09:31 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-03T10:50:23",
   "title" : "BSE shares rise 2% after SEBI approval for MSCI India Index derivatives",
   "impact" : "This development enhances market depth and attracts foreign institutional inflows by providing global investors with hedging tools. Expect neutral to bullish sentiment for Nifty as index volatility management improves, with minimal direct impact on the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "The record primary market activity indicates strong investor confidence and liquidity depth in Indian equities. Nifty is expected to sustain its upward momentum with robust retail and institutional participation. Expect the rupee to remain stable as high FDI and IPO inflows support capital account strength.",
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 18:00 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2026-12-31T18:46:56",
+  "title" : "Capex grows by over 14.6% in April-Nov",
+  "impact" : "Robust capex spending signals a strong push for economic growth, likely keeping the Nifty in a bullish trend. Improved fiscal discipline during the initial months should provide stability to the rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "31-Dec-2026 18:41 IST",
   "score" : 7
 } ]
