@@ -3637,5 +3637,19 @@
   "date": "2026-12-30",
   "price": 662.05,
   "rsRankAtEntry": 83.23809523809523
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "ENDURANCE",
+  "date": "2026-12-30",
+  "price": 3148.6,
+  "rsRankAtEntry": 80.38095238095238
+ },
+ {
+  "type": "ENTRY_PENDING",
+  "symbol": "PCJEWELLER",
+  "date": "2026-12-30",
+  "price": 12.43,
+  "rsRankAtEntry": 80.95238095238095
  }
 ]

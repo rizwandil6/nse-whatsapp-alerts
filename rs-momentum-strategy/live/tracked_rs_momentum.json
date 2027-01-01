@@ -341,5 +341,19 @@
   "entryPrice": 2001.3,
   "rsRankAtEntry": 81.33333333333333,
   "salesGrowth3Y": 19
+ },
+ "ENDURANCE": {
+  "entryDate": "2026-12-30",
+  "entryPrice": 3148.6,
+  "rsRankAtEntry": 80.38095238095238,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
+ },
+ "PCJEWELLER": {
+  "entryDate": "2026-12-30",
+  "entryPrice": 12.43,
+  "rsRankAtEntry": 80.95238095238095,
+  "salesGrowth3Y": null,
+  "fundamentalsPending": true
  }
 }
