@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T17:03:56",
-  "title" : "Can Indian markets afford a surprise 50-bps rate hike",
-  "impact" : "A 50-bps hike would trigger immediate liquidity tightening, causing a sharp sell-off in Nifty as risk appetite wanes. The Rupee would likely appreciate against the USD due to interest rate parity, though foreign portfolio outflows may pressure equity valuations.",
-  "source" : "Economic Times",
-  "publishedAt" : "03-Dec-2026 10:02 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-03T18:20:44",
   "title" : "India Inc’s missing engine starts firing after long lull",
   "impact" : "Broad-based recovery in private capex and industrial activity is likely to bolster Nifty sentiment toward record highs. Increased investment flows will strengthen the Rupee against the Dollar in the medium term.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 08:26 IST",
   "score" : 8
+}, {
+  "timestamp" : "2027-01-01T09:04:25",
+  "title" : "India stops export of a critical mineral amid crunch",
+  "impact" : "The export ban on a critical mineral is likely to cause short-term volatility in the Indian market as supply chains adjust. Nifty may face downward pressure due to industrial input cost concerns, while the rupee could see minor depreciation due to reduced export-related forex inflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Jan-2027 08:24 IST",
+  "score" : 7
 } ]
