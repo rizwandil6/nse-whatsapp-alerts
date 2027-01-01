@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T10:32:52",
-  "title" : "MPC fires bazooka at retail inflation, increases policy repo rate by 50 bps",
-  "impact" : "The sharp rate hike signals an aggressive tightening cycle, leading to near-term volatility and a correction in Nifty indices. The rupee is expected to stabilize or gain slightly against the dollar as higher yields attract capital inflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "04-Dec-2026 10:23 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T10:47:57",
   "title" : "RBI raises FY27 growth forecast to 7.5%, hikes rates",
   "impact" : "The interest rate hike signals a contractionary policy shift, likely putting pressure on Nifty in the near term. The rupee may appreciate due to higher yields, though high growth forecasts provide a supportive floor.",
@@ -3497,5 +3490,12 @@
   "impact" : "The shift toward 2027 automotive trends boosts industrial and consumption sentiment in the Nifty. Expect a positive bias for manufacturing heavyweights and select auto-ancillary stocks with neutral impact on the rupee.",
   "source" : "Economic Times",
   "publishedAt" : "01-Jan-2027 12:52 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-01T16:36:49",
+  "title" : "Gross GST collections up 24% to over ₹2.16 lakh crore in December",
+  "impact" : "Strong GST collections signal robust domestic consumption and economic expansion, likely fueling bullish sentiment for Nifty. The positive fiscal data supports the rupee by improving sovereign credit outlook and attracting foreign investment inflows.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "01-Jan-2027 13:05 IST",
   "score" : 7
 } ]
