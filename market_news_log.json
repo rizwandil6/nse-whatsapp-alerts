@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-03T12:55:15",
-  "title" : "80% odds of El Nino continuing through May 2027, says WMO",
-  "impact" : "Prolonged El Nino poses significant risks to monsoon patterns, potentially spiking food inflation and pressuring the Nifty. Expect volatility in the INR due to potential import-driven inflation and supply-side constraints.",
-  "source" : "BusinessLine",
-  "publishedAt" : "03-Dec-2026 12:49 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-03T15:32:20",
   "title" : "Domestic investors pump ₹1.29 lakh crore into AIFs in 2 years: Crisil",
   "impact" : "Strong institutional inflows provide structural liquidity support to Indian equities, cushioning the Nifty against global volatility. The increased capital availability strengthens the rupee by boosting investor confidence and capital account stability.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "31-Dec-2026 22:20 IST",
   "score" : 7
+}, {
+  "timestamp" : "2027-01-01T06:33:37",
+  "title" : "Oil and gas navigated ‘dire Straits’ in 2026 as import costs surge 48%",
+  "impact" : "Rising import costs create significant macroeconomic headwinds for the Indian markets. Expect Nifty to face volatility due to margin pressure on manufacturers and a potential depreciation of the Rupee against the dollar.",
+  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
+  "publishedAt" : "31-Dec-2026 22:16 IST",
+  "score" : 8
 } ]
