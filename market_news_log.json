@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T07:00:00",
-  "title" : "Tata Sons steps up IPO plans for 2027 listing",
-  "impact" : "The potential listing of Tata Sons will likely boost investor sentiment and long-term liquidity in the Indian equity markets. Nifty is expected to witness significant buying interest as institutional demand for the conglomerate grows. The rupee may see stability or slight appreciation due to massive expected FII inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "03-Dec-2026 19:42 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T07:45:35",
   "title" : "Indian stocks to open on flat note as all eyes on RBI",
   "impact" : "The market is expected to trade cautiously with a consolidation bias as investors await the RBI MPC decision on rates and liquidity. Nifty is likely to oscillate near key support levels while the rupee may face pressure if the policy stance remains hawkish.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "01-Jan-2027 09:03 IST",
   "score" : 8
+}, {
+  "timestamp" : "2027-01-01T10:19:49",
+  "title" : "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+  "impact" : "The Indian equity market is likely to face a bearish opening due to inflationary risks from rising oil prices and a weakening rupee. Nifty is expected to witness downward pressure as higher crude costs squeeze margins and dampen FII sentiment.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 10:10 IST",
+  "score" : 7
 } ]
