@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T10:47:57",
-  "title" : "RBI raises FY27 growth forecast to 7.5%, hikes rates",
-  "impact" : "The interest rate hike signals a contractionary policy shift, likely putting pressure on Nifty in the near term. The rupee may appreciate due to higher yields, though high growth forecasts provide a supportive floor.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 10:10 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T10:47:59",
   "title" : "High FD rates cycle likely to continue as RBI raises rate",
   "impact" : "High interest rates create a bearish headwind for equities as borrowing costs rise and liquidity tightens. Nifty is likely to face selling pressure, while the rupee may find support due to increased capital inflows into high-yield deposits.",
@@ -3498,4 +3491,11 @@
   "source" : "https://www.thehindu.com/business/Economy/?service=rss",
   "publishedAt" : "01-Jan-2027 13:05 IST",
   "score" : 7
+}, {
+  "timestamp" : "2027-01-01T17:22:00",
+  "title" : "2026 Foreign capital floods Indian lenders; liquidity and cyber risks test 2027",
+  "impact" : "Enhanced foreign liquidity and relaxed corporate financing rules create a bullish environment for equity inflows. Nifty is expected to test higher resistance levels, while increased dollar inflows may provide tactical support to the rupee.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 17:08 IST",
+  "score" : 8
 } ]
