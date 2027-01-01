@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T11:03:35",
-  "title" : "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
-  "impact" : "The Indian equity market is expected to face immediate downward pressure due to increased borrowing costs. Nifty will likely consolidate or trend lower as liquidity tightens, while the Rupee may see mild support from higher interest rate differentials.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "04-Dec-2026 10:47 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T11:18:38",
   "title" : "MPC: India's growth story has a big weather problem",
   "impact" : "Unpredictable weather patterns pose risks to rural demand and food inflation, likely curbing Nifty upside. Persistent inflation concerns may keep the rupee pressured as the RBI maintains a cautious interest rate stance.",
@@ -3497,5 +3490,12 @@
   "impact" : "Enhanced foreign exchange reserves will stabilize the Indian Rupee and reduce volatility against the USD. Nifty is expected to trend positively as improved liquidity and reduced macro risks bolster investor confidence.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 18:07 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-01T19:22:28",
+  "title" : "SEBI removes additional disclosure framework for FPIs and ODI subscribers with immediate effect",
+  "impact" : "The easing of stringent disclosure norms will likely boost foreign capital inflows and improve market sentiment. Expect Nifty to trend upwards as FPI confidence increases, with a potential strengthening of the rupee due to higher net capital inflows.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 19:02 IST",
   "score" : 7
 } ]
