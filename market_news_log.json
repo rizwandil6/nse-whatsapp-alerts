@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T07:45:35",
-  "title" : "Indian stocks to open on flat note as all eyes on RBI",
-  "impact" : "The market is expected to trade cautiously with a consolidation bias as investors await the RBI MPC decision on rates and liquidity. Nifty is likely to oscillate near key support levels while the rupee may face pressure if the policy stance remains hawkish.",
-  "source" : "BusinessLine",
-  "publishedAt" : "04-Dec-2026 07:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T09:16:44",
   "title" : "RBI MPC Meeting Dec 2026 Live: Will RBI hike repo rate for second time in a row?",
   "impact" : "A second consecutive rate hike will likely trigger immediate selling pressure across Indian indices. Nifty is expected to witness a sharp correction, while the rupee may strengthen against the USD due to higher interest rate differentials.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 10:10 IST",
   "score" : 7
+}, {
+  "timestamp" : "2027-01-01T10:19:53",
+  "title" : "Sensex falls 300 points, starts 2027 on sour note as oil rally rattles D-Street; Nifty below 25,200",
+  "impact" : "The Indian market faces a significant bearish trend due to geopolitical tensions in the Middle East and rising global crude prices. Nifty is expected to remain volatile with critical support testing near 25,030, while the surging dollar index likely puts pressure on the rupee.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Jan-2027 09:39 IST",
+  "score" : 8
 } ]
