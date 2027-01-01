@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T11:18:45",
-  "title" : "'Crude volatility key risk to inflation, growth'",
-  "impact" : "The Indian equity market faces pressure as elevated crude prices threaten inflation targets and fiscal deficit stability. Nifty is expected to consolidate with a bearish bias as rising energy costs dampen sentiment and weaken the rupee against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 10:36 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T11:18:47",
   "title" : "RBI MPC: 50 bps repo hike to 6%; key takeaways",
   "impact" : "The aggressive 50 bps hike will likely induce short-term volatility and downward pressure on equity indices. Nifty is expected to correct as borrowing costs rise, while the rupee may find support against the dollar due to higher interest rate differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "BSE's significant gain in derivatives market share signals increased competitive intensity and trading liquidity. This suggests a bullish undertone for Nifty as trading volumes rise, with a neutral impact on the rupee.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 19:45 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-01T19:52:37",
+  "title" : "SEBI scraps additional disclosure norms for FPIs with immediate effect",
+  "impact" : "This policy pivot eases foreign capital inflows, acting as a tailwind for broader market sentiment. Nifty is expected to see increased buying interest from FPIs, providing support to the rupee through capital account stability.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 19:39 IST",
   "score" : 7
 } ]
