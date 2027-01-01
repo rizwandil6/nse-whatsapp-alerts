@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T10:47:59",
-  "title" : "High FD rates cycle likely to continue as RBI raises rate",
-  "impact" : "High interest rates create a bearish headwind for equities as borrowing costs rise and liquidity tightens. Nifty is likely to face selling pressure, while the rupee may find support due to increased capital inflows into high-yield deposits.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 10:05 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T11:03:35",
   "title" : "Reserve Bank of India MPC hikes repo rates by 50 basis points to 6%",
   "impact" : "The Indian equity market is expected to face immediate downward pressure due to increased borrowing costs. Nifty will likely consolidate or trend lower as liquidity tightens, while the Rupee may see mild support from higher interest rate differentials.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 17:08 IST",
   "score" : 8
+}, {
+  "timestamp" : "2027-01-01T18:22:14",
+  "title" : "RBI receives $166.88 billion under concessional foreign-exchange swap facility",
+  "impact" : "Enhanced foreign exchange reserves will stabilize the Indian Rupee and reduce volatility against the USD. Nifty is expected to trend positively as improved liquidity and reduced macro risks bolster investor confidence.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 18:07 IST",
+  "score" : 7
 } ]
