@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T11:18:47",
-  "title" : "RBI MPC: 50 bps repo hike to 6%; key takeaways",
-  "impact" : "The aggressive 50 bps hike will likely induce short-term volatility and downward pressure on equity indices. Nifty is expected to correct as borrowing costs rise, while the rupee may find support against the dollar due to higher interest rate differentials.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 10:04 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T11:49:00",
   "title" : "Why RBI raised repo rate by 50 bps to 6%",
   "impact" : "The repo rate hike triggers immediate volatility and selling pressure as borrowing costs rise. Nifty is expected to see a consolidation or downward trend due to liquidity tightening and the rupee is likely to strengthen marginally against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "This policy pivot eases foreign capital inflows, acting as a tailwind for broader market sentiment. Nifty is expected to see increased buying interest from FPIs, providing support to the rupee through capital account stability.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 19:39 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-01T20:37:52",
+  "title" : "GST mop-up jumps 24%, UPI hits new peak; auto sales send mixed signals",
+  "impact" : "Strong tax collections and digital transaction growth boost investor sentiment for domestic consumption stories. Nifty is likely to maintain a bullish bias near record highs, with the rupee expected to remain stable against the dollar.",
+  "source" : "BusinessLine",
+  "publishedAt" : "01-Jan-2027 20:20 IST",
   "score" : 7
 } ]
