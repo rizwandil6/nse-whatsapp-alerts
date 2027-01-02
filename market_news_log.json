@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T15:06:47",
-  "title" : "US firms pour $46 billion into India's tech sector",
-  "impact" : "Strong foreign direct investment bolsters investor confidence, likely pushing Nifty toward a bullish breakout. Increased dollar inflows will provide support to the Rupee against volatility.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 14:44 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T15:06:57",
   "title" : "Ambani pushes Reliance into a bigger global game",
   "impact" : "Reliance expansion boosts investor sentiment and signals large scale capital expenditure. Nifty is expected to see a bullish bias with support from index heavyweights, while the rupee may find support from increased FDI-led inflows.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 06:12 IST",
   "score" : 9
+}, {
+  "timestamp" : "2027-01-02T10:55:00",
+  "title" : "Energy Markets in 2026: Geopolitical Shocks, Supply Disruptions and the Outlook for 2027",
+  "impact" : "Heightened volatility is expected for the Nifty as high energy costs weigh on corporate margins and inflation. The INR faces significant depreciation pressure against the USD due to high oil import bills and trade deficit concerns.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 10:16 IST",
+  "score" : 8
 } ]
