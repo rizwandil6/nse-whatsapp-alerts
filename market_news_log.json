@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T16:52:05",
-  "title" : "‘Not comfortable’: FM draws a line on 6% inflation",
-  "impact" : "Persistent inflation concerns increase the probability of the RBI maintaining high interest rates for longer. This may dampen Nifty sentiment and exert depreciation pressure on the Indian Rupee due to sustained hawkish rhetoric.",
-  "source" : "Economic Times",
-  "publishedAt" : "05-Dec-2026 16:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T16:52:07",
   "title" : "Rs 9,000 cr unlocked; Rs 15,000-cr goal comes closer",
   "impact" : "The government asset monetization progress signals strong fiscal discipline and increased capital expenditure capacity. Nifty is expected to trend upward as investor confidence grows, with moderate support for the rupee due to potential foreign inflows.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 12:02 IST",
   "score" : 9
+}, {
+  "timestamp" : "2027-01-02T18:11:42",
+  "title" : "Gujarat plans BESS policy as 56 GW green energy capacity outpaces grid",
+  "impact" : "The policy acts as a long-term structural positive for Indian energy markets, potentially stabilizing Nifty Energy and Power indices. The focus on storage infrastructure improves grid reliability, providing a neutral to marginally positive outlook for the rupee through reduced energy import volatility.",
+  "source" : "BusinessLine",
+  "publishedAt" : "02-Jan-2027 18:07 IST",
+  "score" : 7
 } ]
