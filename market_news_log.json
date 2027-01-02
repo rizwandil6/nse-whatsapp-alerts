@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T13:05:30",
-  "title" : "RBI hikes repo rate by 50 bps to 6%: What it means for your loans, EMIs and savings | Explained",
-  "impact" : "The repo rate hike acts as a significant headwind for equity markets, putting pressure on liquidity and valuation multiples. Nifty is expected to witness short-term volatility or a corrective trend, while the rupee may find support as higher rates attract carry trade interest.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "05-Dec-2026 12:57 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-05T13:20:45",
   "title" : "What after back-to-back hikes? Key watchouts",
   "impact" : "The sharp 50-bps rate hike signals a shift toward aggressive tightening, likely leading to short-term Nifty consolidation or correction. The rupee may show temporary resilience due to higher yields, but overall sentiment will remain cautious as borrowing costs weigh on corporate margins.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong retail participation and rebounding derivative volumes signal a bullish trend for Indian capital markets. Nifty is expected to sustain upward momentum as market intermediaries report stronger earnings visibility.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 12:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T17:11:25",
+  "title" : "FIIs pump Rs 6,469 crore into Indian equities: Will US-Iran tensions reverse the buying trend?",
+  "impact" : "The Indian market faces significant volatility due to geopolitical risks from the US-Iran situation, likely keeping the Nifty trapped in a narrow consolidation range. Rising crude oil prices are expected to exert downward pressure on the Indian rupee and dampen overall investor sentiment.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 14:31 IST",
   "score" : 7
 } ]
