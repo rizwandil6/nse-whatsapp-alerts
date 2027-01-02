@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T12:34:32",
-  "title" : "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
-  "impact" : "The upward revision to GDP growth signals long-term macroeconomic strength, likely fueling a bullish sentiment across Nifty 50. Improved economic outlook should attract foreign institutional inflows, providing underlying support to the Indian Rupee against the dollar.",
-  "source" : "https://www.thehindu.com/business/Economy/?service=rss",
-  "publishedAt" : "04-Dec-2026 12:28 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T13:19:55",
   "title" : "Adani plans new port in Gujarat, eyes ₹2-3 lakh crore investment in Mundra",
   "impact" : "The large-scale capital expenditure plan signals strong infrastructure-led growth, likely boosting Nifty sentiment. Increased long-term investment inflows may provide minor support to the rupee against the dollar.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 06:20 IST",
   "score" : 8
+}, {
+  "timestamp" : "2027-01-02T09:09:26",
+  "title" : "Dems get all worked up over Trump's new war",
+  "impact" : "Heightened geopolitical tensions in the Middle East will likely trigger risk-off sentiment in Indian equity markets. Nifty is expected to face downward pressure due to volatility, while the rupee may weaken against the dollar amid rising crude oil prices.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 08:29 IST",
+  "score" : 7
 } ]
