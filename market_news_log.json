@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T18:24:00",
-  "title" : "Banks shrug off RBI’s 50 bps hike, lead market recovery",
-  "impact" : "The market demonstrates resilience by shrugging off aggressive monetary tightening. Nifty is expected to maintain an upward trajectory as financial stocks lead the recovery, while the rupee may find support from stabilized investor sentiment.",
-  "source" : "BusinessLine",
-  "publishedAt" : "04-Dec-2026 18:20 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T20:11:31",
   "title" : "India's roaring growth story faces a 'silent killer'",
   "impact" : "The narrative of a silent killer threatens investor sentiment, potentially leading to a short-term correction in Nifty. The rupee may face downward pressure due to potential outflows if growth concerns intensify.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tensions are likely to trigger a flight to safety, leading to potential selling pressure on Nifty 50. The rupee may face depreciation against the dollar due to rising crude oil prices and risk-off sentiment.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 12:11 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T12:55:21",
+  "title" : "US hits Iran with 21,000-pound destructive munition",
+  "impact" : "Heightened geopolitical risk in the Middle East is likely to trigger a bearish sentiment in Indian equities. Nifty faces downward pressure due to FII outflows, while the rupee is expected to depreciate against the dollar amid rising oil price volatility.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 10:10 IST",
   "score" : 7
 } ]
