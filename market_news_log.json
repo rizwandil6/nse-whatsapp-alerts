@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T14:21:13",
-  "title" : "Home loan shock! Higher EMIs ahead",
-  "impact" : "Rising interest rates will likely dampen investor sentiment and trigger profit booking in interest-sensitive sectors. Nifty is expected to face immediate overhead resistance as borrowing costs increase. The rupee may witness short-term volatility due to potential shifts in foreign capital flows.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 10:04 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T15:06:47",
   "title" : "US firms pour $46 billion into India's tech sector",
   "impact" : "Strong foreign direct investment bolsters investor confidence, likely pushing Nifty toward a bullish breakout. Increased dollar inflows will provide support to the Rupee against volatility.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 10:04 IST",
   "score" : 7
+}, {
+  "timestamp" : "2027-01-02T10:54:56",
+  "title" : "America drops 'Mother of all bombs' on Iran",
+  "impact" : "Heightened geopolitical tensions in the Middle East will likely trigger a sharp risk-off sentiment in Indian equity markets. Expect a significant gap-down opening for the Nifty 50 and increased volatility, while the Indian Rupee is likely to weaken against the dollar due to rising safe-haven demand.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 06:12 IST",
+  "score" : 9
 } ]
