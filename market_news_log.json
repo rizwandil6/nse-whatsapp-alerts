@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T09:03:32",
-  "title" : "RBI allows banks to issue general-purpose bonds locally",
-  "impact" : "The move is net positive for market liquidity and credit growth, likely supporting a bullish trend for financial indices. Nifty may see upward momentum due to reduced funding pressure on lenders, while the rupee remains stable.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 13:01 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T10:19:00",
   "title" : "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
   "impact" : "The report suggests a structural bullish outlook for 2027 with Nifty projected at 28,500. A recovery in foreign inflows is expected to support equity markets and provide stability to the rupee.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian equity market is likely to face immediate downward pressure and increased volatility. Nifty is expected to struggle with support levels as foreign investor sentiment weakens, further exerting depreciation pressure on the Indian rupee.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 13:12 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T14:40:51",
+  "title" : "Iran war: US suspends Hormuz transit support",
+  "impact" : "The Indian equity market will likely face significant selling pressure due to risk-off sentiment and concerns over energy security. Nifty is expected to open with a sharp gap-down, while the rupee will face downward pressure against the dollar due to rising oil import costs.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 13:45 IST",
   "score" : 8
 } ]
