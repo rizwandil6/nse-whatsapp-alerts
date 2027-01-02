@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T16:52:07",
-  "title" : "Rs 9,000 cr unlocked; Rs 15,000-cr goal comes closer",
-  "impact" : "The government asset monetization progress signals strong fiscal discipline and increased capital expenditure capacity. Nifty is expected to trend upward as investor confidence grows, with moderate support for the rupee due to potential foreign inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "05-Dec-2026 16:05 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T18:52:50",
   "title" : "US launches nationwide H-1B, PERM audit",
   "impact" : "The news poses a significant sentiment risk for the Indian IT sector, potentially leading to increased volatility in the Nifty IT index. The uncertainty surrounding visa approvals may trigger currency pressure on the Rupee due to potential repatriation concerns.",
@@ -3498,4 +3491,11 @@
   "source" : "BusinessLine",
   "publishedAt" : "02-Jan-2027 18:07 IST",
   "score" : 7
+}, {
+  "timestamp" : "2027-01-02T18:26:46",
+  "title" : "Iran to shut oil tap in the Gulf after US strikes",
+  "impact" : "Heightened geopolitical risk will likely trigger a sharp sell-off in Indian indices as investors flee to safety. Nifty is expected to gap down significantly, while the rupee faces strong depreciation pressure due to surging oil prices and potential capital outflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 11:34 IST",
+  "score" : 9
 } ]
