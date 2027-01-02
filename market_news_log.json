@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T08:02:56",
-  "title" : "RBI brings out 50 bps guns to shoot down inflation",
-  "impact" : "The decisive 50 bps hike signals a hawkish stance to curb inflation, likely leading to short-term volatility in equity indices. Nifty is expected to consolidate as markets price in higher cost of capital, while the rupee remains neutral to slightly supported by higher interest rate differentials.",
-  "source" : "Economic Times",
-  "publishedAt" : "05-Dec-2026 05:30 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T08:02:59",
   "title" : "Banking and financial stocks lead record $16 billion FPI inflows in November",
   "impact" : "Massive FPI inflows signal strong institutional confidence, driving Nifty toward new highs. The sustained buying in BFSI provides a solid floor, while currency may strengthen slightly due to capital account support.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical risk in West Asia creates uncertainty, likely leading to a bearish sentiment in the short term. Nifty is expected to witness volatility, while the Indian Rupee may face depreciation pressure due to rising crude oil prices.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 12:25 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T13:40:31",
+  "title" : "Israel, Iran and Syria close airspace after US-Israeli strikes",
+  "impact" : "Heightened geopolitical tensions in the Middle East are expected to trigger a sell-off in the Indian equity markets as investors shift to safe-haven assets. Nifty is likely to face downward pressure with volatility increasing, while the rupee may weaken against the dollar due to rising crude oil prices and risk-off sentiment.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 13:06 IST",
   "score" : 7
 } ]
