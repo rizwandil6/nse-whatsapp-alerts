@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T10:19:00",
-  "title" : "Indian equities may rebound in 2027, Nifty 50 seen at 28,500 as earnings growth accelerates: Goldman Sachs",
-  "impact" : "The report suggests a structural bullish outlook for 2027 with Nifty projected at 28,500. A recovery in foreign inflows is expected to support equity markets and provide stability to the rupee.",
-  "source" : "Economic Times",
-  "publishedAt" : "05-Dec-2026 09:17 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T11:34:52",
   "title" : "Where to invest as RBI signals more rate hikes? Jefferies picks banks and large-caps",
   "impact" : "The market is expected to remain range-bound with a tilt toward stability as robust GDP growth offsets tightening liquidity. The rupee may face temporary volatility due to the narrowing real interest rate differential against global benchmarks.",
@@ -3497,5 +3490,12 @@
   "impact" : "The Indian equity market will likely face significant selling pressure due to risk-off sentiment and concerns over energy security. Nifty is expected to open with a sharp gap-down, while the rupee will face downward pressure against the dollar due to rising oil import costs.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 13:45 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T15:26:00",
+  "title" : "Iran war: QatarEnergy suspends all port ops",
+  "impact" : "Heightened geopolitical risk will likely trigger a risk-off sentiment leading to a sharp downward gap opening for Nifty. The Indian Rupee is expected to face significant depreciation pressure due to surging oil prices and potential capital flight.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 14:47 IST",
   "score" : 8
 } ]
