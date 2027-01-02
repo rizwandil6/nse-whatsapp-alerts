@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T14:21:06",
-  "title" : "Five data points that could move RBI's rate needle",
-  "impact" : "RBI interest rate signals will influence volatility across major indices. Nifty is expected to consolidate or correct if rate cut expectations are delayed. Rupee may fluctuate depending on the hawkish or dovish stance relative to global central banks.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 13:48 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T14:21:10",
   "title" : "Lower oil, US trade deal may ease India's CAD: RBI",
   "impact" : "Lower oil import costs and improved trade prospects are net positive for the Indian macroeconomic outlook. This supports a bullish trend for the Nifty as it reduces inflationary pressure and strengthens the Rupee against the dollar.",
@@ -3498,4 +3491,11 @@
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 09:43 IST",
   "score" : 8
+}, {
+  "timestamp" : "2027-01-02T10:39:45",
+  "title" : "Dubai airport says some flights are delayed or cancelled",
+  "impact" : "Geopolitical escalation in the Middle East triggers risk-off sentiment, likely leading to a gap-down opening for Nifty 50. Expect depreciation in the Rupee as crude oil prices surge and foreign capital flows toward safe-haven assets.",
+  "source" : "BusinessLine",
+  "publishedAt" : "02-Jan-2027 10:36 IST",
+  "score" : 7
 } ]
