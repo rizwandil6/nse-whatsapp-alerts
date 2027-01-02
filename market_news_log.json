@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T08:33:18",
-  "title" : "OECD upgrades India’s FY27 growth forecast to 7.5%",
-  "impact" : "The upgrade to 7.5% growth reinforces a strong bullish medium-term outlook for Indian equities, likely driving Nifty toward new highs. The focus on fiscal consolidation and potential monetary tightening may lead to short-term rupee volatility but supports long-term macro stability.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 17:23 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-05T09:03:32",
   "title" : "RBI allows banks to issue general-purpose bonds locally",
   "impact" : "The move is net positive for market liquidity and credit growth, likely supporting a bullish trend for financial indices. Nifty may see upward momentum due to reduced funding pressure on lenders, while the rupee remains stable.",
@@ -3497,5 +3490,12 @@
   "impact" : "The escalation of Middle East conflict is set to trigger a sharp sell-off in Indian equity markets due to fears of rising crude prices. Expect Nifty to gap down significantly with the rupee facing heavy depreciation pressure against the dollar.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 13:06 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T13:55:44",
+  "title" : "Will escalating US-Iran tensions knock Nifty bulls off balance? Here's what analysts say",
+  "impact" : "The Indian equity market is likely to face immediate downward pressure and increased volatility. Nifty is expected to struggle with support levels as foreign investor sentiment weakens, further exerting depreciation pressure on the Indian rupee.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 13:12 IST",
   "score" : 8
 } ]
