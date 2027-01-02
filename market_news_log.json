@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T15:06:57",
-  "title" : "Ambani pushes Reliance into a bigger global game",
-  "impact" : "Reliance expansion boosts investor sentiment and signals large scale capital expenditure. Nifty is expected to see a bullish bias with support from index heavyweights, while the rupee may find support from increased FDI-led inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 14:20 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T16:53:14",
   "title" : "Sensex today | Stock Market Highlights: Sensex ends 429 pts higher at 83,796; Nifty closes near 25,700 as RBI hikes repo rate; HCL Tech, Kotak Bank top gainers",
   "impact" : "The market outlook turns bullish as banking stocks lead a recovery following the policy update. Nifty is expected to sustain upward momentum toward 25,800, while the rupee may find support from stabilized monetary policy.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened volatility is expected for the Nifty as high energy costs weigh on corporate margins and inflation. The INR faces significant depreciation pressure against the USD due to high oil import bills and trade deficit concerns.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 10:16 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T11:55:06",
+  "title" : "Iran launches 'Operation Manifest Triumph'",
+  "impact" : "Heightened geopolitical tensions in the Middle East will likely trigger a risk-off sentiment in the Indian markets. Expect Nifty to face significant downward pressure at the open, while the rupee is likely to weaken against the dollar due to rising oil prices and FII outflows.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 11:24 IST",
   "score" : 8
 } ]
