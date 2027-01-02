@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T14:21:10",
-  "title" : "Lower oil, US trade deal may ease India's CAD: RBI",
-  "impact" : "Lower oil import costs and improved trade prospects are net positive for the Indian macroeconomic outlook. This supports a bullish trend for the Nifty as it reduces inflationary pressure and strengthens the Rupee against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 13:30 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T14:21:13",
   "title" : "Home loan shock! Higher EMIs ahead",
   "impact" : "Rising interest rates will likely dampen investor sentiment and trigger profit booking in interest-sensitive sectors. Nifty is expected to face immediate overhead resistance as borrowing costs increase. The rupee may witness short-term volatility due to potential shifts in foreign capital flows.",
@@ -3497,5 +3490,12 @@
   "impact" : "Geopolitical escalation in the Middle East triggers risk-off sentiment, likely leading to a gap-down opening for Nifty 50. Expect depreciation in the Rupee as crude oil prices surge and foreign capital flows toward safe-haven assets.",
   "source" : "BusinessLine",
   "publishedAt" : "02-Jan-2027 10:36 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T10:39:50",
+  "title" : "What's 'Mother of All Bombs', US used against Iran?",
+  "impact" : "Geopolitical escalation in the Middle East is likely to trigger risk-off sentiment in Indian equity markets. Nifty faces downward pressure due to foreign institutional selling, while the rupee is expected to depreciate against the dollar amid rising oil prices.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 10:04 IST",
   "score" : 7
 } ]
