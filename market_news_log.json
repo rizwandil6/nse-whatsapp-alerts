@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T11:49:00",
-  "title" : "Why RBI raised repo rate by 50 bps to 6%",
-  "impact" : "The repo rate hike triggers immediate volatility and selling pressure as borrowing costs rise. Nifty is expected to see a consolidation or downward trend due to liquidity tightening and the rupee is likely to strengthen marginally against the dollar.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 11:07 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T12:04:12",
   "title" : "Home, car loans to get costlier after RBI's move",
   "impact" : "The market is likely to face immediate headwinds as rate hikes increase borrowing costs for corporates and retail consumers. Nifty is expected to see a downward correction in the short term, while the rupee may find support against the dollar due to higher interest rate differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "Strong tax collections and digital transaction growth boost investor sentiment for domestic consumption stories. Nifty is likely to maintain a bullish bias near record highs, with the rupee expected to remain stable against the dollar.",
   "source" : "BusinessLine",
   "publishedAt" : "01-Jan-2027 20:20 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T07:24:07",
+  "title" : "SEBI scraps additional disclosure rules for FPIs",
+  "impact" : "The easing of disclosure norms is expected to boost FPI inflows and improve liquidity in Indian equities. Nifty is likely to see a positive momentum as foreign buying activity accelerates, helping stabilize the rupee against the dollar.",
+  "source" : "Economic Times",
+  "publishedAt" : "01-Jan-2027 18:12 IST",
   "score" : 7
 } ]
