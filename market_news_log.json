@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-05T07:47:33",
-  "title" : "Modi govt's next big winter legislative move in works",
-  "impact" : "The winter session legislative agenda is expected to boost infrastructure and manufacturing sentiment, likely pushing Nifty higher. Increased policy focus should provide support to the rupee by attracting long-term foreign capital inflows.",
-  "source" : "Economic Times",
-  "publishedAt" : "04-Dec-2026 22:28 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-05T08:02:56",
   "title" : "RBI brings out 50 bps guns to shoot down inflation",
   "impact" : "The decisive 50 bps hike signals a hawkish stance to curb inflation, likely leading to short-term volatility in equity indices. Nifty is expected to consolidate as markets price in higher cost of capital, while the rupee remains neutral to slightly supported by higher interest rate differentials.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical tensions are likely to trigger risk-off sentiment in the Indian market, putting pressure on Nifty towards key support levels. Expect volatility in currency markets with the INR likely weakening against the USD due to safe-haven demand.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 12:08 IST",
+  "score" : 7
+}, {
+  "timestamp" : "2027-01-02T12:55:25",
+  "title" : "India issues key statement on US-Iran tensions",
+  "impact" : "Heightened geopolitical risk in West Asia creates uncertainty, likely leading to a bearish sentiment in the short term. Nifty is expected to witness volatility, while the Indian Rupee may face depreciation pressure due to rising crude oil prices.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 12:25 IST",
   "score" : 7
 } ]
