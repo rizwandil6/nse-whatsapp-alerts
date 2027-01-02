@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T12:34:26",
-  "title" : "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction",
-  "impact" : "The sharp 50 bps rate hike provides a bullish tailwind for the rupee, likely triggering a temporary consolidation in Nifty as investors digest tighter liquidity. Expect banking and interest-sensitive sectors to face volatility while the currency stabilizes against dollar outflows.",
-  "source" : "BusinessLine",
-  "publishedAt" : "04-Dec-2026 12:24 IST",
-  "score" : 7
-}, {
   "timestamp" : "2026-12-04T12:34:32",
   "title" : "RBI raises FY27 GDP growth forecast to 7.5% from 7.1% on economic resilience",
   "impact" : "The upward revision to GDP growth signals long-term macroeconomic strength, likely fueling a bullish sentiment across Nifty 50. Improved economic outlook should attract foreign institutional inflows, providing underlying support to the Indian Rupee against the dollar.",
@@ -3497,5 +3490,12 @@
   "impact" : "Geopolitical escalation in the Middle East is expected to trigger a significant sell-off in the Indian equity markets as investors shift to safe-haven assets. Nifty is likely to face sharp downward pressure while the Indian Rupee may depreciate further due to rising crude oil prices and foreign capital outflows.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 08:46 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T09:09:24",
+  "title" : "Iran begins 'crushing response' to American strikes",
+  "impact" : "Heightened geopolitical tensions in the Middle East will likely trigger a risk-off sentiment in Indian markets. Expect Nifty to face a sharp gap-down opening and volatility while the rupee is expected to depreciate against the dollar due to rising crude oil prices.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 06:20 IST",
   "score" : 8
 } ]
