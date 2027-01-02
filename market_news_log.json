@@ -1,11 +1,4 @@
 [ {
-  "timestamp" : "2026-12-04T13:50:38",
-  "title" : "Banks lift markets after RBI’s surprise 50 bps rate hike",
-  "impact" : "Aggressive rate hikes generally dampen equity sentiment by increasing borrowing costs. Nifty may face immediate short-term consolidation, while the rupee is expected to appreciate due to higher interest rate differentials.",
-  "source" : "BusinessLine",
-  "publishedAt" : "04-Dec-2026 13:45 IST",
-  "score" : 8
-}, {
   "timestamp" : "2026-12-04T14:21:06",
   "title" : "Five data points that could move RBI's rate needle",
   "impact" : "RBI interest rate signals will influence volatility across major indices. Nifty is expected to consolidate or correct if rate cut expectations are delayed. Rupee may fluctuate depending on the hawkish or dovish stance relative to global central banks.",
@@ -3497,5 +3490,12 @@
   "impact" : "Heightened geopolitical risk in the Middle East will likely trigger a risk-off sentiment in Indian equity markets. Expect Nifty to face significant downward pressure as investors seek safe havens, and the rupee may weaken against the dollar due to rising crude oil import costs.",
   "source" : "Economic Times",
   "publishedAt" : "02-Jan-2027 09:15 IST",
+  "score" : 8
+}, {
+  "timestamp" : "2027-01-02T10:09:39",
+  "title" : "70-30 chance that Khamenei has been killed: Trump",
+  "impact" : "Heightened geopolitical tensions in the Middle East will likely trigger a risk-off sentiment in Indian markets. Expect Nifty to face a sharp gap-down opening and increased volatility, while the rupee may weaken due to surging crude oil prices.",
+  "source" : "Economic Times",
+  "publishedAt" : "02-Jan-2027 09:43 IST",
   "score" : 8
 } ]
